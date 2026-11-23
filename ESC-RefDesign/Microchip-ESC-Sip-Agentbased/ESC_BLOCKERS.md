@@ -25,4 +25,4 @@ The supplied U9 definition can represent one physical U9 and has been placed onc
 1. authoritative model pin/footprint documentation checks for the remaining external semiconductors/connectors; and
 2. source-derived completion of the remaining U9 external functional connections.
 
-No unsupported physical ICs, fabricated symbols, or guessed pin assignments are being added. The current sheet remains electrically incomplete until source-derived wiring and model-specific checks are finished.
+No unsupported physical ICs, fabricated symbols, or guessed pin assignments are being added. Sheet 1 now has all source-visible references and source-derived U9 external labels represented, but it remains electrically unverified because KiCad reports integrated-U9 power-input/output conflicts and undriven rails until the other source sheets are reconstructed. The remaining model-specific semiconductors and connectors remain blocked pending authoritative pin/footprint verification; independent standard-component reconstruction must continue.

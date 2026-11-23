@@ -45,6 +45,9 @@
 - Verified all 67 supplied U9 symbol pins against all three supplied footprint pad-number sets. The audit is recorded in `ESC_U9_PIN_AUDIT.csv`.
 - Added sheet-1 decoupling/reset passive references C39/C53/C54/C56/C57/C58/C60/C61/C62/C63/C118 and R2/R181/R183; netlist reference inventory remains duplicate-free.
 - Added DNP J6 using the installed generic 1x5 connector symbol and TP12/TP13/TP14/TP19 using the installed test-point symbol. Added source-derived ICSP/test-point net labels. KiCad export and netlist succeed; ERC currently reports 240 open violations with no dangling-wire messages and no suppressions.
+- Reconciled the supplied U9 symbol geometry with KiCad's coordinate transform: physical pins on the left use increasing schematic Y from the symbol origin, and right-side pins use the corresponding transformed coordinates. Corrected source page-14 mappings for IBUS_FILT, AUX1/AUX2/AUX3, LED, debug UART, and VA/VB/VC.
+- Corrected the current-sense capacitor branch junctions and reset-network endpoints using the actual standard resistor/capacitor pin geometry. Added embedded copies of the installed standard Connector_Generic 1x5 and Connector TestPoint symbols, removed the DNP header's unrelated mounting-pin component, and corrected the custom symbol-table URI to the supplied `.kicad_sym` file.
+- Sheet-1 exports now succeed with 41 unique references and zero pin-not-connected or dangling-label findings. ERC reports 71 remaining findings, all investigated as named-net isolation, source-faithful integrated-U9 power behavior, or undriven cross-sheet power inputs; no ERC waiver/suppression was added.
 
 ## Native automation
 
