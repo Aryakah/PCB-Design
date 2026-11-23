@@ -43,10 +43,17 @@
 - Corrected the component audit: generic standard components are available; model-specific pin/footprint checks remain distinct from symbol availability.
 - Added source-derived filter wires and labels for the six current-sense paths. ERC now reports 186 open violations, with no dangling-wire violations; remaining violations are primarily unconnected U9/source sections and incomplete sheet-1 components.
 - Verified all 67 supplied U9 symbol pins against all three supplied footprint pad-number sets. The audit is recorded in `ESC_U9_PIN_AUDIT.csv`.
+- Added sheet-1 decoupling/reset passive references C39/C53/C54/C56/C57/C58/C60/C61/C62/C63/C118 and R2/R181/R183; netlist reference inventory remains duplicate-free.
+- Added DNP J6 using the installed generic 1x5 connector symbol and TP12/TP13/TP14/TP19 using the installed test-point symbol. Added source-derived ICSP/test-point net labels. KiCad export and netlist succeed; ERC currently reports 240 open violations with no dangling-wire messages and no suppressions.
+
+## Native automation
+
+- Verified exactly one active native automation: `aut_20a01cb35001hEkbFkAdvg8BfM`, every 10 minutes, targeting this session.
+- Added `AGENTS.md` with continuous execution, resumability, no-fabrication, and automatic completion/deletion policy.
 
 ## Current stopping point
 
-Sheet 1 is in progress, not verified. Next action is completing the remaining source sheet-1 components and investigating every ERC violation before sheet 2 placement.
+Sheet 1 is in progress, not verified. Next action is PDF page-14 reference/net comparison and correction before sheet 2 placement.
 
 ## Stopping point
 

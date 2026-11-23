@@ -2,6 +2,7 @@
 	(version 7)
 	(lib (name "Device") (type "KiCad") (uri "/usr/share/kicad/symbols/Device.kicad_sym") (options "") (descr "KiCad standard device symbols"))
 	(lib (name "Connector_Generic") (type "KiCad") (uri "/usr/share/kicad/symbols/Connector_Generic.kicad_sym") (options "") (descr "KiCad standard connector symbols"))
+	(lib (name "Connector") (type "KiCad") (uri "/usr/share/kicad/symbols/Connector.kicad_sym") (options "") (descr "KiCad standard connector/test point symbols"))
 	(lib (name "Diode") (type "KiCad") (uri "/usr/share/kicad/symbols/Diode.kicad_sym") (options "") (descr "KiCad standard diode symbols"))
 	(lib (name "LED") (type "KiCad") (uri "/usr/share/kicad/symbols/LED.kicad_sym") (options "") (descr "KiCad standard LED symbols"))
 	(lib (name "power") (type "KiCad") (uri "/usr/share/kicad/symbols/power.kicad_sym") (options "") (descr "KiCad standard power symbols"))

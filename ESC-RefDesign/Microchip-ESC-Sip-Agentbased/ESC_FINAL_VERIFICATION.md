@@ -18,6 +18,7 @@ No reconstructed sheet is claimed complete. The source PDF has four schematic sh
 - Sheet 1 partial target parses, exports PDF/netlist, and contains one physical U9 plus source passive current-sense components.
 - All 67 U9 symbol pins and all 67 pads in each supplied U9 footprint variant are accounted for in `ESC_U9_PIN_AUDIT.csv`.
 - Sheet-1 local current-sense wiring has no remaining dangling-wire ERC messages.
+- Sheet-1 includes J6 and TP12/TP13/TP14/TP19 references and exports successfully.
 
 ### Not verified
 
@@ -30,7 +31,7 @@ No reconstructed sheet is claimed complete. The source PDF has four schematic sh
 - Visual comparison of a reconstructed KiCad schematic
 - Final schematic PDF export
 
-The empty-target ERC result is explicitly not a circuit validation result. The current sheet-1 ERC result has 186 open violations and is not verified.
+The empty-target ERC result is explicitly not a circuit validation result. The current sheet-1 ERC result has 240 open violations and is not verified.
 
 ### Blocking discrepancy
 

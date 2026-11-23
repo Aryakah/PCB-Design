@@ -1,11 +1,14 @@
 # ESC Reconstruction State
 
 - Project status: IN PROGRESS
+- Native automation: ACTIVE
+- Automation ID: `aut_20a01cb35001hEkbFkAdvg8BfM`
+- Automation interval: every 10 minutes
 - Current phase: Phase 3 — Build schematic structure
 - Current sheet: Sheet 1 — in progress
-- Last completed task: Placed one physical U9 symbol and the source sheet-1 current-sensing passive network using installed standard Device:R/Device:C symbols; exported PDF/netlist and reviewed ERC
-- Current task: Investigate remaining sheet-1 ERC violations and complete the source ICSP/test-point and decoupling sections
-- Exact next task: Add the remaining sheet-1 components C39/C53/C54/C56/C57/C58/C60/C61/C62/C63, R181/R183/R2, J6 and TP12/TP13/TP14/TP19 using verified standard symbols, then re-run source/netlist comparison
+- Last completed task: Added sheet-1 decoupling/reset passives, DNP ICSP header J6, test points TP12/TP13/TP14/TP19, and source-derived programming/test-point labels; regenerated PDF, netlist and ERC
+- Current task: Complete and investigate sheet-1 power, reset, programming and test-point wiring against PDF page 14
+- Exact next task: Compare every sheet-1 reference and pin-to-net connection against PDF page 14, correct discrepancies, then run ERC/netlist review before advancing to sheet 2
 - Completed sheets: 0 of 4
 - Remaining sheets: Sheets 1, 2, 3, 4
 - Completed validation checks:
@@ -32,7 +35,7 @@
 - Current blockers:
   - Supplied U9 symbol is a single-unit symbol with all 67 physical pins; it does not support separate U9A/U9B/U9C functional units.
   - Model-specific MOSFET/diode-array/connector pin ordering and exact footprints still require source/documentation verification before placement.
-  - Sheet 1 is electrically incomplete; 186 ERC violations remain open and are not suppressed.
+  - Sheet 1 is electrically incomplete; 240 ERC violations remain open and are not suppressed.
 - Files modified:
   - ESC_REBUILD_STATE.md
   - ESC_REBUILD_LOG.md
@@ -48,4 +51,4 @@
 - ESC-Reconstructed-sheet1.pdf
   - ESC-Reconstructed-sheet1.net
 - ESC_U9_PIN_AUDIT.csv
-- Last Git checkpoint: `esc-reconstruction-start` at `e976bf9`
+- Last Git checkpoint: `8f69517` — Wire sheet one current sensing and audit U9 pads

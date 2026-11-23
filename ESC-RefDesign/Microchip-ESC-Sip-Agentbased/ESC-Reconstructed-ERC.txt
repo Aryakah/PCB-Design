@@ -1,7 +1,22 @@
-ERC report (2026-11-23T20:57:09, Encoding UTF8)
+ERC report (2026-11-23T22:59:10, Encoding UTF8)
 Report includes: Errors, Warnings
 
 ***** Sheet /
+[pin_not_connected]: Pin not connected
+    ; error
+    @(45.00 mm, 231.19 mm): Symbol C62 Pin 1 [Passive, Line]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(45.00 mm, 238.81 mm): Symbol C62 Pin 2 [Passive, Line]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(51.19 mm, 260.00 mm): Symbol R2 Pin 2 [Passive, Line]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(55.00 mm, 231.19 mm): Symbol C63 Pin 1 [Passive, Line]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(55.00 mm, 238.81 mm): Symbol C63 Pin 2 [Passive, Line]
 [pin_not_connected]: Pin not connected
     ; error
     @(56.18 mm, 368.44 mm): Symbol U9 Pin 34 [PGD2/OA2IN-/AN8/RP35/RB3, Bidirectional, Line]
@@ -11,6 +26,9 @@ Report includes: Errors, Warnings
 [pin_not_connected]: Pin not connected
     ; error
     @(58.72 mm, 368.44 mm): Symbol U9 Pin 35 [PGC2/OA2IN+/RP36/RB4, Bidirectional, Line]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(58.81 mm, 260.00 mm): Symbol R2 Pin 1 [Passive, Line]
 [pin_not_connected]: Pin not connected
     ; error
     @(61.26 mm, 150.00 mm): Symbol U9 Pin 32 [AN16/ISRC2/RP55/PMD8/PMA8/RC7, Bidirectional, Line]
@@ -52,6 +70,15 @@ Report includes: Errors, Warnings
     @(73.96 mm, 368.44 mm): Symbol U9 Pin 41 [VDD, Power input, Line]
 [pin_not_connected]: Pin not connected
     ; error
+    @(75.00 mm, 231.19 mm): Symbol C53 Pin 1 [Passive, Line]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(75.00 mm, 238.81 mm): Symbol C53 Pin 2 [Passive, Line]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(76.19 mm, 260.00 mm): Symbol R181 Pin 2 [Passive, Line]
+[pin_not_connected]: Pin not connected
+    ; error
     @(76.50 mm, 150.00 mm): Symbol U9 Pin 26 [VSS, Power output, Line]
 [pin_not_connected]: Pin not connected
     ; error
@@ -73,10 +100,19 @@ Report includes: Errors, Warnings
     @(81.58 mm, 368.44 mm): Symbol U9 Pin 44 [PGC3/RP38/SCL2/RB6, Bidirectional, Line]
 [pin_not_connected]: Pin not connected
     ; error
+    @(83.81 mm, 260.00 mm): Symbol R181 Pin 1 [Passive, Line]
+[pin_not_connected]: Pin not connected
+    ; error
     @(84.12 mm, 150.00 mm): Symbol U9 Pin 23 [OA3IN+/AN14/CMP2B/ISRC1/RP50/PMD13/PMA13/RC2, Bidirectional, Line]
 [pin_not_connected]: Pin not connected
     ; error
     @(84.12 mm, 368.44 mm): Symbol U9 Pin 45 [AN2/CMP3A/RP39/SDA3/RB7, Bidirectional, Line]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(85.00 mm, 231.19 mm): Symbol C54 Pin 1 [Passive, Line]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(85.00 mm, 238.81 mm): Symbol C54 Pin 2 [Passive, Line]
 [pin_not_connected]: Pin not connected
     ; error
     @(86.66 mm, 150.00 mm): Symbol U9 Pin 22 [OA3IN-/AN13/CMP1B/ISRC0/RP49/PMA7/RC1, Bidirectional, Line]
@@ -124,6 +160,9 @@ Report includes: Errors, Warnings
     @(99.36 mm, 368.44 mm): Symbol U9 Pin 51 [CAN_VSS, Power output, Line]
 [pin_not_connected]: Pin not connected
     ; error
+    @(101.19 mm, 260.00 mm): Symbol R183 Pin 2 [Passive, Line]
+[pin_not_connected]: Pin not connected
+    ; error
     @(101.90 mm, 150.00 mm): Symbol U9 Pin 16 [OA1IN+/AN9/PMA6/RA2, Bidirectional, Line]
 [pin_not_connected]: Pin not connected
     ; error
@@ -136,7 +175,16 @@ Report includes: Errors, Warnings
     @(104.44 mm, 150.00 mm): Symbol U9 Pin 15 [OA1IN-/ANA1/RA1, Bidirectional, Line]
 [pin_not_connected]: Pin not connected
     ; error
+    @(105.00 mm, 231.19 mm): Symbol C60 Pin 1 [Passive, Line]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(105.00 mm, 238.81 mm): Symbol C60 Pin 2 [Passive, Line]
+[pin_not_connected]: Pin not connected
+    ; error
     @(106.98 mm, 150.00 mm): Symbol U9 Pin 14 [OA1OUT/AN0/CMP1A/IBIAS0/RA0, Bidirectional, Line]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(108.81 mm, 260.00 mm): Symbol R183 Pin 1 [Passive, Line]
 [pin_not_connected]: Pin not connected
     ; error
     @(109.52 mm, 150.00 mm): Symbol U9 Pin 13 [AN12/ANN0/RP48/RC0, Bidirectional, Line]
@@ -146,6 +194,12 @@ Report includes: Errors, Warnings
 [pin_not_driven]: Input pin not driven by any Output pins
     ; error
     @(109.52 mm, 368.44 mm): Symbol U9 Pin 55 [WAKE, Input, Line]
+[label_dangling]: Label not connected
+    ; error
+    @(110.00 mm, 220.00 mm): Label 'TP19'
+[label_dangling]: Label not connected
+    ; error
+    @(110.00 mm, 230.00 mm): Label 'TP13'
 [pin_not_connected]: Pin not connected
     ; error
     @(112.06 mm, 150.00 mm): Symbol U9 Pin 12 [*MCLR, Input, Line]
@@ -158,6 +212,12 @@ Report includes: Errors, Warnings
 [pin_not_connected]: Pin not connected
     ; error
     @(114.60 mm, 368.44 mm): Symbol U9 Pin 57 [HSA, Output, Line]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(115.00 mm, 231.19 mm): Symbol C61 Pin 1 [Passive, Line]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(115.00 mm, 238.81 mm): Symbol C61 Pin 2 [Passive, Line]
 [pin_not_connected]: Pin not connected
     ; error
     @(117.14 mm, 368.44 mm): Symbol U9 Pin 58 [VBA, Power input, Line]
@@ -227,6 +287,12 @@ Report includes: Errors, Warnings
 [pin_not_connected]: Pin not connected
     ; error
     @(134.92 mm, 368.44 mm): Symbol U9 Pin 65 [VSS, Power output, Line]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(135.00 mm, 231.19 mm): Symbol C56 Pin 1 [Passive, Line]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(135.00 mm, 238.81 mm): Symbol C56 Pin 2 [Passive, Line]
 [pin_not_connected]: Pin not connected
     ; error
     @(137.46 mm, 150.00 mm): Symbol U9 Pin 2 [LSB, Output, Line]
@@ -301,7 +367,37 @@ Report includes: Errors, Warnings
     @(140.00 mm, 150.00 mm): Symbol U9 Pin 1 [LSA, Output, Line]
 [pin_not_connected]: Pin not connected
     ; error
+    @(145.00 mm, 231.19 mm): Symbol C57 Pin 1 [Passive, Line]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(145.00 mm, 238.81 mm): Symbol C57 Pin 2 [Passive, Line]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(155.00 mm, 231.19 mm): Symbol C58 Pin 1 [Passive, Line]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(155.00 mm, 238.81 mm): Symbol C58 Pin 2 [Passive, Line]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(175.00 mm, 231.19 mm): Symbol C39 Pin 1 [Passive, Line]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(175.00 mm, 238.81 mm): Symbol C39 Pin 2 [Passive, Line]
+[pin_not_connected]: Pin not connected
+    ; error
     @(183.00 mm, 151.19 mm): Symbol C55 Pin 1 [Passive, Line]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(195.00 mm, 231.19 mm): Symbol C118 Pin 1 [Passive, Line]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(195.00 mm, 238.81 mm): Symbol C118 Pin 2 [Passive, Line]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(220.00 mm, 260.00 mm): Pin 1 [???, ?]
+[label_dangling]: Label not connected
+    ; error
+    @(225.08 mm, 257.46 mm): Label 'VDD'
 [label_dangling]: Label not connected
     ; error
     @(358.44 mm, -17.64 mm): Label 'LSA'
@@ -376,22 +472,40 @@ Report includes: Errors, Warnings
     @(358.44 mm, 142.38 mm): Label 'VBC'
 [endpoint_off_grid]: Symbol pin or wire end off connection grid
     ; warning
+    @(45.00 mm, 231.19 mm): Symbol C62 Pin 1 [Passive, Line]
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
     @(48.00 mm, 55.00 mm): Horizontal Wire, length 8.19 mm
 [endpoint_off_grid]: Symbol pin or wire end off connection grid
     ; warning
-    @(63.81 mm, 55.00 mm): Symbol R52 Pin 1 [Passive, Line]
+    @(55.00 mm, 231.19 mm): Symbol C63 Pin 1 [Passive, Line]
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(58.81 mm, 260.00 mm): Symbol R2 Pin 1 [Passive, Line]
 [endpoint_off_grid]: Symbol pin or wire end off connection grid
     ; warning
     @(63.81 mm, 55.00 mm): Horizontal Wire, length 27.38 mm
 [endpoint_off_grid]: Symbol pin or wire end off connection grid
     ; warning
+    @(63.81 mm, 55.00 mm): Symbol R52 Pin 1 [Passive, Line]
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
     @(70.00 mm, 77.00 mm): Horizontal Wire, length 8.19 mm
 [endpoint_off_grid]: Symbol pin or wire end off connection grid
     ; warning
-    @(85.81 mm, 77.00 mm): Symbol R60 Pin 1 [Passive, Line]
+    @(75.00 mm, 231.19 mm): Symbol C53 Pin 1 [Passive, Line]
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(83.81 mm, 260.00 mm): Symbol R181 Pin 1 [Passive, Line]
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(85.00 mm, 231.19 mm): Symbol C54 Pin 1 [Passive, Line]
 [endpoint_off_grid]: Symbol pin or wire end off connection grid
     ; warning
     @(85.81 mm, 77.00 mm): Horizontal Wire, length 27.38 mm
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(85.81 mm, 77.00 mm): Symbol R60 Pin 1 [Passive, Line]
 [endpoint_off_grid]: Symbol pin or wire end off connection grid
     ; warning
     @(92.00 mm, 99.00 mm): Horizontal Wire, length 8.19 mm
@@ -409,37 +523,69 @@ Report includes: Errors, Warnings
     @(95.00 mm, 70.81 mm): Vertical Wire, length 4.19 mm
 [endpoint_off_grid]: Symbol pin or wire end off connection grid
     ; warning
-    @(98.81 mm, 55.00 mm): Symbol R22 Pin 1 [Passive, Line]
-[endpoint_off_grid]: Symbol pin or wire end off connection grid
-    ; warning
     @(98.81 mm, 55.00 mm): Horizontal Wire, length 27.38 mm
 [endpoint_off_grid]: Symbol pin or wire end off connection grid
     ; warning
-    @(107.81 mm, 99.00 mm): Symbol R85 Pin 1 [Passive, Line]
+    @(98.81 mm, 55.00 mm): Symbol R22 Pin 1 [Passive, Line]
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(105.00 mm, 231.19 mm): Symbol C60 Pin 1 [Passive, Line]
 [endpoint_off_grid]: Symbol pin or wire end off connection grid
     ; warning
     @(107.81 mm, 99.00 mm): Horizontal Wire, length 27.38 mm
 [endpoint_off_grid]: Symbol pin or wire end off connection grid
     ; warning
+    @(107.81 mm, 99.00 mm): Symbol R85 Pin 1 [Passive, Line]
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(108.81 mm, 260.00 mm): Symbol R183 Pin 1 [Passive, Line]
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(110.00 mm, 210.00 mm): Pin 1 [???, ?]
+[pin_to_pin]: Pins of type Unspecified and Unspecified are connected
+    ; warning
+    @(110.00 mm, 210.00 mm): Pin 1 [???, ?]
+    @(110.00 mm, 240.00 mm): Pin 1 [???, ?]
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(110.00 mm, 220.00 mm): Pin 1 [???, ?]
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(110.00 mm, 230.00 mm): Pin 1 [???, ?]
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(110.00 mm, 240.00 mm): Pin 1 [???, ?]
+[pin_to_pin]: Pins of type Unspecified and Passive are connected
+    ; warning
+    @(110.00 mm, 240.00 mm): Pin 1 [???, ?]
+    @(183.00 mm, 158.81 mm): Symbol C55 Pin 2 [Passive, Line]
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
     @(114.00 mm, 121.00 mm): Horizontal Wire, length 8.19 mm
 [endpoint_off_grid]: Symbol pin or wire end off connection grid
     ; warning
-    @(120.81 mm, 77.00 mm): Symbol R59 Pin 1 [Passive, Line]
+    @(115.00 mm, 231.19 mm): Symbol C61 Pin 1 [Passive, Line]
 [endpoint_off_grid]: Symbol pin or wire end off connection grid
     ; warning
     @(120.81 mm, 77.00 mm): Horizontal Wire, length 27.38 mm
 [endpoint_off_grid]: Symbol pin or wire end off connection grid
     ; warning
-    @(129.81 mm, 121.00 mm): Symbol R93 Pin 1 [Passive, Line]
+    @(120.81 mm, 77.00 mm): Symbol R59 Pin 1 [Passive, Line]
 [endpoint_off_grid]: Symbol pin or wire end off connection grid
     ; warning
     @(129.81 mm, 121.00 mm): Horizontal Wire, length 27.38 mm
 [endpoint_off_grid]: Symbol pin or wire end off connection grid
     ; warning
-    @(133.81 mm, 55.00 mm): Horizontal Wire, length 12.19 mm
+    @(129.81 mm, 121.00 mm): Symbol R93 Pin 1 [Passive, Line]
 [endpoint_off_grid]: Symbol pin or wire end off connection grid
     ; warning
     @(133.81 mm, 55.00 mm): Symbol R21 Pin 1 [Passive, Line]
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(133.81 mm, 55.00 mm): Horizontal Wire, length 12.19 mm
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(135.00 mm, 231.19 mm): Symbol C56 Pin 1 [Passive, Line]
 [endpoint_off_grid]: Symbol pin or wire end off connection grid
     ; warning
     @(136.00 mm, 143.00 mm): Horizontal Wire, length 8.19 mm
@@ -463,10 +609,13 @@ Report includes: Errors, Warnings
     @(140.00 mm, 150.00 mm): Symbol U9 [DSPIC33CDVC256MP506-E_M9]
 [endpoint_off_grid]: Symbol pin or wire end off connection grid
     ; warning
+    @(142.81 mm, 99.00 mm): Horizontal Wire, length 27.38 mm
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
     @(142.81 mm, 99.00 mm): Symbol R84 Pin 1 [Passive, Line]
 [endpoint_off_grid]: Symbol pin or wire end off connection grid
     ; warning
-    @(142.81 mm, 99.00 mm): Horizontal Wire, length 27.38 mm
+    @(145.00 mm, 231.19 mm): Symbol C57 Pin 1 [Passive, Line]
 [isolated_pin_label]: Label connected to only one pin
     ; warning
     @(146.00 mm, 55.00 mm): Label 'SHUNT_IBUS_N'
@@ -476,6 +625,9 @@ Report includes: Errors, Warnings
 [endpoint_off_grid]: Symbol pin or wire end off connection grid
     ; warning
     @(151.81 mm, 143.00 mm): Symbol R69 Pin 1 [Passive, Line]
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(155.00 mm, 231.19 mm): Symbol C58 Pin 1 [Passive, Line]
 [endpoint_off_grid]: Symbol pin or wire end off connection grid
     ; warning
     @(155.81 mm, 77.00 mm): Symbol R58 Pin 1 [Passive, Line]
@@ -502,10 +654,13 @@ Report includes: Errors, Warnings
     @(173.81 mm, 165.00 mm): Horizontal Wire, length 27.38 mm
 [endpoint_off_grid]: Symbol pin or wire end off connection grid
     ; warning
-    @(177.81 mm, 99.00 mm): Horizontal Wire, length 12.19 mm
+    @(175.00 mm, 231.19 mm): Symbol C39 Pin 1 [Passive, Line]
 [endpoint_off_grid]: Symbol pin or wire end off connection grid
     ; warning
     @(177.81 mm, 99.00 mm): Symbol R83 Pin 1 [Passive, Line]
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(177.81 mm, 99.00 mm): Horizontal Wire, length 12.19 mm
 [endpoint_off_grid]: Symbol pin or wire end off connection grid
     ; warning
     @(183.00 mm, 143.00 mm): Vertical Wire, length 8.19 mm
@@ -520,13 +675,16 @@ Report includes: Errors, Warnings
     @(183.00 mm, 158.81 mm): Vertical Wire, length 4.19 mm
 [endpoint_off_grid]: Symbol pin or wire end off connection grid
     ; warning
-    @(186.81 mm, 143.00 mm): Symbol R68 Pin 1 [Passive, Line]
+    @(186.81 mm, 143.00 mm): Horizontal Wire, length 27.38 mm
 [endpoint_off_grid]: Symbol pin or wire end off connection grid
     ; warning
-    @(186.81 mm, 143.00 mm): Horizontal Wire, length 27.38 mm
+    @(186.81 mm, 143.00 mm): Symbol R68 Pin 1 [Passive, Line]
 [isolated_pin_label]: Label connected to only one pin
     ; warning
     @(190.00 mm, 99.00 mm): Label 'SHUNT_IB_N'
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(195.00 mm, 231.19 mm): Symbol C118 Pin 1 [Passive, Line]
 [endpoint_off_grid]: Symbol pin or wire end off connection grid
     ; warning
     @(199.81 mm, 121.00 mm): Symbol R91 Pin 1 [Passive, Line]
@@ -544,24 +702,30 @@ Report includes: Errors, Warnings
     @(212.00 mm, 121.00 mm): Label 'SHUNT_IB_P'
 [endpoint_off_grid]: Symbol pin or wire end off connection grid
     ; warning
-    @(221.81 mm, 143.00 mm): Symbol R67 Pin 1 [Passive, Line]
+    @(220.00 mm, 260.00 mm): Pin 1 [???, ?]
+[footprint_link_issues]: The current configuration does not include the footprint library 'RoyalBlue54L-Feather-Connector_FFC-FPC'
+    ; warning
+    @(220.00 mm, 260.00 mm): Symbol J6 [Conn_01x05]
 [endpoint_off_grid]: Symbol pin or wire end off connection grid
     ; warning
     @(221.81 mm, 143.00 mm): Horizontal Wire, length 12.19 mm
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(221.81 mm, 143.00 mm): Symbol R67 Pin 1 [Passive, Line]
 [isolated_pin_label]: Label connected to only one pin
     ; warning
     @(234.00 mm, 143.00 mm): Label 'SHUNT_IA_N'
 [endpoint_off_grid]: Symbol pin or wire end off connection grid
     ; warning
-    @(243.81 mm, 165.00 mm): Symbol R74 Pin 1 [Passive, Line]
+    @(243.81 mm, 165.00 mm): Horizontal Wire, length 12.19 mm
 [endpoint_off_grid]: Symbol pin or wire end off connection grid
     ; warning
-    @(243.81 mm, 165.00 mm): Horizontal Wire, length 12.19 mm
+    @(243.81 mm, 165.00 mm): Symbol R74 Pin 1 [Passive, Line]
 [isolated_pin_label]: Label connected to only one pin
     ; warning
     @(256.00 mm, 165.00 mm): Label 'SHUNT_IA_P'
 
- ** ERC messages: 186  Errors 124  Warnings 62
+ ** ERC messages: 240  Errors 156  Warnings 84
 
  ** Ignored checks:
     - Global label only appears once in the schematic
