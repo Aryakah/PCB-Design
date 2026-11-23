@@ -46,7 +46,7 @@ U9 is one physical `dsPIC33CDVC256MP506-E/M9` System-in-Package. The source stat
 
 Therefore the reconstruction must have one physical U9 reference and one physical SiP footprint. U9A/U9B/U9C are functional units, not separate physical ICs. The source internal-interconnection tables define U9A↔U9B and U9A↔U9C functional connections. No separate MCP8021 or ATA6563 footprint is permitted.
 
-The supplied local symbol does not provide the required source unit structure, so placement is blocked rather than approximated.
+The supplied symbol was inspected directly: it contains 67 pins numbered 1–67, including the source-visible gate-driver pins 1–9 and 55–66, CAN pins 43 and 48–51, DSC pins, power pins, and no-connect pins. The supplied `VGQFN64_M9_MCH`, `-L`, and `-M` footprints each contain pads 1–67. This verifies numbering coverage; electrical sheet connectivity remains an implementation task. The single physical U9 is used once in the reconstruction.
 
 ## Component and connector inventory
 

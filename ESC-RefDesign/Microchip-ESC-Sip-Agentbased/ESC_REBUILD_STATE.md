@@ -4,8 +4,8 @@
 - Current phase: Phase 3 — Build schematic structure
 - Current sheet: Sheet 1 — in progress
 - Last completed task: Placed one physical U9 symbol and the source sheet-1 current-sensing passive network using installed standard Device:R/Device:C symbols; exported PDF/netlist and reviewed ERC
-- Current task: Complete sheet-1 source wiring and resolve the U9 functional-unit representation limitation without duplicating physical U9
-- Exact next task: Map every placed sheet-1 passive pin to the PDF nets, then add the source ICSP/test-point connections
+- Current task: Investigate remaining sheet-1 ERC violations and complete the source ICSP/test-point and decoupling sections
+- Exact next task: Add the remaining sheet-1 components C39/C53/C54/C56/C57/C58/C60/C61/C62/C63, R181/R183/R2, J6 and TP12/TP13/TP14/TP19 using verified standard symbols, then re-run source/netlist comparison
 - Completed sheets: 0 of 4
 - Remaining sheets: Sheets 1, 2, 3, 4
 - Completed validation checks:
@@ -19,6 +19,8 @@
   - Project symbol table updated with installed standard libraries
   - Sheet-1 partial schematic placed
   - Sheet-1 PDF and netlist exported
+  - Source-derived local filter wires and named cross-sheet nets added
+  - U9 symbol-to-footprint pad-number audit completed for all 67 pins and all three supplied footprint variants
   - KiCad parsed the clean target successfully
   - Empty-target ERC and PDF export completed (not evidence of circuit correctness)
 - Remaining validation checks:
@@ -30,7 +32,7 @@
 - Current blockers:
   - Supplied U9 symbol is a single-unit symbol with all 67 physical pins; it does not support separate U9A/U9B/U9C functional units.
   - Model-specific MOSFET/diode-array/connector pin ordering and exact footprints still require source/documentation verification before placement.
-  - Sheet 1 is electrically incomplete; ERC violations remain open and are not suppressed.
+  - Sheet 1 is electrically incomplete; 186 ERC violations remain open and are not suppressed.
 - Files modified:
   - ESC_REBUILD_STATE.md
   - ESC_REBUILD_LOG.md
@@ -44,5 +46,6 @@
 - ESC-Reconstructed-ERC.txt
 - ESC-Reconstructed-empty.pdf
 - ESC-Reconstructed-sheet1.pdf
-- ESC-Reconstructed-sheet1.net
+  - ESC-Reconstructed-sheet1.net
+- ESC_U9_PIN_AUDIT.csv
 - Last Git checkpoint: `esc-reconstruction-start` at `e976bf9`

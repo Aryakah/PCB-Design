@@ -22,7 +22,7 @@ The following still require exact pin/footprint verification before placement:
 
 The supplied U9 definition can represent one physical U9 and has been placed once in the reconstruction. It cannot reproduce the source’s separate U9A/U9B/U9C visual unit structure without modifying or duplicating the symbol, which is prohibited. Reconstruction of all unrelated standard-component circuitry continues.
 
-1. the missing exact symbol library assets, including the multi-unit U9 symbol; or
-2. authoritative symbol definitions/pin mappings and explicit permission to add them.
+1. authoritative model pin/footprint documentation checks for the remaining external semiconductors/connectors; and
+2. source-derived completion of the remaining U9 external functional connections.
 
 No unsupported physical ICs, fabricated symbols, or guessed pin assignments are being added. The current sheet remains electrically incomplete until source-derived wiring and model-specific checks are finished.

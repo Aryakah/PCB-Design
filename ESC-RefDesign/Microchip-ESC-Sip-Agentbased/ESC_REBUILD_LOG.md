@@ -41,10 +41,12 @@
 - Exported `ESC-Reconstructed-sheet1.pdf` and `ESC-Reconstructed-sheet1.net`.
 - ERC currently reports 142 violations, primarily unconnected U9 pins and incomplete passive wiring. No violations were waived.
 - Corrected the component audit: generic standard components are available; model-specific pin/footprint checks remain distinct from symbol availability.
+- Added source-derived filter wires and labels for the six current-sense paths. ERC now reports 186 open violations, with no dangling-wire violations; remaining violations are primarily unconnected U9/source sections and incomplete sheet-1 components.
+- Verified all 67 supplied U9 symbol pins against all three supplied footprint pad-number sets. The audit is recorded in `ESC_U9_PIN_AUDIT.csv`.
 
 ## Current stopping point
 
-Sheet 1 is in progress, not verified. Next action is source-derived pin/net wiring for the placed current-sense network and ICSP/test-point section, followed by sheet 2 placement.
+Sheet 1 is in progress, not verified. Next action is completing the remaining source sheet-1 components and investigating every ERC violation before sheet 2 placement.
 
 ## Stopping point
 
