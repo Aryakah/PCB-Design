@@ -2,7 +2,7 @@
 	(version "E")
 	(design
 		(source "/home/molla/Desktop/Main/Kicad/PCB-Design/ESC-RefDesign/Microchip-ESC-Sip-Agentbased/ESC-Reconstructed.kicad_sch")
-		(date "2026-11-23T23:26:27")
+		(date "2026-11-23T23:28:45")
 		(tool "Eeschema 10.0.6-10.0.6~ubuntu24.04.1")
 		(sheet
 			(number "1")
@@ -55,6 +55,222 @@
 	)
 	(components
 		(comp
+			(ref "C3")
+			(value "470uF 25V")
+			(description "Unpolarized capacitor")
+			(fields
+				(field
+					(name "Footprint")
+				)
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "Unpolarized capacitor")
+			)
+			(libsource
+				(lib "Device")
+				(part "C")
+				(description "Unpolarized capacitor")
+			)
+			(property
+				(name "Sheetname")
+				(value "Root")
+			)
+			(property
+				(name "Sheetfile")
+				(value "ESC-Reconstructed.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "cap capacitor")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "C_*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "0a4c023c-e516-4d18-b920-c681c83c5b9c")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "C4")
+			(value "0.1uF 25V")
+			(description "Unpolarized capacitor")
+			(fields
+				(field
+					(name "Footprint")
+				)
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "Unpolarized capacitor")
+			)
+			(libsource
+				(lib "Device")
+				(part "C")
+				(description "Unpolarized capacitor")
+			)
+			(property
+				(name "Sheetname")
+				(value "Root")
+			)
+			(property
+				(name "Sheetfile")
+				(value "ESC-Reconstructed.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "cap capacitor")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "C_*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "1713b625-2172-4569-84e8-5e24ff675021")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "C5")
+			(value "0.1uF 25V")
+			(description "Unpolarized capacitor")
+			(fields
+				(field
+					(name "Footprint")
+				)
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "Unpolarized capacitor")
+			)
+			(libsource
+				(lib "Device")
+				(part "C")
+				(description "Unpolarized capacitor")
+			)
+			(property
+				(name "Sheetname")
+				(value "Root")
+			)
+			(property
+				(name "Sheetfile")
+				(value "ESC-Reconstructed.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "cap capacitor")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "C_*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "e68402cb-67d5-43d8-abc3-6fd149089f4b")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "C6")
+			(value "0.1uF 25V")
+			(description "Unpolarized capacitor")
+			(fields
+				(field
+					(name "Footprint")
+				)
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "Unpolarized capacitor")
+			)
+			(libsource
+				(lib "Device")
+				(part "C")
+				(description "Unpolarized capacitor")
+			)
+			(property
+				(name "Sheetname")
+				(value "Root")
+			)
+			(property
+				(name "Sheetfile")
+				(value "ESC-Reconstructed.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "cap capacitor")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "C_*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "0d9081fe-469b-47e3-b611-0fbaac8159f2")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
 			(ref "C39")
 			(value "0.1uF 25V")
 			(description "Unpolarized capacitor")
@@ -93,7 +309,7 @@
 				(names "/")
 				(tstamps "/")
 			)
-			(tstamps "18b1c6af-ae7b-404f-9e21-b7e691c049e8")
+			(tstamps "2e92a567-3a25-4ef4-a69a-05ea7bbcc385")
 			(units
 				(unit
 					(name "A")
@@ -147,7 +363,7 @@
 				(names "/")
 				(tstamps "/")
 			)
-			(tstamps "66b0461b-de18-4e9a-9dc8-14187c55bade")
+			(tstamps "ce264e76-04a0-488e-81b4-8f35a393b3ec")
 			(units
 				(unit
 					(name "A")
@@ -201,7 +417,7 @@
 				(names "/")
 				(tstamps "/")
 			)
-			(tstamps "39175ba7-77b9-442e-9241-cff18bff7351")
+			(tstamps "225553cc-54cf-4a5d-9f4c-4d932b309d59")
 			(units
 				(unit
 					(name "A")
@@ -255,7 +471,7 @@
 				(names "/")
 				(tstamps "/")
 			)
-			(tstamps "02611a0d-6adb-42f8-b910-a85f5416de1b")
+			(tstamps "aab86938-fcca-44eb-8322-b9023a4f5afa")
 			(units
 				(unit
 					(name "A")
@@ -309,7 +525,7 @@
 				(names "/")
 				(tstamps "/")
 			)
-			(tstamps "e372947c-a002-456a-bbcc-81120c2489b5")
+			(tstamps "cc8dd245-7724-4e81-b3bd-55fb6de989d9")
 			(units
 				(unit
 					(name "A")
@@ -363,7 +579,7 @@
 				(names "/")
 				(tstamps "/")
 			)
-			(tstamps "cebc9956-145f-45d8-a5f3-30dc6eda406f")
+			(tstamps "0ff33fd2-4cfa-4752-8ace-930b5266c63c")
 			(units
 				(unit
 					(name "A")
@@ -417,7 +633,7 @@
 				(names "/")
 				(tstamps "/")
 			)
-			(tstamps "7b1ea7d6-ac02-48da-8719-c13281287119")
+			(tstamps "137fd243-2569-4793-9b48-c8e721088177")
 			(units
 				(unit
 					(name "A")
@@ -471,7 +687,7 @@
 				(names "/")
 				(tstamps "/")
 			)
-			(tstamps "7303d5ae-3855-4e43-b24d-fa233141ece8")
+			(tstamps "28b4b82e-f92d-4774-ac9a-7790604759c8")
 			(units
 				(unit
 					(name "A")
@@ -525,7 +741,7 @@
 				(names "/")
 				(tstamps "/")
 			)
-			(tstamps "0f7e229f-6c91-4514-a2d3-782108eaff78")
+			(tstamps "41cb50a1-650a-44de-bd8a-20b01656ca6f")
 			(units
 				(unit
 					(name "A")
@@ -579,7 +795,7 @@
 				(names "/")
 				(tstamps "/")
 			)
-			(tstamps "67c2e6a6-026e-4900-bed7-e4f9a285c736")
+			(tstamps "9793a8e0-ee5f-4e3b-b497-54d2c08f9a29")
 			(units
 				(unit
 					(name "A")
@@ -633,7 +849,7 @@
 				(names "/")
 				(tstamps "/")
 			)
-			(tstamps "ec5ca043-0b21-4ef6-898c-a0ea014c7476")
+			(tstamps "b9458f27-dc82-47be-a310-a9962a96500b")
 			(units
 				(unit
 					(name "A")
@@ -687,7 +903,7 @@
 				(names "/")
 				(tstamps "/")
 			)
-			(tstamps "7893a233-23c2-4b39-bc85-bbdca07014a0")
+			(tstamps "33f81a5d-85be-468b-b154-f3c47192c0e1")
 			(units
 				(unit
 					(name "A")
@@ -741,7 +957,7 @@
 				(names "/")
 				(tstamps "/")
 			)
-			(tstamps "ed63fc60-ddb5-406d-ae43-15a1aca61467")
+			(tstamps "bee07ab0-6bdf-49dc-973e-e1535f6e3ccc")
 			(units
 				(unit
 					(name "A")
@@ -795,7 +1011,7 @@
 				(names "/")
 				(tstamps "/")
 			)
-			(tstamps "1d110fb1-4e1e-48a8-a26e-f42a72c971fd")
+			(tstamps "afdd0013-5bbf-4c8f-8db3-8ca4bc189f06")
 			(units
 				(unit
 					(name "A")
@@ -849,7 +1065,7 @@
 				(names "/")
 				(tstamps "/")
 			)
-			(tstamps "8f6f008a-61e8-4644-86c7-47198274d7f9")
+			(tstamps "e7cf1af5-c370-4eb2-9fcf-16a9e4e444ac")
 			(units
 				(unit
 					(name "A")
@@ -903,7 +1119,7 @@
 				(names "/")
 				(tstamps "/")
 			)
-			(tstamps "6a7001a4-1bc8-4294-84a1-f08bd2b36082")
+			(tstamps "f076113a-aba1-4c13-9b3f-7c9ded59e65d")
 			(units
 				(unit
 					(name "A")
@@ -957,7 +1173,223 @@
 				(names "/")
 				(tstamps "/")
 			)
-			(tstamps "6426cfae-cf53-49d8-84cb-6052454afb99")
+			(tstamps "97eb52c9-4f70-454f-8667-b2afa014f96d")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "C75")
+			(value "1000pF 50V")
+			(description "Unpolarized capacitor")
+			(fields
+				(field
+					(name "Footprint")
+				)
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "Unpolarized capacitor")
+			)
+			(libsource
+				(lib "Device")
+				(part "C")
+				(description "Unpolarized capacitor")
+			)
+			(property
+				(name "Sheetname")
+				(value "Root")
+			)
+			(property
+				(name "Sheetfile")
+				(value "ESC-Reconstructed.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "cap capacitor")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "C_*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "c2e3f5fc-a1f7-43be-8f0e-e91029beac93")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "C76")
+			(value "1000pF 50V")
+			(description "Unpolarized capacitor")
+			(fields
+				(field
+					(name "Footprint")
+				)
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "Unpolarized capacitor")
+			)
+			(libsource
+				(lib "Device")
+				(part "C")
+				(description "Unpolarized capacitor")
+			)
+			(property
+				(name "Sheetname")
+				(value "Root")
+			)
+			(property
+				(name "Sheetfile")
+				(value "ESC-Reconstructed.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "cap capacitor")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "C_*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "9cda9df4-46d4-4020-ac85-f04752d9f19f")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "C78")
+			(value "1000pF 50V")
+			(description "Unpolarized capacitor")
+			(fields
+				(field
+					(name "Footprint")
+				)
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "Unpolarized capacitor")
+			)
+			(libsource
+				(lib "Device")
+				(part "C")
+				(description "Unpolarized capacitor")
+			)
+			(property
+				(name "Sheetname")
+				(value "Root")
+			)
+			(property
+				(name "Sheetfile")
+				(value "ESC-Reconstructed.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "cap capacitor")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "C_*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "73d754cd-57b0-43cc-a46b-a272dba29044")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "C85")
+			(value "0.1uF 16V")
+			(description "Unpolarized capacitor")
+			(fields
+				(field
+					(name "Footprint")
+				)
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "Unpolarized capacitor")
+			)
+			(libsource
+				(lib "Device")
+				(part "C")
+				(description "Unpolarized capacitor")
+			)
+			(property
+				(name "Sheetname")
+				(value "Root")
+			)
+			(property
+				(name "Sheetfile")
+				(value "ESC-Reconstructed.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "cap capacitor")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "C_*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "21bd3f51-4430-4b24-817b-cf9657ed2ca7")
 			(units
 				(unit
 					(name "A")
@@ -1011,7 +1443,7 @@
 				(names "/")
 				(tstamps "/")
 			)
-			(tstamps "f1de6a9e-3e60-4853-b38c-018608c94eb5")
+			(tstamps "0dee7aa5-0848-43fc-982f-f15abd7f32f5")
 			(units
 				(unit
 					(name "A")
@@ -1065,7 +1497,7 @@
 				(names "/")
 				(tstamps "/")
 			)
-			(tstamps "b6433149-eef6-4705-8b04-90bb8d278601")
+			(tstamps "f8f96f8c-ccb9-4fcc-bf84-2a43876130b1")
 			(units
 				(unit
 					(name "A")
@@ -1119,7 +1551,7 @@
 				(names "/")
 				(tstamps "/")
 			)
-			(tstamps "bd7ab793-7874-4157-bbd0-749ec203c7de")
+			(tstamps "7b6d4911-762b-45e9-ac28-1203e1ea62eb")
 			(units
 				(unit
 					(name "A")
@@ -1173,7 +1605,7 @@
 				(names "/")
 				(tstamps "/")
 			)
-			(tstamps "a602dfcd-2dc0-4c8c-a43e-b359aacf356c")
+			(tstamps "33f43294-d98e-457e-9d63-543493681e2b")
 			(units
 				(unit
 					(name "A")
@@ -1227,7 +1659,7 @@
 				(names "/")
 				(tstamps "/")
 			)
-			(tstamps "ed9e9059-bcfe-4bf4-b936-4f6c5b0a3d2f")
+			(tstamps "8bbaaa84-931d-4273-a26e-709b9528704b")
 			(units
 				(unit
 					(name "A")
@@ -1281,7 +1713,7 @@
 				(names "/")
 				(tstamps "/")
 			)
-			(tstamps "983c5054-8023-417e-8693-b8e5dbd849f0")
+			(tstamps "b4c6bc47-2909-4c88-9369-a9cd2ccd6adc")
 			(units
 				(unit
 					(name "A")
@@ -1335,7 +1767,7 @@
 				(names "/")
 				(tstamps "/")
 			)
-			(tstamps "311bad0d-21d6-48f0-a6f7-f95c7277242b")
+			(tstamps "19b95ac7-640e-40fd-af6b-b7db08f81cab")
 			(units
 				(unit
 					(name "A")
@@ -1389,7 +1821,7 @@
 				(names "/")
 				(tstamps "/")
 			)
-			(tstamps "d5126c34-0353-4cbf-b841-15768cd3dd91")
+			(tstamps "392c87cb-ce21-4c08-9bba-df8fcce8b4fb")
 			(units
 				(unit
 					(name "A")
@@ -1443,7 +1875,7 @@
 				(names "/")
 				(tstamps "/")
 			)
-			(tstamps "61813b0c-c34c-46fe-aa74-b2ef45fdd2d2")
+			(tstamps "6487c8e1-01d7-4012-93d4-c9f03e12c678")
 			(units
 				(unit
 					(name "A")
@@ -1497,7 +1929,7 @@
 				(names "/")
 				(tstamps "/")
 			)
-			(tstamps "cb59f868-b2ff-4dcb-8237-7712b4da03c1")
+			(tstamps "e251c46d-a2b8-4782-b619-9d6d66922446")
 			(units
 				(unit
 					(name "A")
@@ -1551,7 +1983,7 @@
 				(names "/")
 				(tstamps "/")
 			)
-			(tstamps "5d4d9f0d-4e27-4a03-ac0c-00590c35da5d")
+			(tstamps "8d2fc672-33af-4827-a403-8fcbfec64405")
 			(units
 				(unit
 					(name "A")
@@ -1605,7 +2037,7 @@
 				(names "/")
 				(tstamps "/")
 			)
-			(tstamps "032dc645-3435-4f93-a8c9-92b8f9171f21")
+			(tstamps "f06f5830-e750-4c53-9133-3fdd0caba34e")
 			(units
 				(unit
 					(name "A")
@@ -1659,7 +2091,7 @@
 				(names "/")
 				(tstamps "/")
 			)
-			(tstamps "738168df-1e4f-4bed-9707-072e9e40e1df")
+			(tstamps "56150037-5430-4d5f-b152-d9165c3909ab")
 			(units
 				(unit
 					(name "A")
@@ -1716,7 +2148,7 @@
 				(names "/")
 				(tstamps "/")
 			)
-			(tstamps "3494c83a-31c6-450c-b809-0ffd3660d5d2")
+			(tstamps "4328e00a-dee7-460b-82f0-5d2a5edfcb45")
 			(units
 				(unit
 					(name "A")
@@ -1735,6 +2167,60 @@
 						)
 						(pin
 							(num "5")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "R1")
+			(value "0R")
+			(description "Resistor")
+			(fields
+				(field
+					(name "Footprint")
+				)
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "Resistor")
+			)
+			(libsource
+				(lib "Device")
+				(part "R")
+				(description "Resistor")
+			)
+			(property
+				(name "Sheetname")
+				(value "Root")
+			)
+			(property
+				(name "Sheetfile")
+				(value "ESC-Reconstructed.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "R res resistor")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "R_*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "013cbee5-5825-4df5-be98-28e0ef6e0135")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
 						)
 					)
 				)
@@ -1779,7 +2265,169 @@
 				(names "/")
 				(tstamps "/")
 			)
-			(tstamps "19a7bb7e-ac1c-4df7-b88e-6df845fe329a")
+			(tstamps "8f25cd67-2055-42a5-8998-1359afc71e4e")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "R9")
+			(value "0R")
+			(description "Resistor")
+			(fields
+				(field
+					(name "Footprint")
+				)
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "Resistor")
+			)
+			(libsource
+				(lib "Device")
+				(part "R")
+				(description "Resistor")
+			)
+			(property
+				(name "Sheetname")
+				(value "Root")
+			)
+			(property
+				(name "Sheetfile")
+				(value "ESC-Reconstructed.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "R res resistor")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "R_*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "5afcc4ac-4d19-445e-9d11-10452a3869b1")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "R11")
+			(value "0R")
+			(description "Resistor")
+			(fields
+				(field
+					(name "Footprint")
+				)
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "Resistor")
+			)
+			(libsource
+				(lib "Device")
+				(part "R")
+				(description "Resistor")
+			)
+			(property
+				(name "Sheetname")
+				(value "Root")
+			)
+			(property
+				(name "Sheetfile")
+				(value "ESC-Reconstructed.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "R res resistor")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "R_*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "97417460-a5ba-44b9-92ab-b3a0210460df")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "R12")
+			(value "0R")
+			(description "Resistor")
+			(fields
+				(field
+					(name "Footprint")
+				)
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "Resistor")
+			)
+			(libsource
+				(lib "Device")
+				(part "R")
+				(description "Resistor")
+			)
+			(property
+				(name "Sheetname")
+				(value "Root")
+			)
+			(property
+				(name "Sheetfile")
+				(value "ESC-Reconstructed.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "R res resistor")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "R_*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "bf9a9e91-d0e9-43f2-b891-48de6f390793")
 			(units
 				(unit
 					(name "A")
@@ -1833,7 +2481,7 @@
 				(names "/")
 				(tstamps "/")
 			)
-			(tstamps "3b2ad070-2bc8-4b4d-abd9-af0d48176bf4")
+			(tstamps "c35b6bed-3ef2-40b0-a427-c2da81c10875")
 			(units
 				(unit
 					(name "A")
@@ -1887,7 +2535,7 @@
 				(names "/")
 				(tstamps "/")
 			)
-			(tstamps "661f2bc7-d762-4bbf-a121-d716d377e717")
+			(tstamps "14b6ce40-39e9-4008-864b-459aee53a7ab")
 			(units
 				(unit
 					(name "A")
@@ -1941,7 +2589,61 @@
 				(names "/")
 				(tstamps "/")
 			)
-			(tstamps "2f0f1c76-9f43-459b-a637-c26e6a8b542c")
+			(tstamps "67ac33c4-bd42-4fce-9339-62281c673640")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "R54")
+			(value "0R")
+			(description "Resistor")
+			(fields
+				(field
+					(name "Footprint")
+				)
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "Resistor")
+			)
+			(libsource
+				(lib "Device")
+				(part "R")
+				(description "Resistor")
+			)
+			(property
+				(name "Sheetname")
+				(value "Root")
+			)
+			(property
+				(name "Sheetfile")
+				(value "ESC-Reconstructed.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "R res resistor")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "R_*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "86310f97-feb3-4243-a9d4-a71a165039d9")
 			(units
 				(unit
 					(name "A")
@@ -1995,7 +2697,7 @@
 				(names "/")
 				(tstamps "/")
 			)
-			(tstamps "5f508f93-9de2-4d61-a5fc-eef523ff7f67")
+			(tstamps "489c89a6-2f5d-4d35-925c-ccabd0bde4dd")
 			(units
 				(unit
 					(name "A")
@@ -2049,7 +2751,7 @@
 				(names "/")
 				(tstamps "/")
 			)
-			(tstamps "0b5c2369-0cd7-44ff-a21e-82bf593c38fe")
+			(tstamps "84ef9366-2d5e-4b1e-8688-95f04f867d1a")
 			(units
 				(unit
 					(name "A")
@@ -2103,7 +2805,7 @@
 				(names "/")
 				(tstamps "/")
 			)
-			(tstamps "9a7022ab-ef00-4e4d-91cc-aa4445b03aa5")
+			(tstamps "1a14f340-f5ef-47c8-aeb9-55dea738bf8e")
 			(units
 				(unit
 					(name "A")
@@ -2157,7 +2859,7 @@
 				(names "/")
 				(tstamps "/")
 			)
-			(tstamps "e7a6628f-025a-4493-b324-78b681a68564")
+			(tstamps "16b690cb-151b-406d-bf56-8714ba742895")
 			(units
 				(unit
 					(name "A")
@@ -2211,7 +2913,7 @@
 				(names "/")
 				(tstamps "/")
 			)
-			(tstamps "d97035a0-dba9-4886-b0dc-b859d2e6e55b")
+			(tstamps "56c07cfa-3f37-41a2-98dc-9ef397b8e29b")
 			(units
 				(unit
 					(name "A")
@@ -2265,7 +2967,7 @@
 				(names "/")
 				(tstamps "/")
 			)
-			(tstamps "9f0dc62e-13bc-4b69-a24b-171f2d7c2a79")
+			(tstamps "d222fa17-0979-45cc-80fc-63a68544a971")
 			(units
 				(unit
 					(name "A")
@@ -2319,7 +3021,7 @@
 				(names "/")
 				(tstamps "/")
 			)
-			(tstamps "a0fa6d03-61e9-4276-852a-a0d3ec04deaf")
+			(tstamps "9d91d07b-ad96-4a83-824c-a55f3a5eb0b0")
 			(units
 				(unit
 					(name "A")
@@ -2373,7 +3075,7 @@
 				(names "/")
 				(tstamps "/")
 			)
-			(tstamps "fd52e31d-d536-4a14-aac3-dfdbe128e5e4")
+			(tstamps "2ab2df23-ca26-4bf9-8e49-bf4a20b7b71d")
 			(units
 				(unit
 					(name "A")
@@ -2427,7 +3129,7 @@
 				(names "/")
 				(tstamps "/")
 			)
-			(tstamps "5f0da353-3b6c-4c64-af85-7392d1975dbd")
+			(tstamps "9cd1f454-9025-403e-8ddd-374c53ac5bd6")
 			(units
 				(unit
 					(name "A")
@@ -2481,7 +3183,7 @@
 				(names "/")
 				(tstamps "/")
 			)
-			(tstamps "7d47e1db-331a-4e91-b1c6-0c72109f3fd9")
+			(tstamps "4fc08a7a-cfce-41dd-a6b2-a1d603cd24bb")
 			(units
 				(unit
 					(name "A")
@@ -2535,7 +3237,7 @@
 				(names "/")
 				(tstamps "/")
 			)
-			(tstamps "1b819218-8a4d-4724-8418-5d14fc3782d9")
+			(tstamps "44d1251c-e36e-489e-b84d-66e48e211dd5")
 			(units
 				(unit
 					(name "A")
@@ -2589,7 +3291,7 @@
 				(names "/")
 				(tstamps "/")
 			)
-			(tstamps "0e56e5d7-abf3-429f-afa3-8454ca5a5440")
+			(tstamps "ff03b5a2-0f2b-4751-a947-d431b4da4b22")
 			(units
 				(unit
 					(name "A")
@@ -2643,7 +3345,7 @@
 				(names "/")
 				(tstamps "/")
 			)
-			(tstamps "cc4964d1-7a61-42d4-b5d9-d9b32f9fe443")
+			(tstamps "20b93ec4-2b26-43b8-ab76-30b3341d21a4")
 			(units
 				(unit
 					(name "A")
@@ -2697,7 +3399,7 @@
 				(names "/")
 				(tstamps "/")
 			)
-			(tstamps "747989ac-a614-4a74-a255-99b964bfbe53")
+			(tstamps "0c1b95f8-1d89-43bf-887d-89000fecf2b1")
 			(units
 				(unit
 					(name "A")
@@ -2751,7 +3453,655 @@
 				(names "/")
 				(tstamps "/")
 			)
-			(tstamps "ab471444-15a4-43db-bcc4-73e5aaf46da3")
+			(tstamps "5ddc4951-7c97-4820-b603-42949216d279")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "R110")
+			(value "18k")
+			(description "Resistor")
+			(fields
+				(field
+					(name "Footprint")
+				)
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "Resistor")
+			)
+			(libsource
+				(lib "Device")
+				(part "R")
+				(description "Resistor")
+			)
+			(property
+				(name "Sheetname")
+				(value "Root")
+			)
+			(property
+				(name "Sheetfile")
+				(value "ESC-Reconstructed.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "R res resistor")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "R_*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "1eae3215-4eb6-475c-af00-df1aaa18f202")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "R111")
+			(value "18k")
+			(description "Resistor")
+			(fields
+				(field
+					(name "Footprint")
+				)
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "Resistor")
+			)
+			(libsource
+				(lib "Device")
+				(part "R")
+				(description "Resistor")
+			)
+			(property
+				(name "Sheetname")
+				(value "Root")
+			)
+			(property
+				(name "Sheetfile")
+				(value "ESC-Reconstructed.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "R res resistor")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "R_*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "0dddc4ff-ed59-4ac4-a898-084ff2d2ef66")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "R112")
+			(value "18k")
+			(description "Resistor")
+			(fields
+				(field
+					(name "Footprint")
+				)
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "Resistor")
+			)
+			(libsource
+				(lib "Device")
+				(part "R")
+				(description "Resistor")
+			)
+			(property
+				(name "Sheetname")
+				(value "Root")
+			)
+			(property
+				(name "Sheetfile")
+				(value "ESC-Reconstructed.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "R res resistor")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "R_*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "7fbcd5fc-a214-4f6d-8424-678ff332b354")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "R114")
+			(value "100R")
+			(description "Resistor")
+			(fields
+				(field
+					(name "Footprint")
+				)
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "Resistor")
+			)
+			(libsource
+				(lib "Device")
+				(part "R")
+				(description "Resistor")
+			)
+			(property
+				(name "Sheetname")
+				(value "Root")
+			)
+			(property
+				(name "Sheetfile")
+				(value "ESC-Reconstructed.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "R res resistor")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "R_*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "5c5b6998-c2e6-4fa9-8d10-bf6adfb4e956")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "R115")
+			(value "100R")
+			(description "Resistor")
+			(fields
+				(field
+					(name "Footprint")
+				)
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "Resistor")
+			)
+			(libsource
+				(lib "Device")
+				(part "R")
+				(description "Resistor")
+			)
+			(property
+				(name "Sheetname")
+				(value "Root")
+			)
+			(property
+				(name "Sheetfile")
+				(value "ESC-Reconstructed.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "R res resistor")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "R_*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "e047d7aa-22ea-45a5-9b19-2a7b49adc8c8")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "R118")
+			(value "100R")
+			(description "Resistor")
+			(fields
+				(field
+					(name "Footprint")
+				)
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "Resistor")
+			)
+			(libsource
+				(lib "Device")
+				(part "R")
+				(description "Resistor")
+			)
+			(property
+				(name "Sheetname")
+				(value "Root")
+			)
+			(property
+				(name "Sheetfile")
+				(value "ESC-Reconstructed.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "R res resistor")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "R_*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "54a94c67-31f2-42eb-871d-b49ad5adc854")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "R119")
+			(value "1.8k")
+			(description "Resistor")
+			(fields
+				(field
+					(name "Footprint")
+				)
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "Resistor")
+			)
+			(libsource
+				(lib "Device")
+				(part "R")
+				(description "Resistor")
+			)
+			(property
+				(name "Sheetname")
+				(value "Root")
+			)
+			(property
+				(name "Sheetfile")
+				(value "ESC-Reconstructed.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "R res resistor")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "R_*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "dee30d31-39a7-4e88-b8f0-3b0a3352409c")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "R120")
+			(value "1.8k")
+			(description "Resistor")
+			(fields
+				(field
+					(name "Footprint")
+				)
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "Resistor")
+			)
+			(libsource
+				(lib "Device")
+				(part "R")
+				(description "Resistor")
+			)
+			(property
+				(name "Sheetname")
+				(value "Root")
+			)
+			(property
+				(name "Sheetfile")
+				(value "ESC-Reconstructed.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "R res resistor")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "R_*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "cc715dc6-4c3d-480a-a559-07bea9087827")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "R121")
+			(value "1.8k")
+			(description "Resistor")
+			(fields
+				(field
+					(name "Footprint")
+				)
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "Resistor")
+			)
+			(libsource
+				(lib "Device")
+				(part "R")
+				(description "Resistor")
+			)
+			(property
+				(name "Sheetname")
+				(value "Root")
+			)
+			(property
+				(name "Sheetfile")
+				(value "ESC-Reconstructed.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "R res resistor")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "R_*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "3d1aa507-eb65-43f2-a514-3e6c10c13a23")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "R128")
+			(value "18k")
+			(description "Resistor")
+			(fields
+				(field
+					(name "Footprint")
+				)
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "Resistor")
+			)
+			(libsource
+				(lib "Device")
+				(part "R")
+				(description "Resistor")
+			)
+			(property
+				(name "Sheetname")
+				(value "Root")
+			)
+			(property
+				(name "Sheetfile")
+				(value "ESC-Reconstructed.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "R res resistor")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "R_*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "4dcfd16a-6836-45cb-b1c9-0379c09f73f1")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "R133")
+			(value "100R")
+			(description "Resistor")
+			(fields
+				(field
+					(name "Footprint")
+				)
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "Resistor")
+			)
+			(libsource
+				(lib "Device")
+				(part "R")
+				(description "Resistor")
+			)
+			(property
+				(name "Sheetname")
+				(value "Root")
+			)
+			(property
+				(name "Sheetfile")
+				(value "ESC-Reconstructed.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "R res resistor")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "R_*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "49ff55fa-4a21-4f3f-8066-dcafa131d2ec")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "R137")
+			(value "1.8k")
+			(description "Resistor")
+			(fields
+				(field
+					(name "Footprint")
+				)
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "Resistor")
+			)
+			(libsource
+				(lib "Device")
+				(part "R")
+				(description "Resistor")
+			)
+			(property
+				(name "Sheetname")
+				(value "Root")
+			)
+			(property
+				(name "Sheetfile")
+				(value "ESC-Reconstructed.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "R res resistor")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "R_*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "c325fa92-b0d8-467d-ba59-081381254e8f")
 			(units
 				(unit
 					(name "A")
@@ -2805,7 +4155,7 @@
 				(names "/")
 				(tstamps "/")
 			)
-			(tstamps "b1f2f6ae-80e2-45fa-8606-32f4d98eb0a1")
+			(tstamps "53f2b1c0-09c4-40bd-88b0-c673d4cc6891")
 			(units
 				(unit
 					(name "A")
@@ -2859,7 +4209,7 @@
 				(names "/")
 				(tstamps "/")
 			)
-			(tstamps "52d62c09-686a-4fd6-be74-c7fcb156d971")
+			(tstamps "6f4158cf-a4fe-473f-9387-959ca3e494f5")
 			(units
 				(unit
 					(name "A")
@@ -2913,7 +4263,7 @@
 				(names "/")
 				(tstamps "/")
 			)
-			(tstamps "b68a6c54-5ae9-420c-bd94-80344f266663")
+			(tstamps "62cd35ac-26be-435e-bd25-72d368eaf2cc")
 			(units
 				(unit
 					(name "A")
@@ -2967,7 +4317,7 @@
 				(names "/")
 				(tstamps "/")
 			)
-			(tstamps "299c84dc-fb19-4519-855e-2571a2ece837")
+			(tstamps "d403218d-d97e-4c06-b427-1d9deae73b32")
 			(units
 				(unit
 					(name "A")
@@ -3021,7 +4371,7 @@
 				(names "/")
 				(tstamps "/")
 			)
-			(tstamps "bbde89b5-d307-4145-ad30-68d27d312fdf")
+			(tstamps "270c0201-2926-4327-b474-6a89aa13a885")
 			(units
 				(unit
 					(name "A")
@@ -3075,7 +4425,7 @@
 				(names "/")
 				(tstamps "/")
 			)
-			(tstamps "c3d2a891-a943-4fab-a71c-83b8214a2e39")
+			(tstamps "82c3c548-e88f-4437-a090-5d0eba9f1674")
 			(units
 				(unit
 					(name "A")
@@ -3129,7 +4479,7 @@
 				(names "/")
 				(tstamps "/")
 			)
-			(tstamps "54a46ce3-f069-4108-b754-975a626b120f")
+			(tstamps "09bf8b13-cdc0-4171-9779-aecce09b668c")
 			(units
 				(unit
 					(name "A")
@@ -3183,7 +4533,7 @@
 				(names "/")
 				(tstamps "/")
 			)
-			(tstamps "c53beddc-a882-4dc9-86da-db3e8e505006")
+			(tstamps "8446ee77-fb3b-4153-b7a1-bca383bc172e")
 			(units
 				(unit
 					(name "A")
@@ -3237,7 +4587,7 @@
 				(names "/")
 				(tstamps "/")
 			)
-			(tstamps "653879bf-1813-4044-8c66-0d85ae2e75eb")
+			(tstamps "bc26bf77-9123-4f36-bd33-157a3abb9c68")
 			(units
 				(unit
 					(name "A")
@@ -3291,7 +4641,7 @@
 				(names "/")
 				(tstamps "/")
 			)
-			(tstamps "52304f13-fd29-4ff8-9c86-1af683eb6ec7")
+			(tstamps "1c02a66a-83c7-4ebe-9d9b-4143b3b9fa8d")
 			(units
 				(unit
 					(name "A")
@@ -3345,7 +4695,7 @@
 				(names "/")
 				(tstamps "/")
 			)
-			(tstamps "b834b6ab-3121-417f-bc87-baf5c4004a83")
+			(tstamps "fe07906f-581d-49a2-86ec-81415849f794")
 			(units
 				(unit
 					(name "A")
@@ -3399,7 +4749,7 @@
 				(names "/")
 				(tstamps "/")
 			)
-			(tstamps "48b80b75-3d36-40ec-a7a1-5e99b24a9206")
+			(tstamps "c104859c-46cb-42b6-9865-fa55bb53677f")
 			(units
 				(unit
 					(name "A")
@@ -3453,7 +4803,7 @@
 				(names "/")
 				(tstamps "/")
 			)
-			(tstamps "0748c198-9678-4218-9916-e3b5a3d0dce3")
+			(tstamps "fef7be4c-096f-4cc7-a832-9d532e8989c6")
 			(units
 				(unit
 					(name "A")
@@ -3507,7 +4857,61 @@
 				(names "/")
 				(tstamps "/")
 			)
-			(tstamps "f60f69e1-cb6e-4d10-95c7-542b71d324b2")
+			(tstamps "b086e553-a3de-4358-94c4-10df46cad3f0")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "R187")
+			(value "6.8k")
+			(description "Resistor")
+			(fields
+				(field
+					(name "Footprint")
+				)
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "Resistor")
+			)
+			(libsource
+				(lib "Device")
+				(part "R")
+				(description "Resistor")
+			)
+			(property
+				(name "Sheetname")
+				(value "Root")
+			)
+			(property
+				(name "Sheetfile")
+				(value "ESC-Reconstructed.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "R res resistor")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "R_*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "3f8613dd-81e2-46a1-a764-4a9195530a05")
 			(units
 				(unit
 					(name "A")
@@ -3561,7 +4965,7 @@
 				(names "/")
 				(tstamps "/")
 			)
-			(tstamps "a72c8707-29d2-4d78-b3ce-05efc4c174f6")
+			(tstamps "6563f629-9071-4678-b0d6-1c52b3b35309")
 			(units
 				(unit
 					(name "A")
@@ -3615,7 +5019,7 @@
 				(names "/")
 				(tstamps "/")
 			)
-			(tstamps "52d13ecd-cc41-46cd-bfdd-afc3e4da1c90")
+			(tstamps "cbd59100-8dd2-4406-9161-8932e880311c")
 			(units
 				(unit
 					(name "A")
@@ -3669,7 +5073,7 @@
 				(names "/")
 				(tstamps "/")
 			)
-			(tstamps "fd8bb0e2-a35f-4c26-b23b-7d3819ae1d65")
+			(tstamps "c28ec041-f3bb-49eb-9f1e-93aaa5b695d7")
 			(units
 				(unit
 					(name "A")
@@ -3729,7 +5133,7 @@
 				(names "/")
 				(tstamps "/")
 			)
-			(tstamps "6f1d27fe-3994-44ea-bbc4-062ca60eb6c3")
+			(tstamps "1ce02127-7f2c-45a6-b577-9731a95980d5")
 			(units
 				(unit
 					(name "A")
@@ -3786,7 +5190,7 @@
 				(names "/")
 				(tstamps "/")
 			)
-			(tstamps "3ddec4ea-1ce2-4ded-9e75-6831c4eddd8a")
+			(tstamps "7c63be54-7965-4b55-bdc1-0d6f66fe9933")
 			(units
 				(unit
 					(name "A")
@@ -3843,7 +5247,7 @@
 				(names "/")
 				(tstamps "/")
 			)
-			(tstamps "a0b300b2-1bc2-45b0-bd8c-8de679c2c579")
+			(tstamps "c3e6dc9d-c69e-4499-a114-234e725323f9")
 			(units
 				(unit
 					(name "A")
@@ -3900,7 +5304,7 @@
 				(names "/")
 				(tstamps "/")
 			)
-			(tstamps "1f83959e-cb4a-4874-81f5-5cfc2292bf6a")
+			(tstamps "575dec98-fc35-4c18-9f78-f7c48c631733")
 			(units
 				(unit
 					(name "A")
@@ -3951,7 +5355,7 @@
 				(names "/")
 				(tstamps "/")
 			)
-			(tstamps "ed0f5a9d-03be-40b1-8467-119dfa0463c1")
+			(tstamps "59efac5a-45c0-4a7b-be96-b7035a8bb520")
 			(units
 				(unit
 					(name "A")
@@ -4690,6 +6094,16 @@
 	(nets
 		(net
 			(code "1")
+			(name "/+3.3V_EXT")
+			(class "Default")
+			(node
+				(ref "R54")
+				(pin "2")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "2")
 			(name "/+5V")
 			(class "Default")
 			(node
@@ -4700,9 +6114,19 @@
 			)
 		)
 		(net
-			(code "2")
+			(code "3")
 			(name "/AD_PWM_IN1")
 			(class "Default")
+			(node
+				(ref "R1")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "R1")
+				(pin "2")
+				(pintype "passive")
+			)
 			(node
 				(ref "U9")
 				(pin "30")
@@ -4711,9 +6135,19 @@
 			)
 		)
 		(net
-			(code "3")
+			(code "4")
 			(name "/AD_PWM_IN2")
 			(class "Default")
+			(node
+				(ref "R11")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "R11")
+				(pin "2")
+				(pintype "passive")
+			)
 			(node
 				(ref "U9")
 				(pin "27")
@@ -4722,7 +6156,7 @@
 			)
 		)
 		(net
-			(code "4")
+			(code "5")
 			(name "/AUX1")
 			(class "Default")
 			(node
@@ -4733,7 +6167,7 @@
 			)
 		)
 		(net
-			(code "5")
+			(code "6")
 			(name "/AUX2")
 			(class "Default")
 			(node
@@ -4744,7 +6178,7 @@
 			)
 		)
 		(net
-			(code "6")
+			(code "7")
 			(name "/AUX3")
 			(class "Default")
 			(node
@@ -4755,11 +6189,21 @@
 			)
 		)
 		(net
-			(code "7")
+			(code "8")
 			(name "/AVDD")
 			(class "Default")
 			(node
 				(ref "C39")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "C4")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "C5")
 				(pin "1")
 				(pintype "passive")
 			)
@@ -4785,6 +6229,11 @@
 			)
 			(node
 				(ref "C58")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "C6")
 				(pin "1")
 				(pintype "passive")
 			)
@@ -4850,7 +6299,7 @@
 			)
 		)
 		(net
-			(code "8")
+			(code "9")
 			(name "/AVSS")
 			(class "Default")
 			(node
@@ -4889,7 +6338,17 @@
 				(pintype "passive")
 			)
 			(node
+				(ref "C3")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
 				(ref "C39")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "C4")
 				(pin "2")
 				(pintype "passive")
 			)
@@ -4905,6 +6364,11 @@
 			)
 			(node
 				(ref "C49")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "C5")
 				(pin "2")
 				(pintype "passive")
 			)
@@ -4949,6 +6413,11 @@
 				(pintype "passive")
 			)
 			(node
+				(ref "C6")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
 				(ref "C60")
 				(pin "2")
 				(pintype "passive")
@@ -4974,9 +6443,54 @@
 				(pintype "passive")
 			)
 			(node
+				(ref "C85")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
 				(ref "J6")
 				(pin "3")
 				(pinfunction "Pin_3_3")
+				(pintype "passive")
+			)
+			(node
+				(ref "R114")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "R115")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "R118")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "R119")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "R120")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "R121")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "R133")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "R137")
+				(pin "1")
 				(pintype "passive")
 			)
 			(node
@@ -4992,6 +6506,11 @@
 			(node
 				(ref "R159")
 				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "R187")
+				(pin "1")
 				(pintype "passive")
 			)
 			(node
@@ -5038,7 +6557,7 @@
 			)
 		)
 		(net
-			(code "9")
+			(code "10")
 			(name "/CANH")
 			(class "Default")
 			(node
@@ -5049,7 +6568,7 @@
 			)
 		)
 		(net
-			(code "10")
+			(code "11")
 			(name "/CANL")
 			(class "Default")
 			(node
@@ -5060,7 +6579,7 @@
 			)
 		)
 		(net
-			(code "11")
+			(code "12")
 			(name "/CAN_RXD")
 			(class "Default")
 			(node
@@ -5071,7 +6590,7 @@
 			)
 		)
 		(net
-			(code "12")
+			(code "13")
 			(name "/CAP1")
 			(class "Default")
 			(node
@@ -5082,7 +6601,7 @@
 			)
 		)
 		(net
-			(code "13")
+			(code "14")
 			(name "/CAP2")
 			(class "Default")
 			(node
@@ -5093,7 +6612,7 @@
 			)
 		)
 		(net
-			(code "14")
+			(code "15")
 			(name "/HSA")
 			(class "Default")
 			(node
@@ -5109,7 +6628,7 @@
 			)
 		)
 		(net
-			(code "15")
+			(code "16")
 			(name "/HSB")
 			(class "Default")
 			(node
@@ -5125,7 +6644,7 @@
 			)
 		)
 		(net
-			(code "16")
+			(code "17")
 			(name "/HSC")
 			(class "Default")
 			(node
@@ -5141,7 +6660,7 @@
 			)
 		)
 		(net
-			(code "17")
+			(code "18")
 			(name "/HS_GATE_A")
 			(class "Default")
 			(node
@@ -5161,7 +6680,7 @@
 			)
 		)
 		(net
-			(code "18")
+			(code "19")
 			(name "/HS_GATE_B")
 			(class "Default")
 			(node
@@ -5181,7 +6700,7 @@
 			)
 		)
 		(net
-			(code "19")
+			(code "20")
 			(name "/HS_GATE_C")
 			(class "Default")
 			(node
@@ -5201,11 +6720,16 @@
 			)
 		)
 		(net
-			(code "20")
+			(code "21")
 			(name "/HVDD")
 			(class "Default")
 			(node
 				(ref "C50")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "R9")
 				(pin "1")
 				(pintype "passive")
 			)
@@ -5217,7 +6741,7 @@
 			)
 		)
 		(net
-			(code "21")
+			(code "22")
 			(name "/HVSS")
 			(class "Default")
 			(node
@@ -5234,7 +6758,7 @@
 			)
 		)
 		(net
-			(code "22")
+			(code "23")
 			(name "/IA")
 			(class "Default")
 			(node
@@ -5255,7 +6779,7 @@
 			)
 		)
 		(net
-			(code "23")
+			(code "24")
 			(name "/IB")
 			(class "Default")
 			(node
@@ -5276,7 +6800,7 @@
 			)
 		)
 		(net
-			(code "24")
+			(code "25")
 			(name "/IBUS")
 			(class "Default")
 			(node
@@ -5297,7 +6821,7 @@
 			)
 		)
 		(net
-			(code "25")
+			(code "26")
 			(name "/IBUS_FILT")
 			(class "Default")
 			(node
@@ -5308,9 +6832,14 @@
 			)
 		)
 		(net
-			(code "26")
+			(code "27")
 			(name "/LED")
 			(class "Default")
+			(node
+				(ref "R187")
+				(pin "2")
+				(pintype "passive")
+			)
 			(node
 				(ref "U9")
 				(pin "29")
@@ -5319,7 +6848,7 @@
 			)
 		)
 		(net
-			(code "27")
+			(code "28")
 			(name "/LSA")
 			(class "Default")
 			(node
@@ -5335,7 +6864,7 @@
 			)
 		)
 		(net
-			(code "28")
+			(code "29")
 			(name "/LSB")
 			(class "Default")
 			(node
@@ -5351,7 +6880,7 @@
 			)
 		)
 		(net
-			(code "29")
+			(code "30")
 			(name "/LSC")
 			(class "Default")
 			(node
@@ -5367,7 +6896,7 @@
 			)
 		)
 		(net
-			(code "30")
+			(code "31")
 			(name "/LS_GATE_A")
 			(class "Default")
 			(node
@@ -5387,7 +6916,7 @@
 			)
 		)
 		(net
-			(code "31")
+			(code "32")
 			(name "/LS_GATE_B")
 			(class "Default")
 			(node
@@ -5407,7 +6936,7 @@
 			)
 		)
 		(net
-			(code "32")
+			(code "33")
 			(name "/LS_GATE_C")
 			(class "Default")
 			(node
@@ -5427,7 +6956,7 @@
 			)
 		)
 		(net
-			(code "33")
+			(code "34")
 			(name "/MCLR")
 			(class "Default")
 			(node
@@ -5464,7 +6993,7 @@
 			)
 		)
 		(net
-			(code "34")
+			(code "35")
 			(name "/OA1IN+")
 			(class "Default")
 			(node
@@ -5475,7 +7004,7 @@
 			)
 		)
 		(net
-			(code "35")
+			(code "36")
 			(name "/OA1IN-")
 			(class "Default")
 			(node
@@ -5491,7 +7020,7 @@
 			)
 		)
 		(net
-			(code "36")
+			(code "37")
 			(name "/OA2IN+")
 			(class "Default")
 			(node
@@ -5502,7 +7031,7 @@
 			)
 		)
 		(net
-			(code "37")
+			(code "38")
 			(name "/OA2IN-")
 			(class "Default")
 			(node
@@ -5513,7 +7042,7 @@
 			)
 		)
 		(net
-			(code "38")
+			(code "39")
 			(name "/OA3IN+")
 			(class "Default")
 			(node
@@ -5524,7 +7053,7 @@
 			)
 		)
 		(net
-			(code "39")
+			(code "40")
 			(name "/OA3IN-")
 			(class "Default")
 			(node
@@ -5535,7 +7064,7 @@
 			)
 		)
 		(net
-			(code "40")
+			(code "41")
 			(name "/PGC")
 			(class "Default")
 			(node
@@ -5552,7 +7081,7 @@
 			)
 		)
 		(net
-			(code "41")
+			(code "42")
 			(name "/PGD")
 			(class "Default")
 			(node
@@ -5569,7 +7098,7 @@
 			)
 		)
 		(net
-			(code "42")
+			(code "43")
 			(name "/PHASE_A")
 			(class "Default")
 			(node
@@ -5588,9 +7117,40 @@
 				(pintype "passive")
 			)
 			(node
+				(ref "C85")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "R110")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "R128")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "R133")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "R137")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
 				(ref "R154")
 				(pin "2")
 				(pintype "passive")
+			)
+			(node
+				(ref "U9")
+				(pin "13")
+				(pinfunction "AN12/ANN0/RP48/RC0_13")
+				(pintype "bidirectional")
 			)
 			(node
 				(ref "U9")
@@ -5600,7 +7160,7 @@
 			)
 		)
 		(net
-			(code "43")
+			(code "44")
 			(name "/PHASE_B")
 			(class "Default")
 			(node
@@ -5619,6 +7179,11 @@
 				(pintype "passive")
 			)
 			(node
+				(ref "R112")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
 				(ref "R156")
 				(pin "2")
 				(pintype "passive")
@@ -5631,7 +7196,7 @@
 			)
 		)
 		(net
-			(code "44")
+			(code "45")
 			(name "/PHASE_C")
 			(class "Default")
 			(node
@@ -5650,6 +7215,11 @@
 				(pintype "passive")
 			)
 			(node
+				(ref "R111")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
 				(ref "R153")
 				(pin "2")
 				(pintype "passive")
@@ -5662,7 +7232,7 @@
 			)
 		)
 		(net
-			(code "45")
+			(code "46")
 			(name "/RSVD1")
 			(class "Default")
 			(node
@@ -5673,7 +7243,7 @@
 			)
 		)
 		(net
-			(code "46")
+			(code "47")
 			(name "/RSVD2")
 			(class "Default")
 			(node
@@ -5684,7 +7254,7 @@
 			)
 		)
 		(net
-			(code "47")
+			(code "48")
 			(name "/SHUNT_IA_N")
 			(class "Default")
 			(node
@@ -5699,7 +7269,7 @@
 			)
 		)
 		(net
-			(code "48")
+			(code "49")
 			(name "/SHUNT_IA_P")
 			(class "Default")
 			(node
@@ -5714,7 +7284,7 @@
 			)
 		)
 		(net
-			(code "49")
+			(code "50")
 			(name "/SHUNT_IBUS_N")
 			(class "Default")
 			(node
@@ -5729,7 +7299,7 @@
 			)
 		)
 		(net
-			(code "50")
+			(code "51")
 			(name "/SHUNT_IBUS_P")
 			(class "Default")
 			(node
@@ -5744,7 +7314,7 @@
 			)
 		)
 		(net
-			(code "51")
+			(code "52")
 			(name "/SHUNT_IB_N")
 			(class "Default")
 			(node
@@ -5759,7 +7329,7 @@
 			)
 		)
 		(net
-			(code "52")
+			(code "53")
 			(name "/SHUNT_IB_P")
 			(class "Default")
 			(node
@@ -5774,7 +7344,7 @@
 			)
 		)
 		(net
-			(code "53")
+			(code "54")
 			(name "/TEMP")
 			(class "Default")
 			(node
@@ -5785,7 +7355,7 @@
 			)
 		)
 		(net
-			(code "54")
+			(code "55")
 			(name "/TP13")
 			(class "Default")
 			(node
@@ -5796,7 +7366,7 @@
 			)
 		)
 		(net
-			(code "55")
+			(code "56")
 			(name "/TP19")
 			(class "Default")
 			(node
@@ -5807,9 +7377,19 @@
 			)
 		)
 		(net
-			(code "56")
+			(code "57")
 			(name "/UART_PWM")
 			(class "Default")
+			(node
+				(ref "R12")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "R12")
+				(pin "2")
+				(pintype "passive")
+			)
 			(node
 				(ref "U9")
 				(pin "21")
@@ -5818,9 +7398,19 @@
 			)
 		)
 		(net
-			(code "57")
+			(code "58")
 			(name "/VA")
 			(class "Default")
+			(node
+				(ref "R114")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "R119")
+				(pin "2")
+				(pintype "passive")
+			)
 			(node
 				(ref "U9")
 				(pin "47")
@@ -5829,9 +7419,19 @@
 			)
 		)
 		(net
-			(code "58")
+			(code "59")
 			(name "/VB")
 			(class "Default")
+			(node
+				(ref "R118")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "R121")
+				(pin "2")
+				(pintype "passive")
+			)
 			(node
 				(ref "U9")
 				(pin "46")
@@ -5840,7 +7440,7 @@
 			)
 		)
 		(net
-			(code "59")
+			(code "60")
 			(name "/VBA")
 			(class "Default")
 			(node
@@ -5851,7 +7451,7 @@
 			)
 		)
 		(net
-			(code "60")
+			(code "61")
 			(name "/VBB")
 			(class "Default")
 			(node
@@ -5862,7 +7462,7 @@
 			)
 		)
 		(net
-			(code "61")
+			(code "62")
 			(name "/VBC")
 			(class "Default")
 			(node
@@ -5873,7 +7473,7 @@
 			)
 		)
 		(net
-			(code "62")
+			(code "63")
 			(name "/VBOOT")
 			(class "Default")
 			(node
@@ -5914,9 +7514,19 @@
 			)
 		)
 		(net
-			(code "63")
+			(code "64")
 			(name "/VC")
 			(class "Default")
+			(node
+				(ref "R115")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "R120")
+				(pin "2")
+				(pintype "passive")
+			)
 			(node
 				(ref "U9")
 				(pin "45")
@@ -5925,9 +7535,34 @@
 			)
 		)
 		(net
-			(code "64")
+			(code "65")
+			(name "/VDC")
+			(class "Default")
+			(node
+				(ref "C3")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "R128")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "R9")
+				(pin "2")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "66")
 			(name "/VREG")
 			(class "Default")
+			(node
+				(ref "R54")
+				(pin "1")
+				(pintype "passive")
+			)
 			(node
 				(ref "U9")
 				(pin "6")
@@ -5936,18 +7571,37 @@
 			)
 		)
 		(net
-			(code "65")
-			(name "/V_BUS")
+			(code "67")
+			(name "/V_A")
 			(class "Default")
 			(node
-				(ref "U9")
-				(pin "13")
-				(pinfunction "AN12/ANN0/RP48/RC0_13")
-				(pintype "bidirectional")
+				(ref "R110")
+				(pin "1")
+				(pintype "passive")
 			)
 		)
 		(net
-			(code "66")
+			(code "68")
+			(name "/V_B")
+			(class "Default")
+			(node
+				(ref "R112")
+				(pin "1")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "69")
+			(name "/V_C")
+			(class "Default")
+			(node
+				(ref "R111")
+				(pin "1")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "70")
 			(name "/WAKE")
 			(class "Default")
 			(node
@@ -5958,7 +7612,7 @@
 			)
 		)
 		(net
-			(code "67")
+			(code "71")
 			(name "/dsPIC_DEBUG_RX")
 			(class "Default")
 			(node
@@ -5969,7 +7623,7 @@
 			)
 		)
 		(net
-			(code "68")
+			(code "72")
 			(name "/dsPIC_DEBUG_TX")
 			(class "Default")
 			(node
@@ -5980,7 +7634,7 @@
 			)
 		)
 		(net
-			(code "69")
+			(code "73")
 			(name "Net-(C46-Pad1)")
 			(class "Default")
 			(node
@@ -6000,7 +7654,7 @@
 			)
 		)
 		(net
-			(code "70")
+			(code "74")
 			(name "Net-(C55-Pad1)")
 			(class "Default")
 			(node
@@ -6020,7 +7674,7 @@
 			)
 		)
 		(net
-			(code "71")
+			(code "75")
 			(name "Net-(C65-Pad1)")
 			(class "Default")
 			(node
@@ -6040,7 +7694,7 @@
 			)
 		)
 		(net
-			(code "72")
+			(code "76")
 			(name "Net-(R22-Pad2)")
 			(class "Default")
 			(node
@@ -6055,7 +7709,7 @@
 			)
 		)
 		(net
-			(code "73")
+			(code "77")
 			(name "Net-(R58-Pad2)")
 			(class "Default")
 			(node
@@ -6070,7 +7724,7 @@
 			)
 		)
 		(net
-			(code "74")
+			(code "78")
 			(name "Net-(R59-Pad2)")
 			(class "Default")
 			(node
@@ -6085,7 +7739,7 @@
 			)
 		)
 		(net
-			(code "75")
+			(code "79")
 			(name "Net-(R68-Pad2)")
 			(class "Default")
 			(node
@@ -6100,7 +7754,7 @@
 			)
 		)
 		(net
-			(code "76")
+			(code "80")
 			(name "Net-(R74-Pad2)")
 			(class "Default")
 			(node
@@ -6115,7 +7769,7 @@
 			)
 		)
 		(net
-			(code "77")
+			(code "81")
 			(name "Net-(R75-Pad2)")
 			(class "Default")
 			(node
@@ -6130,7 +7784,7 @@
 			)
 		)
 		(net
-			(code "78")
+			(code "82")
 			(name "Net-(R84-Pad2)")
 			(class "Default")
 			(node
@@ -6145,7 +7799,7 @@
 			)
 		)
 		(net
-			(code "79")
+			(code "83")
 			(name "Net-(R91-Pad2)")
 			(class "Default")
 			(node
@@ -6160,7 +7814,7 @@
 			)
 		)
 		(net
-			(code "80")
+			(code "84")
 			(name "Net-(R92-Pad2)")
 			(class "Default")
 			(node
@@ -6175,7 +7829,67 @@
 			)
 		)
 		(net
-			(code "81")
+			(code "85")
+			(name "unconnected-(C75-Pad1)")
+			(class "Default")
+			(node
+				(ref "C75")
+				(pin "1")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "86")
+			(name "unconnected-(C75-Pad2)")
+			(class "Default")
+			(node
+				(ref "C75")
+				(pin "2")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "87")
+			(name "unconnected-(C76-Pad1)")
+			(class "Default")
+			(node
+				(ref "C76")
+				(pin "1")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "88")
+			(name "unconnected-(C76-Pad2)")
+			(class "Default")
+			(node
+				(ref "C76")
+				(pin "2")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "89")
+			(name "unconnected-(C78-Pad1)")
+			(class "Default")
+			(node
+				(ref "C78")
+				(pin "1")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "90")
+			(name "unconnected-(C78-Pad2)")
+			(class "Default")
+			(node
+				(ref "C78")
+				(pin "2")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "91")
 			(name "unconnected-(U9-N{slash}C-Pad10)")
 			(class "Default")
 			(node
@@ -6186,7 +7900,7 @@
 			)
 		)
 		(net
-			(code "82")
+			(code "92")
 			(name "unconnected-(U9-N{slash}C-Pad11)")
 			(class "Default")
 			(node
@@ -6197,7 +7911,7 @@
 			)
 		)
 		(net
-			(code "83")
+			(code "93")
 			(name "unconnected-(U9-N{slash}C-Pad53)")
 			(class "Default")
 			(node
@@ -6208,7 +7922,7 @@
 			)
 		)
 		(net
-			(code "84")
+			(code "94")
 			(name "unconnected-(U9-N{slash}C-Pad54)")
 			(class "Default")
 			(node
@@ -6219,7 +7933,7 @@
 			)
 		)
 		(net
-			(code "85")
+			(code "95")
 			(name "unconnected-(U9-N{slash}C-Pad67)")
 			(class "Default")
 			(node
