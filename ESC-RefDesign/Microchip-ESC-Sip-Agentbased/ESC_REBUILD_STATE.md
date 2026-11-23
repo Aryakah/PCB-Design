@@ -8,7 +8,7 @@
 - Current sheet: Sheet 4 — standard passive network in progress; sheets 1–3 source mappings retained
 - Last completed task: Audited PDF page 17 and placed the independently verifiable CAN passive references C2/C69/C70/C71/C121/C123/C124/R99/R100/R103 with source CAN/power labels
 - Current task: Verify sheet-4 connector/test-point-independent CAN network and authoritative PESD2CANFD27V-UX mapping
-- Exact next task: Audit the installed CAN/TVS symbol candidates against authoritative pin documentation, then place verified J4/D22 and complete CANH/CANL/CAN_RXD/CAN_VDD/CAN_VSS wiring
+- Exact next task: Complete the authoritative PESD2CANFD27V-UX and connector pin/footprint audit, then place verified J4/D22 and the remaining already-verified generic connector/LED/test-point references without invalidating the KiCad target
 - Completed sheets: 0 of 4
 - Remaining sheets: Sheets 1, 2, 3, 4
 - Completed validation checks:
@@ -34,7 +34,7 @@
   - Final PDF export
 - Current blockers:
   - Supplied U9 symbol is a single-unit symbol with all 67 physical pins; it does not support separate U9A/U9B/U9C functional units.
-  - Model-specific MOSFET/diode-array/connector pin ordering and exact footprints still require source/documentation verification before placement.
+  - Model-specific MOSFET/diode-array/connector pin ordering and exact footprints still require source/documentation verification before placement. A direct embedded-symbol experiment for generic connector variants was rejected by KiCad parsing and was discarded; the last valid checkpoint remains intact.
   - Current combined partial target has 53 ERC findings: 27 isolated named-net labels, 10 undriven power-input findings, 6 unconnected passive pins pending source-verified connector/diode context, 5 power-output conflict findings caused by the integrated U9 model, plus model-library/net-name warnings; none are suppressed.
 - Files modified:
   - ESC_REBUILD_STATE.md
