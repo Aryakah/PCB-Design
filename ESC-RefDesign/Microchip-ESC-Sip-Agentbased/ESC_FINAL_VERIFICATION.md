@@ -1,6 +1,6 @@
 # ESC Final Verification
 
-## Status: BLOCKED / NOT COMPLETE
+## Status: IN PROGRESS / NOT COMPLETE
 
 No reconstructed sheet is claimed complete. The source PDF has four schematic sheets, all four have been visually inspected, and the source inventory and integration analysis are documented.
 
@@ -14,6 +14,8 @@ No reconstructed sheet is claimed complete. The source PDF has four schematic sh
 - Original schematic artifact preserved.
 - Clean separate target created.
 - Clean target accepted by KiCad CLI; empty-target ERC report generated with zero violations.
+- Installed global standard libraries are now configured in the project table.
+- Sheet 1 partial target parses, exports PDF/netlist, and contains one physical U9 plus source passive current-sense components.
 
 ### Not verified
 
@@ -26,7 +28,7 @@ No reconstructed sheet is claimed complete. The source PDF has four schematic sh
 - Visual comparison of a reconstructed KiCad schematic
 - Final schematic PDF export
 
-The empty-target ERC result is explicitly not a circuit validation result.
+The empty-target ERC result is explicitly not a circuit validation result. The current sheet-1 ERC result has 142 open violations and is not verified.
 
 ### Blocking discrepancy
 

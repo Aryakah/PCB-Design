@@ -1,16 +1,15 @@
 # ESC Reconstruction Blockers
 
-## BLOCKED — Required symbol library entries unavailable
+## OPEN TECHNICAL LIMITATION — U9 functional-unit architecture
 
-The project’s `sym-lib-table` points to:
+The project’s `sym-lib-table` now includes installed standard KiCad libraries and the supplied custom library. Standard generic symbols are available for passive, connector, diode, LED, power, and FET functions.
 
 `/home/molla/Desktop/Main/Kicad/PCB-Design/ESC-RefDesign/Libraries/Symbols/`
 
-That directory contains one symbol definition only: `DSPIC33CDVC256MP506-E_M9`. It is a single symbol definition, not the source’s separate functional units U9A, U9B, and U9C. The source schematic explicitly uses the same physical U9 for the DSC, gate-driver, and CAN transceiver functions.
+The supplied custom library contains one symbol definition: `DSPIC33CDVC256MP506-E_M9`. Inspection confirms it is a single top-level unit with 67 physical pins, not separate U9A/U9B/U9C functional units. The source schematic explicitly uses the same physical U9 for the DSC, gate-driver, and CAN transceiver functions.
 
-No exact local symbols were found for:
+The following still require exact pin/footprint verification before placement:
 
-- C, R, Rsh, D, Q, LED, connector/header, or test-point components
 - MCP8021 gate-driver functional unit
 - ATA6563 CAN FD transceiver functional unit
 - PESD2CANFD27V-UX TVS array
@@ -19,11 +18,11 @@ No exact local symbols were found for:
 - PMEG4010CEH.115 and PMEG6020ELRX diodes
 - XT30U-M connector and the specified headers
 
-## Consequence
+## Consequence and continued work
 
-The schematic cannot be placed or electrically validated under the project’s strict policy without either:
+The supplied U9 definition can represent one physical U9 and has been placed once in the reconstruction. It cannot reproduce the source’s separate U9A/U9B/U9C visual unit structure without modifying or duplicating the symbol, which is prohibited. Reconstruction of all unrelated standard-component circuitry continues.
 
 1. the missing exact symbol library assets, including the multi-unit U9 symbol; or
 2. authoritative symbol definitions/pin mappings and explicit permission to add them.
 
-Neither substitution nor fabrication is allowed. All independent source analysis and audit work is complete to the current evidence level.
+No unsupported physical ICs, fabricated symbols, or guessed pin assignments are being added. The current sheet remains electrically incomplete until source-derived wiring and model-specific checks are finished.

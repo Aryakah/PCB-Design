@@ -1,9 +1,435 @@
-ERC report (2026-11-23T19:56:48, Encoding UTF8)
+ERC report (2026-11-23T20:36:53, Encoding UTF8)
 Report includes: Errors, Warnings
 
 ***** Sheet /
+[pin_not_connected]: Pin not connected
+    ; error
+    @(56.18 mm, 368.44 mm): Symbol U9 Pin 34 [PGD2/OA2IN-/AN8/RP35/RB3, Bidirectional, Line]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(56.19 mm, 55.00 mm): Symbol R52 Pin 2 [Passive, Line]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(58.72 mm, 150.00 mm): Symbol U9 Pin 33 [OA2OUT/AN1/AN7/ANA0/CMP1D/CMP2D/CMP3D/RP34/SCL3/INT0/RB2, Bidirectional, Line]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(58.72 mm, 368.44 mm): Symbol U9 Pin 35 [PGC2/OA2IN+/RP36/RB4, Bidirectional, Line]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(61.26 mm, 150.00 mm): Symbol U9 Pin 32 [AN16/ISRC2/RP55/PMD8/PMA8/RC7, Bidirectional, Line]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(61.26 mm, 368.44 mm): Symbol U9 Pin 36 [RP56/ASDA1/SCK2/RC8, Bidirectional, Line]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(63.80 mm, 150.00 mm): Symbol U9 Pin 31 [AN18/CMP3C/ISRC3/RP74/PMD9/PMA9/RD10, Bidirectional, Line]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(63.80 mm, 368.44 mm): Symbol U9 Pin 37 [RP57/ASCL1/SDI2/RC9, Bidirectional, Line]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(63.81 mm, 55.00 mm): Symbol R52 Pin 1 [Passive, Line]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(66.34 mm, 150.00 mm): Symbol U9 Pin 30 [AN19/CMP2C/RP75/PMA0/PMALL/PSA0/RD11, Bidirectional, Line]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(66.34 mm, 368.44 mm): Symbol U9 Pin 38 [RP73/PCI20/RD9, Bidirectional, Line]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(68.88 mm, 150.00 mm): Symbol U9 Pin 29 [OSCO/CLKO/AN6/RP33/PMA1/PMALH/PSA1/RB1, Bidirectional, Line]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(68.88 mm, 368.44 mm): Symbol U9 Pin 39 [RP72/SDO2/PCI19/RD8, Bidirectional, Line]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(71.42 mm, 150.00 mm): Symbol U9 Pin 28 [OSCI/CLKI/AN5/RP32/PMD10/PMA10/RB0, Bidirectional, Line]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(71.42 mm, 368.44 mm): Symbol U9 Pin 40 [VSS, Power output, Line]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(73.96 mm, 150.00 mm): Symbol U9 Pin 27 [AN15/CMP2A/IBIAS2/RP51/PMD11/PMA11/RC3, Bidirectional, Line]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(73.96 mm, 368.44 mm): Symbol U9 Pin 41 [VDD, Power input, Line]
+[power_pin_not_driven]: Input Power pin not driven by any Output Power pins
+    ; error
+    @(73.96 mm, 368.44 mm): Symbol U9 Pin 41 [VDD, Power input, Line]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(76.50 mm, 150.00 mm): Symbol U9 Pin 26 [VSS, Power output, Line]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(76.50 mm, 368.44 mm): Symbol U9 Pin 42 [PGD3/RP37/SDA2/PMA14/PMCS1/PSCS/RB5, Bidirectional, Line]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(78.19 mm, 77.00 mm): Symbol R60 Pin 2 [Passive, Line]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(79.04 mm, 150.00 mm): Symbol U9 Pin 25 [VDD, Power input, Line]
+[power_pin_not_driven]: Input Power pin not driven by any Output Power pins
+    ; error
+    @(79.04 mm, 150.00 mm): Symbol U9 Pin 25 [VDD, Power input, Line]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(79.04 mm, 368.44 mm): Symbol U9 Pin 43 [CAN_RXD, Output, Line]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(81.58 mm, 150.00 mm): Symbol U9 Pin 24 [AN17/ANN1/IBIAS1/RP54/PMD12/PMA12/RC6, Bidirectional, Line]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(81.58 mm, 368.44 mm): Symbol U9 Pin 44 [PGC3/RP38/SCL2/RB6, Bidirectional, Line]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(84.12 mm, 150.00 mm): Symbol U9 Pin 23 [OA3IN+/AN14/CMP2B/ISRC1/RP50/PMD13/PMA13/RC2, Bidirectional, Line]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(84.12 mm, 368.44 mm): Symbol U9 Pin 45 [AN2/CMP3A/RP39/SDA3/RB7, Bidirectional, Line]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(85.81 mm, 77.00 mm): Symbol R60 Pin 1 [Passive, Line]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(86.66 mm, 150.00 mm): Symbol U9 Pin 22 [OA3IN-/AN13/CMP1B/ISRC0/RP49/PMA7/RC1, Bidirectional, Line]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(86.66 mm, 368.44 mm): Symbol U9 Pin 46 [PGD1/AN10/RP40/SCL1/RB8, Bidirectional, Line]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(89.20 mm, 150.00 mm): Symbol U9 Pin 21 [RP76/RD12, Bidirectional, Line]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(89.20 mm, 368.44 mm): Symbol U9 Pin 47 [PGC1/AN11/RP41/SDA1/RB9, Bidirectional, Line]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(91.19 mm, 55.00 mm): Symbol R22 Pin 2 [Passive, Line]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(91.74 mm, 150.00 mm): Symbol U9 Pin 20 [AVSS, Power output, Line]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(91.74 mm, 368.44 mm): Symbol U9 Pin 48 [CAN_VDD, Power input, Line]
+[power_pin_not_driven]: Input Power pin not driven by any Output Power pins
+    ; error
+    @(91.74 mm, 368.44 mm): Symbol U9 Pin 48 [CAN_VDD, Power input, Line]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(94.28 mm, 150.00 mm): Symbol U9 Pin 19 [AVDD, Power input, Line]
+[power_pin_not_driven]: Input Power pin not driven by any Output Power pins
+    ; error
+    @(94.28 mm, 150.00 mm): Symbol U9 Pin 19 [AVDD, Power input, Line]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(94.28 mm, 368.44 mm): Symbol U9 Pin 49 [CANL, Bidirectional, Line]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(95.00 mm, 63.19 mm): Symbol C46 Pin 1 [Passive, Line]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(95.00 mm, 70.81 mm): Symbol C46 Pin 2 [Passive, Line]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(96.82 mm, 150.00 mm): Symbol U9 Pin 18 [OA3OUT/AN4/CMP3B/IBIAS3/RA4, Bidirectional, Line]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(96.82 mm, 368.44 mm): Symbol U9 Pin 50 [CANH, Bidirectional, Line]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(98.81 mm, 55.00 mm): Symbol R22 Pin 1 [Passive, Line]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(99.36 mm, 150.00 mm): Symbol U9 Pin 17 [DACOUT1/AN3/CMP1C/RA3, Bidirectional, Line]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(99.36 mm, 368.44 mm): Symbol U9 Pin 51 [CAN_VSS, Power output, Line]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(100.19 mm, 99.00 mm): Symbol R85 Pin 2 [Passive, Line]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(101.90 mm, 150.00 mm): Symbol U9 Pin 16 [OA1IN+/AN9/PMA6/RA2, Bidirectional, Line]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(101.90 mm, 368.44 mm): Symbol U9 Pin 52 [VDD, Power input, Line]
+[power_pin_not_driven]: Input Power pin not driven by any Output Power pins
+    ; error
+    @(101.90 mm, 368.44 mm): Symbol U9 Pin 52 [VDD, Power input, Line]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(104.44 mm, 150.00 mm): Symbol U9 Pin 15 [OA1IN-/ANA1/RA1, Bidirectional, Line]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(106.98 mm, 150.00 mm): Symbol U9 Pin 14 [OA1OUT/AN0/CMP1A/IBIAS0/RA0, Bidirectional, Line]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(107.81 mm, 99.00 mm): Symbol R85 Pin 1 [Passive, Line]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(109.52 mm, 150.00 mm): Symbol U9 Pin 13 [AN12/ANN0/RP48/RC0, Bidirectional, Line]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(109.52 mm, 368.44 mm): Symbol U9 Pin 55 [WAKE, Input, Line]
+[pin_not_driven]: Input pin not driven by any Output pins
+    ; error
+    @(109.52 mm, 368.44 mm): Symbol U9 Pin 55 [WAKE, Input, Line]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(112.06 mm, 150.00 mm): Symbol U9 Pin 12 [*MCLR, Input, Line]
+[pin_not_driven]: Input pin not driven by any Output pins
+    ; error
+    @(112.06 mm, 150.00 mm): Symbol U9 Pin 12 [*MCLR, Input, Line]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(112.06 mm, 368.44 mm): Symbol U9 Pin 56 [PHA, Bidirectional, Line]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(113.19 mm, 77.00 mm): Symbol R59 Pin 2 [Passive, Line]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(114.60 mm, 368.44 mm): Symbol U9 Pin 57 [HSA, Output, Line]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(117.14 mm, 368.44 mm): Symbol U9 Pin 58 [VBA, Power input, Line]
+[power_pin_not_driven]: Input Power pin not driven by any Output Power pins
+    ; error
+    @(117.14 mm, 368.44 mm): Symbol U9 Pin 58 [VBA, Power input, Line]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(119.68 mm, 150.00 mm): Symbol U9 Pin 9 [CAP1, Power input, Line]
+[power_pin_not_driven]: Input Power pin not driven by any Output Power pins
+    ; error
+    @(119.68 mm, 150.00 mm): Symbol U9 Pin 9 [CAP1, Power input, Line]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(119.68 mm, 368.44 mm): Symbol U9 Pin 59 [PHB, Bidirectional, Line]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(120.81 mm, 77.00 mm): Symbol R59 Pin 1 [Passive, Line]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(122.19 mm, 121.00 mm): Symbol R93 Pin 2 [Passive, Line]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(122.22 mm, 150.00 mm): Symbol U9 Pin 8 [CAP2, Power input, Line]
+[power_pin_not_driven]: Input Power pin not driven by any Output Power pins
+    ; error
+    @(122.22 mm, 150.00 mm): Symbol U9 Pin 8 [CAP2, Power input, Line]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(122.22 mm, 368.44 mm): Symbol U9 Pin 60 [HSB, Output, Line]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(124.76 mm, 150.00 mm): Symbol U9 Pin 7 [HVDD, Power input, Line]
+[power_pin_not_driven]: Input Power pin not driven by any Output Power pins
+    ; error
+    @(124.76 mm, 150.00 mm): Symbol U9 Pin 7 [HVDD, Power input, Line]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(124.76 mm, 368.44 mm): Symbol U9 Pin 61 [VBB, Power input, Line]
+[power_pin_not_driven]: Input Power pin not driven by any Output Power pins
+    ; error
+    @(124.76 mm, 368.44 mm): Symbol U9 Pin 61 [VBB, Power input, Line]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(126.19 mm, 55.00 mm): Symbol R21 Pin 2 [Passive, Line]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(127.30 mm, 150.00 mm): Symbol U9 Pin 6 [VREG, Power input, Line]
+[power_pin_not_driven]: Input Power pin not driven by any Output Power pins
+    ; error
+    @(127.30 mm, 150.00 mm): Symbol U9 Pin 6 [VREG, Power input, Line]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(127.30 mm, 368.44 mm): Symbol U9 Pin 62 [PHC, Bidirectional, Line]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(129.81 mm, 121.00 mm): Symbol R93 Pin 1 [Passive, Line]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(129.84 mm, 150.00 mm): Symbol U9 Pin 5 [HVSS, Power output, Line]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(129.84 mm, 368.44 mm): Symbol U9 Pin 63 [HSC, Output, Line]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(132.38 mm, 150.00 mm): Symbol U9 Pin 4 [VBOOT, Power input, Line]
+[power_pin_not_driven]: Input Power pin not driven by any Output Power pins
+    ; error
+    @(132.38 mm, 150.00 mm): Symbol U9 Pin 4 [VBOOT, Power input, Line]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(132.38 mm, 368.44 mm): Symbol U9 Pin 64 [VBC, Power input, Line]
+[power_pin_not_driven]: Input Power pin not driven by any Output Power pins
+    ; error
+    @(132.38 mm, 368.44 mm): Symbol U9 Pin 64 [VBC, Power input, Line]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(133.81 mm, 55.00 mm): Symbol R21 Pin 1 [Passive, Line]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(134.92 mm, 150.00 mm): Symbol U9 Pin 3 [LSC, Output, Line]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(134.92 mm, 368.44 mm): Symbol U9 Pin 65 [VSS, Power output, Line]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(135.19 mm, 99.00 mm): Symbol R84 Pin 2 [Passive, Line]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(137.46 mm, 150.00 mm): Symbol U9 Pin 2 [LSB, Output, Line]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(137.46 mm, 368.44 mm): Symbol U9 Pin 66 [HVSS, Power output, Line]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(139.00 mm, 107.19 mm): Symbol C65 Pin 1 [Passive, Line]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(139.00 mm, 114.81 mm): Symbol C65 Pin 2 [Passive, Line]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(140.00 mm, 150.00 mm): Symbol U9 Pin 1 [LSA, Output, Line]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(142.81 mm, 99.00 mm): Symbol R84 Pin 1 [Passive, Line]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(144.19 mm, 143.00 mm): Symbol R69 Pin 2 [Passive, Line]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(148.19 mm, 77.00 mm): Symbol R58 Pin 2 [Passive, Line]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(151.81 mm, 143.00 mm): Symbol R69 Pin 1 [Passive, Line]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(155.81 mm, 77.00 mm): Symbol R58 Pin 1 [Passive, Line]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(157.19 mm, 121.00 mm): Symbol R92 Pin 2 [Passive, Line]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(164.81 mm, 121.00 mm): Symbol R92 Pin 1 [Passive, Line]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(166.19 mm, 165.00 mm): Symbol R76 Pin 2 [Passive, Line]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(170.19 mm, 99.00 mm): Symbol R83 Pin 2 [Passive, Line]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(173.81 mm, 165.00 mm): Symbol R76 Pin 1 [Passive, Line]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(177.81 mm, 99.00 mm): Symbol R83 Pin 1 [Passive, Line]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(179.19 mm, 143.00 mm): Symbol R68 Pin 2 [Passive, Line]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(183.00 mm, 151.19 mm): Symbol C55 Pin 1 [Passive, Line]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(183.00 mm, 158.81 mm): Symbol C55 Pin 2 [Passive, Line]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(186.81 mm, 143.00 mm): Symbol R68 Pin 1 [Passive, Line]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(192.19 mm, 121.00 mm): Symbol R91 Pin 2 [Passive, Line]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(199.81 mm, 121.00 mm): Symbol R91 Pin 1 [Passive, Line]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(201.19 mm, 165.00 mm): Symbol R75 Pin 2 [Passive, Line]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(208.81 mm, 165.00 mm): Symbol R75 Pin 1 [Passive, Line]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(214.19 mm, 143.00 mm): Symbol R67 Pin 2 [Passive, Line]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(221.81 mm, 143.00 mm): Symbol R67 Pin 1 [Passive, Line]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(236.19 mm, 165.00 mm): Symbol R74 Pin 2 [Passive, Line]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(243.81 mm, 165.00 mm): Symbol R74 Pin 1 [Passive, Line]
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(63.81 mm, 55.00 mm): Symbol R52 Pin 1 [Passive, Line]
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(85.81 mm, 77.00 mm): Symbol R60 Pin 1 [Passive, Line]
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(95.00 mm, 63.19 mm): Symbol C46 Pin 1 [Passive, Line]
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(98.81 mm, 55.00 mm): Symbol R22 Pin 1 [Passive, Line]
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(107.81 mm, 99.00 mm): Symbol R85 Pin 1 [Passive, Line]
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(120.81 mm, 77.00 mm): Symbol R59 Pin 1 [Passive, Line]
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(129.81 mm, 121.00 mm): Symbol R93 Pin 1 [Passive, Line]
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(133.81 mm, 55.00 mm): Symbol R21 Pin 1 [Passive, Line]
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(139.00 mm, 107.19 mm): Symbol C65 Pin 1 [Passive, Line]
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(140.00 mm, 150.00 mm): Symbol U9 Pin 1 [LSA, Output, Line]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'dsPIC33CDVC256MP506'
+    ; warning
+    @(140.00 mm, 150.00 mm): Symbol U9 [DSPIC33CDVC256MP506-E_M9]
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(142.81 mm, 99.00 mm): Symbol R84 Pin 1 [Passive, Line]
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(151.81 mm, 143.00 mm): Symbol R69 Pin 1 [Passive, Line]
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(155.81 mm, 77.00 mm): Symbol R58 Pin 1 [Passive, Line]
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(164.81 mm, 121.00 mm): Symbol R92 Pin 1 [Passive, Line]
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(173.81 mm, 165.00 mm): Symbol R76 Pin 1 [Passive, Line]
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(177.81 mm, 99.00 mm): Symbol R83 Pin 1 [Passive, Line]
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(183.00 mm, 151.19 mm): Symbol C55 Pin 1 [Passive, Line]
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(186.81 mm, 143.00 mm): Symbol R68 Pin 1 [Passive, Line]
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(199.81 mm, 121.00 mm): Symbol R91 Pin 1 [Passive, Line]
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(208.81 mm, 165.00 mm): Symbol R75 Pin 1 [Passive, Line]
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(221.81 mm, 143.00 mm): Symbol R67 Pin 1 [Passive, Line]
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(243.81 mm, 165.00 mm): Symbol R74 Pin 1 [Passive, Line]
 
- ** ERC messages: 0  Errors 0  Warnings 0
+ ** ERC messages: 142  Errors 119  Warnings 23
 
  ** Ignored checks:
     - Global label only appears once in the schematic

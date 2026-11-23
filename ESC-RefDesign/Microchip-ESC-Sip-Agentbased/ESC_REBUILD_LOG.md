@@ -31,6 +31,21 @@
 - Created a separate empty target `ESC-Reconstructed.kicad_sch`; original schematic remains unchanged.
 - KiCad CLI parsed the clean target, reported zero ERC violations on the empty schematic, and exported `ESC-Reconstructed-empty.pdf`. These checks do not validate the unplaced circuit.
 
+## 2026-11-23 — Reassessment and Phase 3 start
+
+- Re-read the saved state, log, component audit, net audit, and blockers.
+- Confirmed the installed KiCad 10 standard library environment and corrected the earlier project-local-only conclusion.
+- Added installed standard symbol table entries for Device, Connector_Generic, Diode, LED, power, and Transistor_FET.
+- Verified the supplied U9 definition is one top-level single-unit symbol containing 67 physical pins, with electrical pin types and names in the source custom library, and footprint property `VGQFN64_M9_MCH`.
+- Placed one physical U9 instance and source-sheet-1 passive current-sense components using embedded installed Device:R/Device:C definitions. No duplicate U9, MCP8021, or ATA6563 physical references were created.
+- Exported `ESC-Reconstructed-sheet1.pdf` and `ESC-Reconstructed-sheet1.net`.
+- ERC currently reports 142 violations, primarily unconnected U9 pins and incomplete passive wiring. No violations were waived.
+- Corrected the component audit: generic standard components are available; model-specific pin/footprint checks remain distinct from symbol availability.
+
+## Current stopping point
+
+Sheet 1 is in progress, not verified. Next action is source-derived pin/net wiring for the placed current-sense network and ICSP/test-point section, followed by sheet 2 placement.
+
 ## Stopping point
 
 Implementation is blocked at exact library verification. The next action is to locate the missing supplied library assets or authoritative project library package, then repeat the audit before placement.

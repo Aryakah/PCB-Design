@@ -1,11 +1,11 @@
 # ESC Reconstruction State
 
 - Project status: IN PROGRESS
-- Current phase: Phase 2 — Component and library verification
-- Current sheet: None placed; source sheets 1–4 analyzed
-- Last completed task: Inspected project, PDF pages 1–25, all four schematic pages, local libraries, and created Git checkpoint `esc-reconstruction-start`
-- Current task: Preserve the verified audit baseline and locate the missing exact KiCad symbols/multi-unit SiP definition
-- Exact next task: Re-run exact symbol/footprint audit after missing library assets are supplied; then place sheet 1
+- Current phase: Phase 3 — Build schematic structure
+- Current sheet: Sheet 1 — in progress
+- Last completed task: Placed one physical U9 symbol and the source sheet-1 current-sensing passive network using installed standard Device:R/Device:C symbols; exported PDF/netlist and reviewed ERC
+- Current task: Complete sheet-1 source wiring and resolve the U9 functional-unit representation limitation without duplicating physical U9
+- Exact next task: Map every placed sheet-1 passive pin to the PDF nets, then add the source ICSP/test-point connections
 - Completed sheets: 0 of 4
 - Remaining sheets: Sheets 1, 2, 3, 4
 - Completed validation checks:
@@ -14,20 +14,23 @@
   - PDF metadata and full text extraction completed
   - PDF schematic pages 14–17 rendered and visually inspected
   - SiP integration identified from source documentation
-  - Supplied symbol and footprint library inventory completed
+  - Global/user/system KiCad library search completed
+  - Corrected component audit to distinguish generic standard symbols from model-specific pin verification
+  - Project symbol table updated with installed standard libraries
+  - Sheet-1 partial schematic placed
+  - Sheet-1 PDF and netlist exported
   - KiCad parsed the clean target successfully
   - Empty-target ERC and PDF export completed (not evidence of circuit correctness)
 - Remaining validation checks:
-  - Exact symbol/pin/footprint audit for all source components
+  - Exact symbol/pin/footprint audit for model-specific semiconductors and connectors
   - Schematic placement and connectivity
   - Per-sheet ERC/netlist validation
   - Visual comparison against source
   - Final PDF export
 - Current blockers:
-  - Supplied symbol library contains only a single-unit dsPIC symbol; required U9A/U9B/U9C multi-unit representation is unavailable.
-  - Required symbols for all discrete, connector, MOSFET, diode, LED, shunt, and CAN functions are unavailable in the supplied local library.
-  - No authoritative exact symbol/pin mapping was supplied for the missing symbols; substitutions or fabricated symbols are prohibited.
-- Standard KiCad generic libraries were searched; generic passive symbols do not resolve the missing model-specific symbols or the required multi-unit U9 representation.
+  - Supplied U9 symbol is a single-unit symbol with all 67 physical pins; it does not support separate U9A/U9B/U9C functional units.
+  - Model-specific MOSFET/diode-array/connector pin ordering and exact footprints still require source/documentation verification before placement.
+  - Sheet 1 is electrically incomplete; ERC violations remain open and are not suppressed.
 - Files modified:
   - ESC_REBUILD_STATE.md
   - ESC_REBUILD_LOG.md
@@ -36,7 +39,10 @@
   - ESC_COMPONENT_AUDIT.csv
   - ESC_NET_AUDIT.csv
   - ESC_FINAL_VERIFICATION.md
-  - ESC-Reconstructed.kicad_sch (clean empty target)
+  - ESC-Reconstructed.kicad_sch (sheet-1 partial target)
+  - sym-lib-table
 - ESC-Reconstructed-ERC.txt
 - ESC-Reconstructed-empty.pdf
+- ESC-Reconstructed-sheet1.pdf
+- ESC-Reconstructed-sheet1.net
 - Last Git checkpoint: `esc-reconstruction-start` at `e976bf9`
