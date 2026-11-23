@@ -1,0 +1,5 @@
+Part,Installed symbol,Pin mapping evidence,Footprint property,Source usage,Status
+BAS40-04,Diode:BAS40-04,"Exact installed symbol; physical pins 1 and 2 are the two diode terminals and pin 3 is the common/second diode terminal; symbol footprint is Package_TO_SOT_SMD:SOT-23",Package_TO_SOT_SMD:SOT-23,"D9/D10/D11/D12 dual Schottky phase/bus sensing",PIN COUNT VERIFIED; SOURCE NET POLARITY STILL REQUIRES AUTHORITATIVE CHECK
+PMEG4010CEH,Diode:PMEG4010CEH,"Exact installed symbol extends the installed PMEG40T10ER family; inherited physical pins 1 and 2 are the diode terminals",Diode_SMD:D_SOD-123F,"D15/D16/D17 bootstrap Schottky diodes",PIN COUNT VERIFIED; SOURCE POLARITY/FOOTPRINT CHECK PENDING
+PMEG6020ELRX,ABSENT,"No exact symbol or supplied asset found in installed/local libraries",,"D24 bootstrap Schottky diode",BLOCKED: AUTHORITATIVE SYMBOL/ASSET ABSENT
+PESD2CANFD27V-UX,ABSENT,"No exact symbol or supplied asset found in installed/local libraries",,"D22 CAN TVS array",BLOCKED: AUTHORITATIVE SYMBOL/ASSET ABSENT
