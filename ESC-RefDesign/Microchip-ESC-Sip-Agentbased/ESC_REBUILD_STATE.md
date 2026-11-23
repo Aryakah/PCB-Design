@@ -52,4 +52,4 @@
 - ESC-Reconstructed-sheet1.pdf
   - ESC-Reconstructed-sheet1.net
 - ESC_U9_PIN_AUDIT.csv
-- Last Git checkpoint: `6296e36` — Record diode pin audit and absent assets
+- Last Git checkpoint: `c4973a4` — Verify diode footprint pad counts

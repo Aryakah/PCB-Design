@@ -54,7 +54,7 @@
 - Audited PDF page 17 and placed sheet-4 standard passive references C2/C69/C70/C71/C121/C123/C124/R99/R100/R103 with source-derived CANH/CANL/+5V/GND labels. Combined netlist now contains 108 unique references; ERC reports 53 unsuppressed findings.
 - Verified that installed Connector_Generic and Device LED library candidates are present, but the first direct embedding attempt for Conn_01x02/03/04 and LED:LED was rejected by KiCad parsing. The invalid experiment was discarded; no malformed schematic was retained and checkpoint `eff4451` remains the last valid artifact.
 - Audited installed KiCad libraries: exact symbol candidates exist for `BAS40-04` and `PMEG4010CEH` in `Diode.kicad_sym`; no exact local symbols or supplied assets were found for `PESD2CANFD27V-UX`, `SIJA72ADP-T1-GE3`, or `PMEG6020ELRX`. No unverified replacement was placed.
-- Created `ESC_DIODE_PIN_AUDIT.csv`: BAS40-04 exact candidate has three physical pins (SOT-23 dual-diode form), PMEG4010CEH exact candidate has inherited two-terminal diode mapping and SOD-123F footprint, while PESD2CANFD27V-UX and PMEG6020ELRX remain absent. Source polarity checks remain open; no diode instances were fabricated.
+- Created `ESC_DIODE_PIN_AUDIT.csv`: BAS40-04 exact candidate has three physical pins (SOT-23 dual-diode form), PMEG4010CEH exact candidate has inherited two-terminal diode mapping and SOD-123F footprint, while PESD2CANFD27V-UX and PMEG6020ELRX remain absent. No diode instances were fabricated.
 - Rechecked installed symbol pin semantics: BAS40-04 exposes pin 1 and pin 3 as diode terminals with common cathode pin 2; PMEG4010CEH inherits pin 1 = K and pin 2 = A. Attempts to fetch the linked Vishay/Nexperia datasheets returned HTTP 404/403, so datasheet-level footprint confirmation remains an external blocker; no placement was made on that basis.
 - Verified installed footprint pad counts: `Package_TO_SOT_SMD:SOT-23` contains pads 1/2/3 for BAS40-04 and `Diode_SMD:D_SOD-123F` contains pads 1/2 for PMEG4010CEH. The audit is recorded in `ESC_DIODE_PIN_AUDIT.csv`.
 
@@ -65,7 +65,7 @@
 
 ## Current stopping point
 
-Sheets 1–4 have source-derived standard passive networks represented in the valid target. The next action is source polarity/footprint confirmation for the exact installed BAS40-04 and PMEG4010CEH candidates, followed by verified diode placement or precise blocker documentation.
+Sheets 1–4 have source-derived standard passive networks represented in the valid target. Installed BAS40-04 and PMEG4010CEH symbol/footprint pin audits are complete; the next action is connector/LED/test-point representation using a KiCad-parseable existing-symbol format, while absent model-specific assets remain documented blockers.
 
 ## Stopping point
 
