@@ -51,6 +51,7 @@
 - Audited PDF page 15 and added the 31 standard sheet-2 passive references: C48/C49/C50/C51/C100/C102/C103/C105-C113, R153/R154/R156-R161/R167/R168/R171/R173/Rsh1-Rsh3. Added source-derived HVDD/VBOOT/phase/gate/current-sense labels. The combined partial target now exports a 72-reference netlist and reports 54 unsuppressed ERC findings.
 - Sheet-2 Q1-Q6, D15-D17 and D24 remain intentionally unplaced pending authoritative model pin-order verification; no generic substitution was silently treated as source-equivalent.
 - Audited PDF page 16 and placed the verified standard sheet-3 passives C3/C4/C5/C6/C75/C76/C78/C85, R1/R9/R11/R12/R54/R110/R111/R112/R114/R115/R118/R119/R120/R121/R128/R133/R137/R187 with source-derived labels. Combined netlist now contains 98 unique references; ERC reports 56 unsuppressed findings.
+- Audited PDF page 17 and placed sheet-4 standard passive references C2/C69/C70/C71/C121/C123/C124/R99/R100/R103 with source-derived CANH/CANL/+5V/GND labels. Combined netlist now contains 108 unique references; ERC reports 53 unsuppressed findings.
 
 ## Native automation
 

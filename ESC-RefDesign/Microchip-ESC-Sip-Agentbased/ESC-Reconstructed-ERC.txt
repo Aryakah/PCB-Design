@@ -1,4 +1,4 @@
-ERC report (2026-11-23T23:28:44, Encoding UTF8)
+ERC report (2026-11-23T23:29:48, Encoding UTF8)
 Report includes: Errors, Warnings
 
 ***** Sheet /
@@ -144,15 +144,6 @@ Report includes: Errors, Warnings
     @(358.14 mm, 180.34 mm): Label 'WAKE'
 [isolated_pin_label]: Label connected to only one pin
     ; warning
-    @(358.14 mm, 193.04 mm): Label 'CANH'
-[isolated_pin_label]: Label connected to only one pin
-    ; warning
-    @(358.14 mm, 195.58 mm): Label 'CANL'
-[isolated_pin_label]: Label connected to only one pin
-    ; warning
-    @(358.14 mm, 198.12 mm): Label '+5V'
-[isolated_pin_label]: Label connected to only one pin
-    ; warning
     @(358.14 mm, 210.82 mm): Label 'CAN_RXD'
 [isolated_pin_label]: Label connected to only one pin
     ; warning
@@ -179,7 +170,7 @@ Report includes: Errors, Warnings
     ; warning
     @(396.24 mm, 190.50 mm): Label '+3.3V_EXT'
 
- ** ERC messages: 56  Errors 22  Warnings 34
+ ** ERC messages: 53  Errors 22  Warnings 31
 
  ** Ignored checks:
     - Global label only appears once in the schematic

@@ -5,10 +5,10 @@
 - Automation ID: `aut_20a01cb35001hEkbFkAdvg8BfM`
 - Automation interval: every 10 minutes
 - Current phase: Phase 3 — Build schematic structure
-- Current sheet: Sheet 3 — standard passive network in progress; sheets 1–2 source mappings retained
-- Last completed task: Audited PDF page 16 and placed all independently verifiable sheet-3 passive references and source-derived power, PWM, phase-sense, bus-sense, UART, and LED-net labels; model-specific diode/connector/LED symbols remain to verify
-- Current task: Verify sheet-3 standard connector/LED/test-point symbols and authoritative model-specific diode mappings
-- Exact next task: Add verified J1/J2/J3/J5, LD1 and TP17 symbols, then audit BAS40-04 D9-D12 and wire the phase/bus sensing networks
+- Current sheet: Sheet 4 — standard passive network in progress; sheets 1–3 source mappings retained
+- Last completed task: Audited PDF page 17 and placed the independently verifiable CAN passive references C2/C69/C70/C71/C121/C123/C124/R99/R100/R103 with source CAN/power labels
+- Current task: Verify sheet-4 connector/test-point-independent CAN network and authoritative PESD2CANFD27V-UX mapping
+- Exact next task: Audit the installed CAN/TVS symbol candidates against authoritative pin documentation, then place verified J4/D22 and complete CANH/CANL/CAN_RXD/CAN_VDD/CAN_VSS wiring
 - Completed sheets: 0 of 4
 - Remaining sheets: Sheets 1, 2, 3, 4
 - Completed validation checks:
@@ -35,7 +35,7 @@
 - Current blockers:
   - Supplied U9 symbol is a single-unit symbol with all 67 physical pins; it does not support separate U9A/U9B/U9C functional units.
   - Model-specific MOSFET/diode-array/connector pin ordering and exact footprints still require source/documentation verification before placement.
-  - Current combined partial target has 56 ERC findings: 30 isolated named-net labels, 10 undriven power-input findings, 6 unconnected passive pins pending source-verified diode/connector context, 5 power-output conflict findings caused by the integrated U9 model, plus model-library/net-name warnings; none are suppressed.
+  - Current combined partial target has 53 ERC findings: 27 isolated named-net labels, 10 undriven power-input findings, 6 unconnected passive pins pending source-verified connector/diode context, 5 power-output conflict findings caused by the integrated U9 model, plus model-library/net-name warnings; none are suppressed.
 - Files modified:
   - ESC_REBUILD_STATE.md
   - ESC_REBUILD_LOG.md
