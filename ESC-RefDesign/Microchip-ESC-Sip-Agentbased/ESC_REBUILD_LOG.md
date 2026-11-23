@@ -48,6 +48,8 @@
 - Reconciled the supplied U9 symbol geometry with KiCad's coordinate transform: physical pins on the left use increasing schematic Y from the symbol origin, and right-side pins use the corresponding transformed coordinates. Corrected source page-14 mappings for IBUS_FILT, AUX1/AUX2/AUX3, LED, debug UART, and VA/VB/VC.
 - Corrected the current-sense capacitor branch junctions and reset-network endpoints using the actual standard resistor/capacitor pin geometry. Added embedded copies of the installed standard Connector_Generic 1x5 and Connector TestPoint symbols, removed the DNP header's unrelated mounting-pin component, and corrected the custom symbol-table URI to the supplied `.kicad_sym` file.
 - Sheet-1 exports now succeed with 41 unique references and zero pin-not-connected or dangling-label findings. ERC reports 71 remaining findings, all investigated as named-net isolation, source-faithful integrated-U9 power behavior, or undriven cross-sheet power inputs; no ERC waiver/suppression was added.
+- Audited PDF page 15 and added the 31 standard sheet-2 passive references: C48/C49/C50/C51/C100/C102/C103/C105-C113, R153/R154/R156-R161/R167/R168/R171/R173/Rsh1-Rsh3. Added source-derived HVDD/VBOOT/phase/gate/current-sense labels. The combined partial target now exports a 72-reference netlist and reports 54 unsuppressed ERC findings.
+- Sheet-2 Q1-Q6, D15-D17 and D24 remain intentionally unplaced pending authoritative model pin-order verification; no generic substitution was silently treated as source-equivalent.
 
 ## Native automation
 

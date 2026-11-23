@@ -5,10 +5,10 @@
 - Automation ID: `aut_20a01cb35001hEkbFkAdvg8BfM`
 - Automation interval: every 10 minutes
 - Current phase: Phase 3 — Build schematic structure
-- Current sheet: Sheet 1 — in progress
-- Last completed task: Corrected U9 physical pin-side mapping from the supplied symbol definition, corrected current-sense shunt-capacitor junctions and reset wiring, embedded existing standard connector/test-point symbols, and regenerated the sheet-1 exports
-- Current task: Finish sheet-1 ERC investigation and document source-faithful power-net checks before beginning sheet 2
-- Exact next task: Resolve or explicitly document the remaining U9 power-pin ERC findings, verify all sheet-1 references/nets against PDF page 14, then begin sheet 2 bridge reconstruction
+- Current sheet: Sheet 2 — passive network in progress; sheet 1 source mapping retained
+- Last completed task: Audited PDF page 15 and placed all sheet-2 standard passive references, source shunts, gate resistors, bootstrap/supply capacitors, and source-derived cross-sheet net labels; exact MOSFET/diode symbols remain blocked
+- Current task: Verify sheet-2 passive reference/value inventory and authoritative model-specific semiconductor pin mappings
+- Exact next task: Audit the installed Q_NMOS_DGS and diode-family symbols against authoritative SIJA72ADP/PMEG documentation, then place only verified Q1-Q6/D15-D17/D24 symbols and wire the bridge
 - Completed sheets: 0 of 4
 - Remaining sheets: Sheets 1, 2, 3, 4
 - Completed validation checks:
@@ -35,7 +35,7 @@
 - Current blockers:
   - Supplied U9 symbol is a single-unit symbol with all 67 physical pins; it does not support separate U9A/U9B/U9C functional units.
   - Model-specific MOSFET/diode-array/connector pin ordering and exact footprints still require source/documentation verification before placement.
-  - Sheet 1 has 71 ERC findings: 52 isolated named-net labels, 10 undriven power-input findings, 5 power-output conflict findings caused by the integrated U9 model, and related warnings; none are suppressed.
+  - Current combined partial target has 54 ERC findings: 35 isolated named-net labels, 10 undriven power-input findings, 5 power-output conflict findings caused by the integrated U9 model, plus model-library and net-name warnings; none are suppressed.
 - Files modified:
   - ESC_REBUILD_STATE.md
   - ESC_REBUILD_LOG.md

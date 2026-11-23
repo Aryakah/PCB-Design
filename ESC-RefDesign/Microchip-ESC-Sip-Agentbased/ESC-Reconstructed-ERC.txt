@@ -1,4 +1,4 @@
-ERC report (2026-11-23T23:20:39, Encoding UTF8)
+ERC report (2026-11-23T23:26:27, Encoding UTF8)
 Report includes: Errors, Warnings
 
 ***** Sheet /
@@ -65,27 +65,12 @@ Report includes: Errors, Warnings
 [isolated_pin_label]: Label connected to only one pin
     ; warning
     @(110.49 mm, 229.87 mm): Label 'TP13'
-[isolated_pin_label]: Label connected to only one pin
-    ; warning
-    @(139.70 mm, 149.86 mm): Label 'LSA'
 [lib_symbol_issues]: The current configuration does not include the symbol library 'dsPIC33CDVC256MP506'
     ; warning
     @(139.70 mm, 149.86 mm): Symbol U9 [DSPIC33CDVC256MP506-E_M9]
 [isolated_pin_label]: Label connected to only one pin
     ; warning
-    @(139.70 mm, 152.40 mm): Label 'LSB'
-[isolated_pin_label]: Label connected to only one pin
-    ; warning
-    @(139.70 mm, 154.94 mm): Label 'LSC'
-[isolated_pin_label]: Label connected to only one pin
-    ; warning
-    @(139.70 mm, 157.48 mm): Label 'VBOOT'
-[isolated_pin_label]: Label connected to only one pin
-    ; warning
     @(139.70 mm, 162.56 mm): Label 'VREG'
-[isolated_pin_label]: Label connected to only one pin
-    ; warning
-    @(139.70 mm, 165.10 mm): Label 'HVDD'
 [isolated_pin_label]: Label connected to only one pin
     ; warning
     @(139.70 mm, 167.64 mm): Label 'CAP2'
@@ -137,49 +122,13 @@ Report includes: Errors, Warnings
     @(139.70 mm, 228.60 mm): Label 'dsPIC_DEBUG_RX'
 [isolated_pin_label]: Label connected to only one pin
     ; warning
-    @(146.05 mm, 54.61 mm): Label 'SHUNT_IBUS_N'
-[isolated_pin_label]: Label connected to only one pin
-    ; warning
-    @(167.64 mm, 77.47 mm): Label 'SHUNT_IBUS_P'
-[isolated_pin_label]: Label connected to only one pin
-    ; warning
-    @(190.50 mm, 99.06 mm): Label 'SHUNT_IB_N'
-[isolated_pin_label]: Label connected to only one pin
-    ; warning
-    @(212.09 mm, 120.65 mm): Label 'SHUNT_IB_P'
-[isolated_pin_label]: Label connected to only one pin
-    ; warning
-    @(233.68 mm, 143.51 mm): Label 'SHUNT_IA_N'
-[isolated_pin_label]: Label connected to only one pin
-    ; warning
-    @(256.54 mm, 165.10 mm): Label 'SHUNT_IA_P'
-[isolated_pin_label]: Label connected to only one pin
-    ; warning
     @(358.14 mm, 157.48 mm): Label 'VBC'
-[isolated_pin_label]: Label connected to only one pin
-    ; warning
-    @(358.14 mm, 160.02 mm): Label 'HSC'
-[isolated_pin_label]: Label connected to only one pin
-    ; warning
-    @(358.14 mm, 162.56 mm): Label 'PHASE_C'
 [isolated_pin_label]: Label connected to only one pin
     ; warning
     @(358.14 mm, 165.10 mm): Label 'VBB'
 [isolated_pin_label]: Label connected to only one pin
     ; warning
-    @(358.14 mm, 167.64 mm): Label 'HSB'
-[isolated_pin_label]: Label connected to only one pin
-    ; warning
-    @(358.14 mm, 170.18 mm): Label 'PHASE_B'
-[isolated_pin_label]: Label connected to only one pin
-    ; warning
     @(358.14 mm, 172.72 mm): Label 'VBA'
-[isolated_pin_label]: Label connected to only one pin
-    ; warning
-    @(358.14 mm, 175.26 mm): Label 'HSA'
-[isolated_pin_label]: Label connected to only one pin
-    ; warning
-    @(358.14 mm, 177.80 mm): Label 'PHASE_A'
 [isolated_pin_label]: Label connected to only one pin
     ; warning
     @(358.14 mm, 180.34 mm): Label 'WAKE'
@@ -223,7 +172,7 @@ Report includes: Errors, Warnings
     ; warning
     @(358.14 mm, 233.68 mm): Label 'OA2IN-'
 
- ** ERC messages: 71  Errors 16  Warnings 55
+ ** ERC messages: 54  Errors 16  Warnings 38
 
  ** Ignored checks:
     - Global label only appears once in the schematic

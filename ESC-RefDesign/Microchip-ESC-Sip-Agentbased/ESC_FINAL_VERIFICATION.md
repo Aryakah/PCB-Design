@@ -20,6 +20,7 @@ No reconstructed sheet is claimed complete. The source PDF has four schematic sh
 - Sheet-1 local current-sense wiring has no remaining dangling-wire ERC messages.
 - Sheet-1 includes J6 and TP12/TP13/TP14/TP19 references and exports successfully.
 - Sheet-1 netlist contains 41 unique references with no duplicate designators. The source page-14 reference inventory and U9 pin/net mapping were rechecked after correcting the supplied symbol's transformed coordinates.
+- Sheet-2 standard passive inventory is now represented; Q1-Q6 and model-specific diodes are not yet verified or placed.
 
 ### Not verified
 
@@ -32,7 +33,7 @@ No reconstructed sheet is claimed complete. The source PDF has four schematic sh
 - Visual comparison of a reconstructed KiCad schematic
 - Final schematic PDF export
 
-The empty-target ERC result is explicitly not a circuit validation result. The current sheet-1 ERC result has 71 findings and is not yet verified. No findings are suppressed.
+The empty-target ERC result is explicitly not a circuit validation result. The current combined partial-target ERC result has 54 findings and is not yet verified. No findings are suppressed.
 
 ### Blocking discrepancy
 
