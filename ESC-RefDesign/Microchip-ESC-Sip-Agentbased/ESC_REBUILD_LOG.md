@@ -63,7 +63,7 @@
 
 ## Current stopping point
 
-Sheet 1 is in progress, not verified. Next action is PDF page-14 reference/net comparison and correction before sheet 2 placement.
+Sheets 1–4 have source-derived standard passive networks represented in the valid target. The next action is source polarity/footprint confirmation for the exact installed BAS40-04 and PMEG4010CEH candidates, followed by verified diode placement or precise blocker documentation.
 
 ## Stopping point
 

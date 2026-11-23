@@ -23,6 +23,7 @@ No reconstructed sheet is claimed complete. The source PDF has four schematic sh
 - Sheet-2 standard passive inventory is now represented; Q1-Q6 and model-specific diodes are not yet verified or placed.
 - Sheet-3 standard passive inventory is now represented; connectors, LED and model-specific diodes remain pending exact symbol/footprint verification.
 - Sheet-4 standard passive CAN network inventory is now represented; J4 and D22 remain pending exact connector/TVS pin verification.
+- Exact installed diode candidate pin-count audit is recorded in `ESC_DIODE_PIN_AUDIT.csv`; no diode placement is marked verified yet.
 
 ### Not verified
 

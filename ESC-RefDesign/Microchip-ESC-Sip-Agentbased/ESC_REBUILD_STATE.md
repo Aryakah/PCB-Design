@@ -52,4 +52,4 @@
 - ESC-Reconstructed-sheet1.pdf
   - ESC-Reconstructed-sheet1.net
 - ESC_U9_PIN_AUDIT.csv
-- Last Git checkpoint: `4d39857` — Extend sheet one programming and test point reconstruction
+- Last Git checkpoint: `6296e36` — Record diode pin audit and absent assets
