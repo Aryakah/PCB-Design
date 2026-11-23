@@ -2,7 +2,7 @@
 	(version "E")
 	(design
 		(source "/home/molla/Desktop/Main/Kicad/PCB-Design/ESC-RefDesign/Microchip-ESC-Sip-Agentbased/ESC-Reconstructed.kicad_sch")
-		(date "2026-11-23T23:29:49")
+		(date "2026-11-24T00:34:20")
 		(tool "Eeschema 10.0.6-10.0.6~ubuntu24.04.1")
 		(sheet
 			(number "1")
@@ -2479,6 +2479,69 @@
 						)
 						(pin
 							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "J2")
+			(value "HDR-2.54 Male 1x5")
+			(description "Generic connectable mounting pin connector, single row, 01x05, script generated (kicad-library-utils/schlib/autogen/connector/)")
+			(fields
+				(field
+					(name "Footprint")
+				)
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "Generic connectable mounting pin connector, single row, 01x05, script generated (kicad-library-utils/schlib/autogen/connector/)")
+			)
+			(libsource
+				(lib "Connector_Generic")
+				(part "Conn_01x05")
+				(description "Generic connector, single row, 01x05, script generated (kicad-library-utils/schlib/autogen/connector/)")
+			)
+			(property
+				(name "Sheetname")
+				(value "Root")
+			)
+			(property
+				(name "Sheetfile")
+				(value "ESC-Reconstructed.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "connector")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "Connector*:*_1x??_*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "cfda88c1-04cb-44cf-a272-83c3bb68cc06")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+						(pin
+							(num "3")
+						)
+						(pin
+							(num "4")
+						)
+						(pin
+							(num "5")
 						)
 					)
 				)
@@ -5800,6 +5863,60 @@
 			)
 		)
 		(comp
+			(ref "TP17")
+			(value "TestPoint")
+			(description "test point")
+			(fields
+				(field
+					(name "Footprint")
+				)
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "test point")
+			)
+			(libsource
+				(lib "Connector")
+				(part "TestPoint")
+				(description "test point")
+			)
+			(property
+				(name "Sheetname")
+				(value "Root")
+			)
+			(property
+				(name "Sheetfile")
+				(value "ESC-Reconstructed.kicad_sch")
+			)
+			(property
+				(name "exclude_from_bom")
+			)
+			(property
+				(name "ki_keywords")
+				(value "test point tp")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "Pin* Test*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "c770eade-9f85-4913-b525-42f465c48db3")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+					)
+				)
+			)
+		)
+		(comp
 			(ref "TP19")
 			(value "TestPoint")
 			(footprint "TestPoint:TestPoint_Pad_D2.0mm")
@@ -6693,6 +6810,12 @@
 			(name "/AD_PWM_IN1")
 			(class "Default")
 			(node
+				(ref "J2")
+				(pin "1")
+				(pinfunction "Pin_1_1")
+				(pintype "passive")
+			)
+			(node
 				(ref "R1")
 				(pin "1")
 				(pintype "passive")
@@ -6713,6 +6836,12 @@
 			(code "4")
 			(name "/AD_PWM_IN2")
 			(class "Default")
+			(node
+				(ref "J2")
+				(pin "2")
+				(pinfunction "Pin_2_2")
+				(pintype "passive")
+			)
 			(node
 				(ref "R11")
 				(pin "1")
@@ -6830,6 +6959,12 @@
 			(node
 				(ref "C63")
 				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "J2")
+				(pin "4")
+				(pinfunction "Pin_4_4")
 				(pintype "passive")
 			)
 			(node
@@ -7055,6 +7190,12 @@
 			(node
 				(ref "C85")
 				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "J2")
+				(pin "5")
+				(pinfunction "Pin_5_5")
 				(pintype "passive")
 			)
 			(node
@@ -8007,6 +8148,17 @@
 		)
 		(net
 			(code "56")
+			(name "/TP17")
+			(class "Default")
+			(node
+				(ref "TP17")
+				(pin "1")
+				(pinfunction "1_1")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "57")
 			(name "/TP19")
 			(class "Default")
 			(node
@@ -8017,9 +8169,15 @@
 			)
 		)
 		(net
-			(code "57")
+			(code "58")
 			(name "/UART_PWM")
 			(class "Default")
+			(node
+				(ref "J2")
+				(pin "3")
+				(pinfunction "Pin_3_3")
+				(pintype "passive")
+			)
 			(node
 				(ref "R12")
 				(pin "1")
@@ -8038,7 +8196,7 @@
 			)
 		)
 		(net
-			(code "58")
+			(code "59")
 			(name "/VA")
 			(class "Default")
 			(node
@@ -8059,7 +8217,7 @@
 			)
 		)
 		(net
-			(code "59")
+			(code "60")
 			(name "/VB")
 			(class "Default")
 			(node
@@ -8080,7 +8238,7 @@
 			)
 		)
 		(net
-			(code "60")
+			(code "61")
 			(name "/VBA")
 			(class "Default")
 			(node
@@ -8091,7 +8249,7 @@
 			)
 		)
 		(net
-			(code "61")
+			(code "62")
 			(name "/VBB")
 			(class "Default")
 			(node
@@ -8102,7 +8260,7 @@
 			)
 		)
 		(net
-			(code "62")
+			(code "63")
 			(name "/VBC")
 			(class "Default")
 			(node
@@ -8113,7 +8271,7 @@
 			)
 		)
 		(net
-			(code "63")
+			(code "64")
 			(name "/VBOOT")
 			(class "Default")
 			(node
@@ -8154,7 +8312,7 @@
 			)
 		)
 		(net
-			(code "64")
+			(code "65")
 			(name "/VC")
 			(class "Default")
 			(node
@@ -8175,7 +8333,7 @@
 			)
 		)
 		(net
-			(code "65")
+			(code "66")
 			(name "/VDC")
 			(class "Default")
 			(node
@@ -8195,7 +8353,7 @@
 			)
 		)
 		(net
-			(code "66")
+			(code "67")
 			(name "/VREG")
 			(class "Default")
 			(node
@@ -8211,7 +8369,7 @@
 			)
 		)
 		(net
-			(code "67")
+			(code "68")
 			(name "/V_A")
 			(class "Default")
 			(node
@@ -8221,7 +8379,7 @@
 			)
 		)
 		(net
-			(code "68")
+			(code "69")
 			(name "/V_B")
 			(class "Default")
 			(node
@@ -8231,7 +8389,7 @@
 			)
 		)
 		(net
-			(code "69")
+			(code "70")
 			(name "/V_C")
 			(class "Default")
 			(node
@@ -8241,7 +8399,7 @@
 			)
 		)
 		(net
-			(code "70")
+			(code "71")
 			(name "/WAKE")
 			(class "Default")
 			(node
@@ -8252,7 +8410,7 @@
 			)
 		)
 		(net
-			(code "71")
+			(code "72")
 			(name "/dsPIC_DEBUG_RX")
 			(class "Default")
 			(node
@@ -8263,7 +8421,7 @@
 			)
 		)
 		(net
-			(code "72")
+			(code "73")
 			(name "/dsPIC_DEBUG_TX")
 			(class "Default")
 			(node
@@ -8274,7 +8432,7 @@
 			)
 		)
 		(net
-			(code "73")
+			(code "74")
 			(name "Net-(C46-Pad1)")
 			(class "Default")
 			(node
@@ -8294,7 +8452,7 @@
 			)
 		)
 		(net
-			(code "74")
+			(code "75")
 			(name "Net-(C55-Pad1)")
 			(class "Default")
 			(node
@@ -8314,7 +8472,7 @@
 			)
 		)
 		(net
-			(code "75")
+			(code "76")
 			(name "Net-(C65-Pad1)")
 			(class "Default")
 			(node
@@ -8334,7 +8492,7 @@
 			)
 		)
 		(net
-			(code "76")
+			(code "77")
 			(name "Net-(R22-Pad2)")
 			(class "Default")
 			(node
@@ -8349,7 +8507,7 @@
 			)
 		)
 		(net
-			(code "77")
+			(code "78")
 			(name "Net-(R58-Pad2)")
 			(class "Default")
 			(node
@@ -8364,7 +8522,7 @@
 			)
 		)
 		(net
-			(code "78")
+			(code "79")
 			(name "Net-(R59-Pad2)")
 			(class "Default")
 			(node
@@ -8379,7 +8537,7 @@
 			)
 		)
 		(net
-			(code "79")
+			(code "80")
 			(name "Net-(R68-Pad2)")
 			(class "Default")
 			(node
@@ -8394,7 +8552,7 @@
 			)
 		)
 		(net
-			(code "80")
+			(code "81")
 			(name "Net-(R74-Pad2)")
 			(class "Default")
 			(node
@@ -8409,7 +8567,7 @@
 			)
 		)
 		(net
-			(code "81")
+			(code "82")
 			(name "Net-(R75-Pad2)")
 			(class "Default")
 			(node
@@ -8424,7 +8582,7 @@
 			)
 		)
 		(net
-			(code "82")
+			(code "83")
 			(name "Net-(R84-Pad2)")
 			(class "Default")
 			(node
@@ -8439,7 +8597,7 @@
 			)
 		)
 		(net
-			(code "83")
+			(code "84")
 			(name "Net-(R91-Pad2)")
 			(class "Default")
 			(node
@@ -8454,7 +8612,7 @@
 			)
 		)
 		(net
-			(code "84")
+			(code "85")
 			(name "Net-(R92-Pad2)")
 			(class "Default")
 			(node
@@ -8469,7 +8627,7 @@
 			)
 		)
 		(net
-			(code "85")
+			(code "86")
 			(name "unconnected-(C75-Pad1)")
 			(class "Default")
 			(node
@@ -8479,7 +8637,7 @@
 			)
 		)
 		(net
-			(code "86")
+			(code "87")
 			(name "unconnected-(C75-Pad2)")
 			(class "Default")
 			(node
@@ -8489,7 +8647,7 @@
 			)
 		)
 		(net
-			(code "87")
+			(code "88")
 			(name "unconnected-(C76-Pad1)")
 			(class "Default")
 			(node
@@ -8499,7 +8657,7 @@
 			)
 		)
 		(net
-			(code "88")
+			(code "89")
 			(name "unconnected-(C76-Pad2)")
 			(class "Default")
 			(node
@@ -8509,7 +8667,7 @@
 			)
 		)
 		(net
-			(code "89")
+			(code "90")
 			(name "unconnected-(C78-Pad1)")
 			(class "Default")
 			(node
@@ -8519,7 +8677,7 @@
 			)
 		)
 		(net
-			(code "90")
+			(code "91")
 			(name "unconnected-(C78-Pad2)")
 			(class "Default")
 			(node
@@ -8529,7 +8687,7 @@
 			)
 		)
 		(net
-			(code "91")
+			(code "92")
 			(name "unconnected-(U9-N{slash}C-Pad10)")
 			(class "Default")
 			(node
@@ -8540,7 +8698,7 @@
 			)
 		)
 		(net
-			(code "92")
+			(code "93")
 			(name "unconnected-(U9-N{slash}C-Pad11)")
 			(class "Default")
 			(node
@@ -8551,7 +8709,7 @@
 			)
 		)
 		(net
-			(code "93")
+			(code "94")
 			(name "unconnected-(U9-N{slash}C-Pad53)")
 			(class "Default")
 			(node
@@ -8562,7 +8720,7 @@
 			)
 		)
 		(net
-			(code "94")
+			(code "95")
 			(name "unconnected-(U9-N{slash}C-Pad54)")
 			(class "Default")
 			(node
@@ -8573,7 +8731,7 @@
 			)
 		)
 		(net
-			(code "95")
+			(code "96")
 			(name "unconnected-(U9-N{slash}C-Pad67)")
 			(class "Default")
 			(node

@@ -25,6 +25,7 @@ No reconstructed sheet is claimed complete. The source PDF has four schematic sh
 - Sheet-4 standard passive CAN network inventory is now represented; J4 and D22 remain pending exact connector/TVS pin verification.
 - Exact installed diode candidate pin-count audit is recorded in `ESC_DIODE_PIN_AUDIT.csv`; no diode placement is marked verified yet.
 - The valid target still parses and exports with 108 references and 53 unsuppressed ERC findings after the diode/connector audit experiments were discarded.
+- The valid target now includes parseable J2 and TP17 references; netlist contains 110 unique references and ERC reports 54 unsuppressed findings.
 
 ### Not verified
 
