@@ -58,6 +58,7 @@
 - Rechecked installed symbol pin semantics: BAS40-04 exposes pin 1 and pin 3 as diode terminals with common cathode pin 2; PMEG4010CEH inherits pin 1 = K and pin 2 = A. Attempts to fetch the linked Vishay/Nexperia datasheets returned HTTP 404/403, so datasheet-level footprint confirmation remains an external blocker; no placement was made on that basis.
 - Verified installed footprint pad counts: `Package_TO_SOT_SMD:SOT-23` contains pads 1/2/3 for BAS40-04 and `Diode_SMD:D_SOD-123F` contains pads 1/2 for PMEG4010CEH. The audit is recorded in `ESC_DIODE_PIN_AUDIT.csv`.
 - Added parseable source-verified J2 (`Connector_Generic:Conn_01x05`) and TP17 (`Connector:TestPoint`) using the existing embedded library symbols. The target still parses and exports; netlist now contains 110 unique references and ERC reports 54 unsuppressed findings.
+- Cross-sheet reference comparison found missing but independently standard capacitors C1 and C15. Added both with source-derived nets, regenerated exports, and created `ESC_REFERENCE_CROSSCHECK.csv`; netlist now contains 112 references. Remaining missing physical references are model-specific diodes/MOSFETs, blocked connector variants, and LD1.
 
 ## Native automation
 

@@ -2,7 +2,7 @@
 	(version "E")
 	(design
 		(source "/home/molla/Desktop/Main/Kicad/PCB-Design/ESC-RefDesign/Microchip-ESC-Sip-Agentbased/ESC-Reconstructed.kicad_sch")
-		(date "2026-11-24T00:34:20")
+		(date "2026-11-24T00:44:37")
 		(tool "Eeschema 10.0.6-10.0.6~ubuntu24.04.1")
 		(sheet
 			(number "1")
@@ -54,6 +54,60 @@
 		)
 	)
 	(components
+		(comp
+			(ref "C1")
+			(value "1000pF 50V")
+			(description "Unpolarized capacitor")
+			(fields
+				(field
+					(name "Footprint")
+				)
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "Unpolarized capacitor")
+			)
+			(libsource
+				(lib "Device")
+				(part "C")
+				(description "Unpolarized capacitor")
+			)
+			(property
+				(name "Sheetname")
+				(value "Root")
+			)
+			(property
+				(name "Sheetfile")
+				(value "ESC-Reconstructed.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "cap capacitor")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "C_*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "7ee7d9e1-6119-492f-b78a-1dac1b0855d8")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
 		(comp
 			(ref "C2")
 			(value "15pF 50V")
@@ -310,6 +364,60 @@
 				(tstamps "/")
 			)
 			(tstamps "0d9081fe-469b-47e3-b611-0fbaac8159f2")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "C15")
+			(value "10uF 63V")
+			(description "Unpolarized capacitor")
+			(fields
+				(field
+					(name "Footprint")
+				)
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "Unpolarized capacitor")
+			)
+			(libsource
+				(lib "Device")
+				(part "C")
+				(description "Unpolarized capacitor")
+			)
+			(property
+				(name "Sheetname")
+				(value "Root")
+			)
+			(property
+				(name "Sheetfile")
+				(value "ESC-Reconstructed.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "cap capacitor")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "C_*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "e52aa2ae-26a8-49ce-910c-cc6b4d5458f4")
 			(units
 				(unit
 					(name "A")
@@ -7013,6 +7121,11 @@
 			(name "/AVSS")
 			(class "Default")
 			(node
+				(ref "C1")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
 				(ref "C100")
 				(pin "2")
 				(pintype "passive")
@@ -7059,6 +7172,11 @@
 			)
 			(node
 				(ref "C124")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "C15")
 				(pin "2")
 				(pintype "passive")
 			)
@@ -7542,6 +7660,11 @@
 			(code "23")
 			(name "/IA")
 			(class "Default")
+			(node
+				(ref "C1")
+				(pin "1")
+				(pintype "passive")
+			)
 			(node
 				(ref "R69")
 				(pin "2")
@@ -8336,6 +8459,11 @@
 			(code "66")
 			(name "/VDC")
 			(class "Default")
+			(node
+				(ref "C15")
+				(pin "1")
+				(pintype "passive")
+			)
 			(node
 				(ref "C3")
 				(pin "1")

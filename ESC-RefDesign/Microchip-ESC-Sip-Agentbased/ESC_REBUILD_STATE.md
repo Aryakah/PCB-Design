@@ -6,9 +6,9 @@
 - Automation interval: every 10 minutes
 - Current phase: Phase 3 — Build schematic structure
 - Current sheet: Sheet 4 — standard passive network in progress; sheets 1–3 source mappings retained
-- Last completed task: Added parseable source-verified J2 1x5 connector and TP17 test point using the existing embedded Connector_Generic/TestPoint symbols, then regenerated PDF/netlist/ERC
+- Last completed task: Added missing standard capacitors C1 and C15 with source-derived IA/VDC/GND nets and generated `ESC_REFERENCE_CROSSCHECK.csv`; the valid target now contains 112 references
 - Current task: Verify sheet-4 connector/test-point-independent CAN network and authoritative PESD2CANFD27V-UX mapping
-- Exact next task: Add only further connector/test-point symbols supported by the existing embedded library format, then complete cross-sheet net/reference comparison; keep J1/J3/J4/J5, LD1, D22/D24 and Q1-Q6 blocked until exact parseable symbols/assets exist
+- Exact next task: Review `ESC_REFERENCE_CROSSCHECK.csv`, add only further parseable standard references, and complete cross-sheet named-net comparison; keep J1/J3/J4/J5, LD1, D9-D12, D15-D17, D22/D24 and Q1-Q6 blocked until exact parseable symbols/assets exist
 - Completed sheets: 0 of 4
 - Remaining sheets: Sheets 1, 2, 3, 4
 - Completed validation checks:
@@ -52,4 +52,4 @@
 - ESC-Reconstructed-sheet1.pdf
   - ESC-Reconstructed-sheet1.net
 - ESC_U9_PIN_AUDIT.csv
-- Last Git checkpoint: `c4973a4` — Verify diode footprint pad counts
+- Last Git checkpoint: `2b570af` — Add parseable J2 and TP17 references

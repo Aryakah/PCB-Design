@@ -13080,6 +13080,181 @@
 		(uuid "6ccfdf39-62e1-432a-b8b8-4ace0ad6c8b6" )
 	)
 
+(symbol
+		(lib_id "Device:C")
+		(at 240.0300 219.7100 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "7ee7d9e1-6119-492f-b78a-1dac1b0855d8")
+		(property "Reference" "C1"
+			(at 243.8400 218.4400 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "1000pF 50V"
+			(at 243.8400 220.9800 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" ""
+			(at 241.3000 223.5200 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 240.0300 219.7100 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Unpolarized capacitor"
+			(at 240.0300 219.7100 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "d5166a95-b76d-48c5-bd29-b88b42bb107a")
+		)
+		(pin "2"
+			(uuid "67b07018-dd76-45c7-9eff-0a2c429025b6")
+		)
+		(instances
+			(project "ESC-Reconstructed"
+				(path "/2d8d9b43-db7e-4385-89ac-686735207a11"
+					(reference "C1")
+					(unit 1)
+				)
+			)
+			(project "ESC-Reconstructed"
+				(path "/566bf9ad-05d9-4e09-9cf5-c84b6117df9c"
+					(reference "C1")
+					(unit 1)
+				)
+			)
+		)
+	)	(label "IA"
+		(at 240.0300 215.9000 0)
+		(fields_autoplaced yes)
+		(effects (font (size 1.27 1.27)) (justify left bottom))
+		(uuid "59f53c77-0708-4bd8-9e30-cb3e7075d6e6" )
+	)
+	(label "GND"
+		(at 240.0300 223.5200 0)
+		(fields_autoplaced yes)
+		(effects (font (size 1.27 1.27)) (justify left bottom))
+		(uuid "fd26e814-e64b-4b88-83ff-3676cf207ab8" )
+	)
+(symbol
+		(lib_id "Device:C")
+		(at 240.0300 260.3500 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "e52aa2ae-26a8-49ce-910c-cc6b4d5458f4")
+		(property "Reference" "C15"
+			(at 243.8400 259.0800 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "10uF 63V"
+			(at 243.8400 261.6200 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" ""
+			(at 241.3000 264.1600 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 240.0300 260.3500 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Unpolarized capacitor"
+			(at 240.0300 260.3500 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "c1429b08-b7f5-404e-b96c-bcb4ae18da87")
+		)
+		(pin "2"
+			(uuid "400c0e21-9f51-4600-851c-fcc3f240f3fa")
+		)
+		(instances
+			(project "ESC-Reconstructed"
+				(path "/2d8d9b43-db7e-4385-89ac-686735207a11"
+					(reference "C15")
+					(unit 1)
+				)
+			)
+			(project "ESC-Reconstructed"
+				(path "/566bf9ad-05d9-4e09-9cf5-c84b6117df9c"
+					(reference "C15")
+					(unit 1)
+				)
+			)
+		)
+	)	(label "VDC"
+		(at 240.0300 256.5400 0)
+		(fields_autoplaced yes)
+		(effects (font (size 1.27 1.27)) (justify left bottom))
+		(uuid "80a00f57-1543-4fb7-bda1-e42fccc4ea7f" )
+	)
+	(label "GND"
+		(at 240.0300 264.1600 0)
+		(fields_autoplaced yes)
+		(effects (font (size 1.27 1.27)) (justify left bottom))
+		(uuid "99099018-b200-4a5a-bf3b-05fa9dd9d00c" )
+	)
+
 	(sheet_instances
 		(path "/" (page "1"))
 	)
