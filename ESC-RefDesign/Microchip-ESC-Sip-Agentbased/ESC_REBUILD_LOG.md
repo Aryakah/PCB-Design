@@ -55,6 +55,7 @@
 - Verified that installed Connector_Generic and Device LED library candidates are present, but the first direct embedding attempt for Conn_01x02/03/04 and LED:LED was rejected by KiCad parsing. The invalid experiment was discarded; no malformed schematic was retained and checkpoint `eff4451` remains the last valid artifact.
 - Audited installed KiCad libraries: exact symbol candidates exist for `BAS40-04` and `PMEG4010CEH` in `Diode.kicad_sym`; no exact local symbols or supplied assets were found for `PESD2CANFD27V-UX`, `SIJA72ADP-T1-GE3`, or `PMEG6020ELRX`. No unverified replacement was placed.
 - Created `ESC_DIODE_PIN_AUDIT.csv`: BAS40-04 exact candidate has three physical pins (SOT-23 dual-diode form), PMEG4010CEH exact candidate has inherited two-terminal diode mapping and SOD-123F footprint, while PESD2CANFD27V-UX and PMEG6020ELRX remain absent. Source polarity checks remain open; no diode instances were fabricated.
+- Rechecked installed symbol pin semantics: BAS40-04 exposes pin 1 and pin 3 as diode terminals with common cathode pin 2; PMEG4010CEH inherits pin 1 = K and pin 2 = A. Attempts to fetch the linked Vishay/Nexperia datasheets returned HTTP 404/403, so datasheet-level footprint confirmation remains an external blocker; no placement was made on that basis.
 
 ## Native automation
 
