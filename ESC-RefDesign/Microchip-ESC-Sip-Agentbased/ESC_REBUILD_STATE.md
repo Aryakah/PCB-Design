@@ -8,7 +8,7 @@
 - Current sheet: Sheet 4 — standard passive network in progress; sheets 1–3 source mappings retained
 - Last completed task: Audited PDF page 17 and placed the independently verifiable CAN passive references C2/C69/C70/C71/C121/C123/C124/R99/R100/R103 with source CAN/power labels
 - Current task: Verify sheet-4 connector/test-point-independent CAN network and authoritative PESD2CANFD27V-UX mapping
-- Exact next task: Preserve the verified installed-symbol polarity audit, document the unavailable external datasheet confirmation, then continue independent connector/LED/test-point library reconstruction while keeping D22/D24/Q1-Q6 blocked
+- Exact next task: Use the verified installed diode/footprint audit to prepare source-faithful D9-D12/D15-D17 placement only if KiCad can load the existing library symbols; otherwise continue connector/LED/test-point audit while keeping D22/D24/Q1-Q6 blocked
 - Completed sheets: 0 of 4
 - Remaining sheets: Sheets 1, 2, 3, 4
 - Completed validation checks:
