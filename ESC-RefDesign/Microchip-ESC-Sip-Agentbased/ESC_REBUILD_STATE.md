@@ -6,9 +6,9 @@
 - Automation interval: every 10 minutes
 - Current phase: Phase 4 — Final validation blocked on external exact assets
 - Current sheet: All four source-sheet standard networks represented; exact model-specific assets remain blocked
-- Last completed task: Added parseable source-faithful J1, J3, J4, J5, and LD1 using existing installed symbols, source-derived header/LED nets, and verified standard footprints; the valid target now contains 117 references
-- Current task: Verify sheet-4 connector/test-point-independent CAN network and authoritative PESD2CANFD27V-UX mapping
-- Exact next task: Obtain the authoritative exact symbols/footprints and pin documentation listed in `ESC_BLOCKERS.md`, then replace only the explicitly generic/blocker representations and rerun ERC/source comparison
+- Last completed task: Integrated the supplied Microchip symbol/footprint/3D assets into the repository with project-relative library tables and revalidated the 117-reference target
+- Current task: Revalidate U9 against the integrated supplied library and distinguish remaining external exact-asset blockers
+- Exact next task: Resolve the remaining external exact symbols/footprints and authoritative pin documentation listed in `ESC_BLOCKERS.md`; then rerun ERC/source comparison. The supplied U9 library is integrated, but KiCad CLI still reports the custom-library warning.
 - Completed sheets: 0 of 4
 - Remaining sheets: Sheets 1, 2, 3, 4
 - Completed validation checks:
@@ -27,6 +27,8 @@
   - KiCad parsed the clean target successfully
   - Empty-target ERC and PDF export completed (not evidence of circuit correctness)
   - Final reconstructed target PDF, netlist, BOM, and ERC exports regenerated after J1–J5 and LD1 representation
+  - Supplied Microchip library tree integrated under `Libraries/`; symbol and all three 67-pad footprints rechecked
+  - Project-relative `sym-lib-table` and `fp-lib-table` validated by successful KiCad PDF/netlist/ERC loading
 - Remaining validation checks:
   - Exact symbol/pin/footprint audit for model-specific semiconductors and connectors
   - Schematic placement and connectivity

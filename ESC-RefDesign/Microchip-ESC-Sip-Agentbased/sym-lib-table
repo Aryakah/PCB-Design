@@ -7,5 +7,5 @@
 	(lib (name "LED") (type "KiCad") (uri "/usr/share/kicad/symbols/LED.kicad_sym") (options "") (descr "KiCad standard LED symbols"))
 	(lib (name "power") (type "KiCad") (uri "/usr/share/kicad/symbols/power.kicad_sym") (options "") (descr "KiCad standard power symbols"))
 	(lib (name "Transistor_FET") (type "KiCad") (uri "/usr/share/kicad/symbols/Transistor_FET.kicad_sym") (options "") (descr "KiCad standard FET symbols"))
-	(lib (name "dsPIC33CDVC256MP506") (type "KiCad") (uri "/home/molla/Desktop/Main/Kicad/PCB-Design/ESC-RefDesign/Libraries/Symbols/2026-11-23_18-24-12.kicad_sym") (options "") (descr ""))
+	(lib (name "dsPIC33CDVC256MP506") (type "KiCad") (uri "${KIPRJMOD}/Libraries/Symbols/2026-11-23_18-24-12.kicad_sym") (options "") (descr ""))
 )

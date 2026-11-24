@@ -2,7 +2,7 @@
 
 ## OPEN TECHNICAL LIMITATION — U9 functional-unit architecture
 
-The project’s `sym-lib-table` now includes installed standard KiCad libraries and the supplied custom library. Standard generic symbols are available for passive, connector, diode, LED, power, and FET functions.
+The project’s `sym-lib-table` now includes installed standard KiCad libraries and the supplied custom library. The supplied Microchip library is integrated under `Libraries/`; standard generic symbols are available for passive, connector, diode, LED, power, and FET functions.
 
 `/home/molla/Desktop/Main/Kicad/PCB-Design/ESC-RefDesign/Libraries/Symbols/`
 
@@ -13,7 +13,7 @@ The following still require exact pin/footprint verification before placement:
 - MCP8021 gate-driver functional unit
 - ATA6563 CAN FD transceiver functional unit
 - PESD2CANFD27V-UX TVS array — no exact local symbol or supplied asset
-- SIJA72ADP-T1-GE3 MOSFET — no exact local symbol or supplied asset
+- SIJA72ADP-T1-GE3 MOSFET — no exact local symbol or supplied asset; supplied U9 assets are present and structurally verified
 - BAS40-04 dual diode — installed symbol/polarity and source BOM SOT-23-3 footprint verified; instance embedding remains blocked by the target's parseable-library format
 - PMEG4010CEH.115 and PMEG6020ELRX diodes — PMEG4010CEH symbol/polarity and source BOM SOD-123F footprint verified; PMEG6020ELRX source BOM identifies SOD-123W but exact symbol asset is absent
 - Specified headers — J1 XT30U-M is represented with the installed parseable 1x2 connector symbol and exact footprint; J2, J3, J4, and J5 use parseable existing generic symbols with source-derived connectivity, but the exact Samtec manufacturer footprints remain unavailable for J2–J5. J5 is represented as a source-faithful 1x2 header with +3.3V_EXT/GND.
@@ -25,7 +25,7 @@ The supplied U9 definition can represent one physical U9 and has been placed onc
 
 ## External action required before completion
 
-The remaining work cannot be completed faithfully from the current workspace. Supply the authoritative KiCad symbols/footprints and pin documentation for the exact missing assets above (or the original project library package), then rerun the final ERC, netlist, PDF, and source-comparison checks. The recurring continuation automation has been removed to avoid repeating the same blocked searches.
+The remaining work cannot be completed faithfully from the current workspace. Supply the authoritative KiCad symbols/footprints and pin documentation for the exact missing non-U9 assets above (or the original project library package), then rerun the final ERC, netlist, PDF, and source-comparison checks. The supplied U9 package is now integrated. The recurring continuation automation has been removed to avoid repeating the same blocked searches.
 
 1. authoritative model pin/footprint documentation checks for the remaining external semiconductors/connectors; and
 2. source-derived completion of the remaining U9 external functional connections.

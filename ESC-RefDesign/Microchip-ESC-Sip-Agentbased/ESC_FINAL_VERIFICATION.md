@@ -1,6 +1,6 @@
 # ESC Final Verification
 
-## Status: IN PROGRESS / NOT COMPLETE
+## Status: BLOCKED / NOT COMPLETE
 
 No reconstructed sheet is claimed complete. The source PDF has four schematic sheets, all four have been visually inspected, and the source inventory and integration analysis are documented.
 
@@ -38,6 +38,7 @@ No reconstructed sheet is claimed complete. The source PDF has four schematic sh
 - Added parseable J5 and LD1 with source-derived +3.3V_EXT/GND and LED/GND connectivity; netlist now contains 117 references and ERC reports 44 investigated, unsuppressed findings.
 - Final partial-target export check: KiCad successfully regenerated the schematic PDF, netlist, and ERC report; one physical U9 and all J1–J5/LD1 references are present. Remaining absent references are explicitly blocked model-specific power semiconductors or functional U9A/U9B/U9C representations.
 - Installed-library/project-parent asset search found no exact Samtec TSW header or Wurth 150060YS75000 assets. BOM export also succeeds; no exact component was fabricated.
+- Supplied Microchip assets are integrated under `Libraries/` with project-relative table paths. Structural verification confirms 67 U9 symbol pins and 67 pads in each supplied footprint. KiCad CLI exports succeed, but its custom-library warning remains and is not suppressed.
 - Remaining isolated-label findings are individually classified in `ESC_ISOLATED_LABEL_AUDIT.csv`; no ERC suppression or waiver was added.
 
 ### Not verified
@@ -45,11 +46,11 @@ No reconstructed sheet is claimed complete. The source PDF has four schematic sh
 - Component placement
 - Symbol pin maps for missing library entries
 - Physical footprints for non-U9 components
-- Netlist
-- ERC
+- Exact model-specific non-U9 symbols, pin maps, and footprints
+- Final ERC cleanliness (the current 44 findings remain investigated but unresolved)
 - Inter-sheet connectivity in KiCad
 - Visual comparison of a reconstructed KiCad schematic
-- Final schematic PDF export
+- Exact source-equivalent completion of blocked model-specific circuitry
 
 The empty-target ERC result is explicitly not a circuit validation result. The current combined partial-target ERC result has 53 findings and is not yet verified. No findings are suppressed.
 
