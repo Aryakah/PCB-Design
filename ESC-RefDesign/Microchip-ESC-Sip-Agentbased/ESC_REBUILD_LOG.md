@@ -100,6 +100,8 @@
 - PCB DRC with schematic parity reports the same 7 board violations plus one extra-footprint parity warning for legacy board reference U1; the board is not the reconstructed target and cannot be called fabrication-ready.
 - Completed individual U9 power-input, shared-output conflict, WAKE, and isolated-label audits. Added `ESC_SOURCE_COMPARISON.md`; all four source sheets now have explicit comparison results and documented U9/generic-footprint exceptions.
 - Completed `ESC_PCB_DRC_REVIEW.csv`: all seven existing board violations and the separate legacy U1 schematic-parity warning are individually classified; no unsupported PCB edits were made.
+- Schematic-only source comparison identified and corrected C51 CAP1/CAP2, D24 VBOOT/GND, WAKE no-connect, DNP test-point state, TP17 LED connection, U9 AVDD/VDD and AVSS/GND rails, three VDD bias branches, and six analog filter midpoint labels. Project-context ERC decreased from 34 to 20; netlist remains 132 references.
+- Regenerated schematic ERC, netlist, BOM, and PDF in a same-basename project context. No PCB commands or PCB files were used in this continuation.
 
 ## Native automation
 
@@ -108,7 +110,7 @@
 
 ## Current stopping point
 
-Sheets 1–4 have source-derived networks represented in the valid target. Generic connector/LED footprints, semiconductor mappings, U9 power flags, and grid corrections are validated. The remaining work is limited to final review of justified U9 ERC findings and the sparse legacy PCB.
+Sheets 1–4 have source-derived networks represented in the valid target. Generic connector/LED footprints, semiconductor mappings, U9 power flags, grid corrections, and source-supported electrical corrections are validated. Remaining work is limited to final review of the 20 justified U9/annotation ERC findings and schematic sign-off.
 
 ## Stopping point
 

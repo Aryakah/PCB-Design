@@ -1,0 +1,11 @@
+Item,Previous target connectivity,Corrected target connectivity,Source evidence,Verification
+C51.1,VBOOT,CAP1,Source sheet 2 C51 upper terminal connects to U9 pin 9 CAP1,Corrected; netlist now C51.1/CAP1/U9.9
+C51.2,GND,CAP2,Source sheet 2 C51 lower terminal connects to U9 pin 8 CAP2,Corrected; netlist now C51.2/CAP2/U9.8
+D24.1,VREG,VBOOT,Source sheet 2 D24 upper/cathode-side terminal is on VBOOT rail,Corrected; D24.1 now VBOOT
+U9.55,WAKE,no-connect,Source sheet 2 explicitly shows WAKE open/no-connect marker,"Corrected; no-connect marker added, label removed"
+TP12/TP13/TP14/TP19,GND/TP labels,no-connect,Source sheet 1 ties these DNP points to U9 N/C pins 10/11/53/54,Corrected equivalent; standalone DNP points are marked no-connect
+TP17,TP17,LED,Source sheet 3 TP17 is on the LED/R187 node,Corrected; TP17 now shares LED net with R187.2 and LD1.2
+U9.19,AVDD,VDD,Source sheet 1 shows VDD feeding U9 pin 19 AVDD,Corrected; target label changed to VDD
+U9.20,AVSS,GND,Source sheet 1 shows U9 pin 20 AVSS returned to GND,Corrected; target label changed to GND
+R60/R93/R76.2,IBUS/IB/IA,VDD,Source sheets show the three lower differential-filter bias resistors fed from VDD,Corrected; source bias labels restored to VDD
+Analog differential nodes,isolated OA labels,named source nets,Source sheet 1 connects OA1/2/3 IN± to the six filter midpoints,Corrected; six labels added to matching resistor midpoints

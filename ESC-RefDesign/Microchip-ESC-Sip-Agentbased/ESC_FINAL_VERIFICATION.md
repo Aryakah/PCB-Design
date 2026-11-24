@@ -27,7 +27,7 @@ No reconstructed sheet is claimed complete. The source PDF has four schematic sh
 - The valid target still parses and exports with 108 references and 53 unsuppressed ERC findings after the diode/connector audit experiments were discarded.
 - The valid target now includes parseable J2 and TP17 references; netlist contains 110 unique references and ERC reports 54 unsuppressed findings.
 - Added standard capacitors C1 and C15 discovered by cross-sheet reference comparison. `ESC_REFERENCE_CROSSCHECK.csv` now records 112 represented references and classifies remaining missing references as blocked assets or integrated functional units.
-- Named-net comparison is recorded in `ESC_NET_CROSSCHECK.csv`; unresolved/colliding groups are GND↔AVSS, VDD↔AVDD, V_BUS↔PHASE_A, and absent external CAN_VDD/CAN_VSS nodes. No unsupported global-label repair was retained.
+- Named-net comparison is recorded in `ESC_NET_CROSSCHECK.csv`; source-supported AVSS/GND, AVDD/VDD, and analog-filter midpoint corrections are now integrated. No unsupported global-label repair was retained.
 - `ESC_U9_RAIL_AUDIT.csv` gives the pin-level mismatch list for correction; no rail mismatch is being waived.
 - Corrected the documented U9 rail collisions and the overlapping C100/C85 placement; regenerated PDF/netlist/ERC. The rail audit now has no unresolved mismatches, while the remaining ERC findings are still under investigation.
 - Corrected U9 pin 26’s source-equivalent ground connection; current ERC count is 53 unsuppressed findings.
@@ -44,7 +44,7 @@ No reconstructed sheet is claimed complete. The source PDF has four schematic sh
 - Integrated downloaded PESD2CANFD27V-UX, SIJA72ADP-T1-GE3, and PMEG6020ELRX native KiCad assets. D22, Q1–Q6, and D24 are present with source-derived connectivity; D15–D17 are also represented using the verified PMEG4010CEH family symbol.
 - Integrated BAS40-04 D9–D12 using the exact installed symbol and SOT-23 footprint. Source sheet-3 mappings are verified: D9–D11 pin 1=GND, pin 2=VDD, pin 3=PHASE_A/B/C; D12 pin 1=GND, pin 2=VDD, pin 3=V_BUS.
 - Assigned generic standard vertical 2.54 mm through-hole footprints to J2–J5 and the standard 0603 LED footprint to LD1. Source pin mappings and MPN values are preserved; geometry and provisional-equivalence evidence are recorded in `ESC_FOOTPRINT_AUDIT.csv`.
-- Corrected all 18 off-grid endpoint warnings by snapping affected symbol origins and named-label endpoints to the KiCad 50-mil electrical grid. Project-context ERC now reports 34 findings with no pin-not-connected or dangling-label findings.
+- Corrected all 18 off-grid endpoint warnings by snapping affected symbol origins and named-label endpoints to the KiCad 50-mil electrical grid. Source connectivity corrections reduced project-context ERC to 20 findings with no pin-not-connected or dangling-label findings.
 - Completed individual audits for all remaining U9 power inputs, shared power-output conflicts, WAKE, and 21 isolated labels. Evidence and dispositions are recorded in the dedicated U9/ERC audit files.
 - Remaining isolated-label findings are individually classified in `ESC_ISOLATED_LABEL_AUDIT.csv`; no ERC suppression or waiver was added.
 
@@ -53,14 +53,14 @@ No reconstructed sheet is claimed complete. The source PDF has four schematic sh
 - Exact placement/footprints for blocked model-specific non-U9 components
 - Symbol pin maps for missing model-specific library entries
 - Exact manufacturer Samtec/Würth CAD bodies are not required; generic footprint substitutions are documented
-- Final ERC cleanliness (the current project-context 34 findings remain investigated but unresolved)
+- Final ERC cleanliness (the current project-context 20 findings remain individually investigated and documented)
 - PCB association/parity is limited: the existing board contains only legacy footprint U1, while the reconstructed target contains U9 and 132 references. PCB DRC reports 7 board violations, 0 unconnected items, and 1 extra-footprint parity warning.
 - `ESC_PCB_DRC_REVIEW.csv` classifies the malformed outline, four U1 pad-clearance violations, two U1 silkscreen violations, and the legacy U1 parity mismatch.
 - Complete inter-sheet connectivity through the blocked model-specific circuitry
 - Visual comparison of a reconstructed KiCad schematic
 - Exact source-equivalent completion of blocked model-specific circuitry
 
-The empty-target ERC result is explicitly not a circuit validation result. The current project-context partial-target ERC result has 34 findings after generic footprint integration, grid correction, and source-supported supply flags. The former 18 endpoint-off-grid findings and three externally sourced supply-input findings are resolved; U9 power semantics and remaining circuitry remain under investigation. No findings are suppressed.
+The empty-target ERC result is explicitly not a circuit validation result. The current project-context target ERC result has 20 findings after generic footprint integration, grid correction, source-supported supply flags, and source connectivity corrections. The former endpoint, WAKE, analog-filter, CAP1/CAP2, AVDD/AVSS, test-point, and TP17 findings are resolved. No findings are suppressed.
 
 ### Blocking discrepancy
 

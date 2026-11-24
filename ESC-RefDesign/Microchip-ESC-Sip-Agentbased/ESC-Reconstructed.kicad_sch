@@ -7525,7 +7525,7 @@
 		(stroke (width 0) (type default))
 		(uuid "3063f08b-608a-439f-9918-23636d80f25b")
 	)
-	(label "IBUS"
+	(label "VDD"
 		(at 69.8500 77.4700 0)
 		(fields_autoplaced yes)
 		(effects (font (size 1.27 1.27)) (justify left bottom))
@@ -7605,7 +7605,7 @@
 		(stroke (width 0) (type default))
 		(uuid "cd5a7263-1087-429a-86f1-67ea172af44f")
 	)
-	(label "IB"
+	(label "VDD"
 		(at 114.3000 120.6500 0)
 		(fields_autoplaced yes)
 		(effects (font (size 1.27 1.27)) (justify left bottom))
@@ -7685,7 +7685,7 @@
 		(stroke (width 0) (type default))
 		(uuid "201ea6b4-824c-4d5d-9116-73ef6908dcb9")
 	)
-	(label "IA"
+	(label "VDD"
 		(at 157.4800 165.1000 0)
 		(fields_autoplaced yes)
 		(effects (font (size 1.27 1.27)) (justify left bottom))
@@ -7808,13 +7808,13 @@
 		(effects (font (size 1.27 1.27)) (justify left bottom))
 		(uuid "2998b405-5aae-449b-a5eb-45cb680ff6b9")
 	)
-	(label "AVDD"
+	(label "VDD"
 		(at 139.7000 195.5800 0)
 		(fields_autoplaced yes)
 		(effects (font (size 1.27 1.27)) (justify left bottom))
 		(uuid "2a9a0596-cb46-4d21-bec9-f696b886bf20")
 	)
-	(label "AVSS"
+	(label "GND"
 		(at 139.7000 198.1200 0)
 		(fields_autoplaced yes)
 		(effects (font (size 1.27 1.27)) (justify left bottom))
@@ -8011,12 +8011,6 @@
 		(fields_autoplaced yes)
 		(effects (font (size 1.27 1.27)) (justify left bottom))
 		(uuid "5cc6b33b-318a-42cc-aba3-e6649056195b")
-	)
-	(label "WAKE"
-		(at 358.1400 180.3400 0)
-		(fields_autoplaced yes)
-		(effects (font (size 1.27 1.27)) (justify left bottom))
-		(uuid "57474878-9f5f-46e2-b393-5eb3e91f7500")
 	)
 	(label "PHASE_A"
 		(at 358.1400 177.8000 0)
@@ -8441,30 +8435,6 @@
 				)
 			)
 		)
-	)
-	(label "GND"
-		(at 110.4900 209.5500 0)
-		(fields_autoplaced yes)
-		(effects (font (size 1.27 1.27)) (justify left bottom))
-		(uuid "dac9a7bd-c480-487f-af26-fec62ca9efab")
-	)
-	(label "TP19"
-		(at 110.4900 219.7100 0)
-		(fields_autoplaced yes)
-		(effects (font (size 1.27 1.27)) (justify left bottom))
-		(uuid "2e2ced81-6aa8-4efd-a4be-746360a8aaff")
-	)
-	(label "TP13"
-		(at 110.4900 229.8700 0)
-		(fields_autoplaced yes)
-		(effects (font (size 1.27 1.27)) (justify left bottom))
-		(uuid "6cb0321e-1853-47ba-88ab-c15c5470371b")
-	)
-	(label "GND"
-		(at 110.4900 240.0300 0)
-		(fields_autoplaced yes)
-		(effects (font (size 1.27 1.27)) (justify left bottom))
-		(uuid "416ff048-8736-4d3d-8635-5f86f639b674")
 	)
 	(label "MCLR"
 		(at 224.7900 255.2700 0)
@@ -11009,13 +10979,13 @@
 		(effects (font (size 1.27 1.27)) (justify left bottom))
 		(uuid "feadc815-7d60-4c49-b051-023cac5a286d")
 	)
-	(label "VBOOT"
+	(label "CAP1"
 		(at 439.4200 76.2000 0)
 		(fields_autoplaced yes)
 		(effects (font (size 1.27 1.27)) (justify left bottom))
 		(uuid "5e3179c3-e352-48f2-a7d6-6bff8b40cbbb")
 	)
-	(label "GND"
+	(label "CAP2"
 		(at 439.4200 83.8200 0)
 		(fields_autoplaced yes)
 		(effects (font (size 1.27 1.27)) (justify left bottom))
@@ -11094,13 +11064,13 @@
 		(effects (font (size 1.27 1.27)) (justify left bottom))
 		(uuid "0d3f16b9-96f1-4596-9e0c-2fe42dd7c006" )
 	)
-	(label "VBOOT"
+	(label "CAP1"
 		(at 439.4200 76.2000 0)
 		(fields_autoplaced yes)
 		(effects (font (size 1.27 1.27)) (justify left bottom))
 		(uuid "a96b6064-f3f5-4c62-89c9-37d98a5fb749" )
 	)
-	(label "GND"
+	(label "CAP2"
 		(at 439.4200 83.8200 0)
 		(fields_autoplaced yes)
 		(effects (font (size 1.27 1.27)) (justify left bottom))
@@ -14635,7 +14605,7 @@
 		(effects (font (size 1.27 1.27)) (justify left bottom))
 		(uuid "990b5876-2222-488e-8528-8360e8c144dc" )
 	)
-	(label "TP17"
+	(label "LED"
 		(at 340.3600 320.0400 0)
 		(fields_autoplaced yes)
 		(effects (font (size 1.27 1.27)) (justify left bottom))
@@ -15546,7 +15516,7 @@
 			)
 		)
 	)
-	(label "VREG"
+	(label "VBOOT"
 		(at 401.3200 160.0200 0)
 		(fields_autoplaced yes)
 		(effects (font (size 1.27 1.27)) (justify left bottom))
@@ -17541,6 +17511,73 @@
 		)
 	)
 )
+
+	(no_connect
+		(at 358.1400 180.3400)
+		(uuid "cbcd2e61-5085-42bf-bf90-1b814f5da6d2")
+	)
+
+	(no_connect
+		(at 110.4900 209.5500)
+		(uuid "684a8d27-3d7e-4177-bbc1-3c005eb96c09")
+	)
+
+	(no_connect
+		(at 110.4900 219.7100)
+		(uuid "bae73180-976a-479b-86c3-2b8f4eb652f6")
+	)
+
+	(no_connect
+		(at 110.4900 229.8700)
+		(uuid "9d64f8f6-8d20-4b19-9624-a55ac3019208")
+	)
+
+	(no_connect
+		(at 110.4900 240.0300)
+		(uuid "85276f60-f07e-4fb2-9e9c-dd135956938d")
+	)
+
+	(label "OA1IN-"
+		(at 91.4400 54.6100 0)
+		(fields_autoplaced yes)
+		(effects (font (size 1.27 1.27)) (justify left bottom))
+		(uuid "3050d299-8660-4c3c-a565-970dcb3b9dc7")
+	)
+
+	(label "OA1IN+"
+		(at 113.0300 77.4700 0)
+		(fields_autoplaced yes)
+		(effects (font (size 1.27 1.27)) (justify left bottom))
+		(uuid "95a2a5cd-a01c-4dd1-a885-3d6de8e5aa5f")
+	)
+
+	(label "OA3IN-"
+		(at 134.6200 99.0600 0)
+		(fields_autoplaced yes)
+		(effects (font (size 1.27 1.27)) (justify left bottom))
+		(uuid "74626df0-9014-4069-a929-bd9f3b30e6e8")
+	)
+
+	(label "OA3IN+"
+		(at 157.4800 120.6500 0)
+		(fields_autoplaced yes)
+		(effects (font (size 1.27 1.27)) (justify left bottom))
+		(uuid "3550fe67-caa3-4dce-b2df-71cbe60ec2df")
+	)
+
+	(label "OA2IN-"
+		(at 179.0700 143.5100 0)
+		(fields_autoplaced yes)
+		(effects (font (size 1.27 1.27)) (justify left bottom))
+		(uuid "82c77245-67d0-4983-98cc-4660fbcda0cc")
+	)
+
+	(label "OA2IN+"
+		(at 200.6600 165.1000 0)
+		(fields_autoplaced yes)
+		(effects (font (size 1.27 1.27)) (justify left bottom))
+		(uuid "ed272b53-6544-4dcf-a808-fa3d8e90fa64")
+	)
 
 	(sheet_instances
 		(path "/" (page "1"))

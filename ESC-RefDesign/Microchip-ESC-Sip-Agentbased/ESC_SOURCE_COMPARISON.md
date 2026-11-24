@@ -17,9 +17,11 @@ Source authority: `Drone-ESC.pdf`, schematic pages 14–17.
 - J5: `1=+3.3V_EXT`, `2=GND`.
 - LD1: pin 1 K/GND, pin 2 A/LED.
 - D22: pin 1 CANH, pin 2 CANL, pin 3 GND.
-- D24: pin 1 VREG, pin 2 GND.
+- D24: pin 1 VBOOT, pin 2 GND.
 - Q1/Q3/Q5: high-side VDC-to-phase devices; Q2/Q4/Q6: low-side phase-to-GND devices.
 - D15–D17: K=VBOOT and A=VBA/VBB/VBC respectively.
+- U9 pin 19 AVDD is supplied from VDD and pin 20 AVSS returns to GND, as shown on source sheet 1.
+- C51 is the source CAP1–CAP2 capacitor; TP17 is on the LED/R187 node; WAKE and TP12/13/14/19 are source-marked no-connect/N/C points.
 - The netlist contains 132 references and exactly one physical U9. No standalone MCP8021 or ATA6563 references exist.
 
 ## Exceptions and limitations

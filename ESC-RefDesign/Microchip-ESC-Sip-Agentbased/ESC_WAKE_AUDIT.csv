@@ -1,2 +1,2 @@
 Reference,Pin,Net,Electrical type,Source evidence,Current assessment,Disposition
-U9,55,WAKE,Input,PDF sheet 2 / Figure 3-2 labels WAKE at U9B pin 55; no independent driver component is shown in the represented source context,Source-visible external/control input with no represented output driver in the flat single-U9 reconstruction,Retain undriven-input finding; do not add a guessed driver
+U9,55,WAKE,Input,PDF sheet 2 / Figure 3-2 explicitly shows the WAKE pin with an open/no-connect marker,Source intentionally leaves WAKE unused,Corrected with a schematic no-connect marker; no guessed driver added

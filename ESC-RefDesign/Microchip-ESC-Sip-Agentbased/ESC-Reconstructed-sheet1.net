@@ -1,8 +1,8 @@
 (export
 	(version "E")
 	(design
-		(source "/home/molla/Desktop/Main/Kicad/PCB-Design/ESC-RefDesign/Microchip-ESC-Sip-Agentbased/ESC-Reconstructed.kicad_sch")
-		(date "2026-11-24T17:48:17")
+		(source "/tmp/opencode/verify-context/ESC-Reconstructed.kicad_sch")
+		(date "2026-11-24T18:34:41")
 		(tool "Eeschema 10.0.6-10.0.6~ubuntu24.04.1")
 		(sheet
 			(number "1")
@@ -75,7 +75,7 @@
 			)
 			(property
 				(name "Sheetname")
-				(value "Root")
+				(value "ESC-Reconstructed")
 			)
 			(property
 				(name "Sheetfile")
@@ -129,7 +129,7 @@
 			)
 			(property
 				(name "Sheetname")
-				(value "Root")
+				(value "ESC-Reconstructed")
 			)
 			(property
 				(name "Sheetfile")
@@ -183,7 +183,7 @@
 			)
 			(property
 				(name "Sheetname")
-				(value "Root")
+				(value "ESC-Reconstructed")
 			)
 			(property
 				(name "Sheetfile")
@@ -237,7 +237,7 @@
 			)
 			(property
 				(name "Sheetname")
-				(value "Root")
+				(value "ESC-Reconstructed")
 			)
 			(property
 				(name "Sheetfile")
@@ -291,7 +291,7 @@
 			)
 			(property
 				(name "Sheetname")
-				(value "Root")
+				(value "ESC-Reconstructed")
 			)
 			(property
 				(name "Sheetfile")
@@ -345,7 +345,7 @@
 			)
 			(property
 				(name "Sheetname")
-				(value "Root")
+				(value "ESC-Reconstructed")
 			)
 			(property
 				(name "Sheetfile")
@@ -399,7 +399,7 @@
 			)
 			(property
 				(name "Sheetname")
-				(value "Root")
+				(value "ESC-Reconstructed")
 			)
 			(property
 				(name "Sheetfile")
@@ -453,7 +453,7 @@
 			)
 			(property
 				(name "Sheetname")
-				(value "Root")
+				(value "ESC-Reconstructed")
 			)
 			(property
 				(name "Sheetfile")
@@ -507,7 +507,7 @@
 			)
 			(property
 				(name "Sheetname")
-				(value "Root")
+				(value "ESC-Reconstructed")
 			)
 			(property
 				(name "Sheetfile")
@@ -561,7 +561,7 @@
 			)
 			(property
 				(name "Sheetname")
-				(value "Root")
+				(value "ESC-Reconstructed")
 			)
 			(property
 				(name "Sheetfile")
@@ -615,7 +615,7 @@
 			)
 			(property
 				(name "Sheetname")
-				(value "Root")
+				(value "ESC-Reconstructed")
 			)
 			(property
 				(name "Sheetfile")
@@ -669,7 +669,7 @@
 			)
 			(property
 				(name "Sheetname")
-				(value "Root")
+				(value "ESC-Reconstructed")
 			)
 			(property
 				(name "Sheetfile")
@@ -723,7 +723,7 @@
 			)
 			(property
 				(name "Sheetname")
-				(value "Root")
+				(value "ESC-Reconstructed")
 			)
 			(property
 				(name "Sheetfile")
@@ -777,7 +777,7 @@
 			)
 			(property
 				(name "Sheetname")
-				(value "Root")
+				(value "ESC-Reconstructed")
 			)
 			(property
 				(name "Sheetfile")
@@ -831,7 +831,7 @@
 			)
 			(property
 				(name "Sheetname")
-				(value "Root")
+				(value "ESC-Reconstructed")
 			)
 			(property
 				(name "Sheetfile")
@@ -885,7 +885,7 @@
 			)
 			(property
 				(name "Sheetname")
-				(value "Root")
+				(value "ESC-Reconstructed")
 			)
 			(property
 				(name "Sheetfile")
@@ -939,7 +939,7 @@
 			)
 			(property
 				(name "Sheetname")
-				(value "Root")
+				(value "ESC-Reconstructed")
 			)
 			(property
 				(name "Sheetfile")
@@ -993,7 +993,7 @@
 			)
 			(property
 				(name "Sheetname")
-				(value "Root")
+				(value "ESC-Reconstructed")
 			)
 			(property
 				(name "Sheetfile")
@@ -1047,7 +1047,7 @@
 			)
 			(property
 				(name "Sheetname")
-				(value "Root")
+				(value "ESC-Reconstructed")
 			)
 			(property
 				(name "Sheetfile")
@@ -1101,7 +1101,7 @@
 			)
 			(property
 				(name "Sheetname")
-				(value "Root")
+				(value "ESC-Reconstructed")
 			)
 			(property
 				(name "Sheetfile")
@@ -1155,7 +1155,7 @@
 			)
 			(property
 				(name "Sheetname")
-				(value "Root")
+				(value "ESC-Reconstructed")
 			)
 			(property
 				(name "Sheetfile")
@@ -1209,7 +1209,7 @@
 			)
 			(property
 				(name "Sheetname")
-				(value "Root")
+				(value "ESC-Reconstructed")
 			)
 			(property
 				(name "Sheetfile")
@@ -1263,7 +1263,7 @@
 			)
 			(property
 				(name "Sheetname")
-				(value "Root")
+				(value "ESC-Reconstructed")
 			)
 			(property
 				(name "Sheetfile")
@@ -1317,7 +1317,7 @@
 			)
 			(property
 				(name "Sheetname")
-				(value "Root")
+				(value "ESC-Reconstructed")
 			)
 			(property
 				(name "Sheetfile")
@@ -1371,7 +1371,7 @@
 			)
 			(property
 				(name "Sheetname")
-				(value "Root")
+				(value "ESC-Reconstructed")
 			)
 			(property
 				(name "Sheetfile")
@@ -1425,7 +1425,7 @@
 			)
 			(property
 				(name "Sheetname")
-				(value "Root")
+				(value "ESC-Reconstructed")
 			)
 			(property
 				(name "Sheetfile")
@@ -1479,7 +1479,7 @@
 			)
 			(property
 				(name "Sheetname")
-				(value "Root")
+				(value "ESC-Reconstructed")
 			)
 			(property
 				(name "Sheetfile")
@@ -1533,7 +1533,7 @@
 			)
 			(property
 				(name "Sheetname")
-				(value "Root")
+				(value "ESC-Reconstructed")
 			)
 			(property
 				(name "Sheetfile")
@@ -1587,7 +1587,7 @@
 			)
 			(property
 				(name "Sheetname")
-				(value "Root")
+				(value "ESC-Reconstructed")
 			)
 			(property
 				(name "Sheetfile")
@@ -1641,7 +1641,7 @@
 			)
 			(property
 				(name "Sheetname")
-				(value "Root")
+				(value "ESC-Reconstructed")
 			)
 			(property
 				(name "Sheetfile")
@@ -1695,7 +1695,7 @@
 			)
 			(property
 				(name "Sheetname")
-				(value "Root")
+				(value "ESC-Reconstructed")
 			)
 			(property
 				(name "Sheetfile")
@@ -1749,7 +1749,7 @@
 			)
 			(property
 				(name "Sheetname")
-				(value "Root")
+				(value "ESC-Reconstructed")
 			)
 			(property
 				(name "Sheetfile")
@@ -1803,7 +1803,7 @@
 			)
 			(property
 				(name "Sheetname")
-				(value "Root")
+				(value "ESC-Reconstructed")
 			)
 			(property
 				(name "Sheetfile")
@@ -1857,7 +1857,7 @@
 			)
 			(property
 				(name "Sheetname")
-				(value "Root")
+				(value "ESC-Reconstructed")
 			)
 			(property
 				(name "Sheetfile")
@@ -1911,7 +1911,7 @@
 			)
 			(property
 				(name "Sheetname")
-				(value "Root")
+				(value "ESC-Reconstructed")
 			)
 			(property
 				(name "Sheetfile")
@@ -1965,7 +1965,7 @@
 			)
 			(property
 				(name "Sheetname")
-				(value "Root")
+				(value "ESC-Reconstructed")
 			)
 			(property
 				(name "Sheetfile")
@@ -2019,7 +2019,7 @@
 			)
 			(property
 				(name "Sheetname")
-				(value "Root")
+				(value "ESC-Reconstructed")
 			)
 			(property
 				(name "Sheetfile")
@@ -2073,7 +2073,7 @@
 			)
 			(property
 				(name "Sheetname")
-				(value "Root")
+				(value "ESC-Reconstructed")
 			)
 			(property
 				(name "Sheetfile")
@@ -2127,7 +2127,7 @@
 			)
 			(property
 				(name "Sheetname")
-				(value "Root")
+				(value "ESC-Reconstructed")
 			)
 			(property
 				(name "Sheetfile")
@@ -2181,7 +2181,7 @@
 			)
 			(property
 				(name "Sheetname")
-				(value "Root")
+				(value "ESC-Reconstructed")
 			)
 			(property
 				(name "Sheetfile")
@@ -2235,7 +2235,7 @@
 			)
 			(property
 				(name "Sheetname")
-				(value "Root")
+				(value "ESC-Reconstructed")
 			)
 			(property
 				(name "Sheetfile")
@@ -2289,7 +2289,7 @@
 			)
 			(property
 				(name "Sheetname")
-				(value "Root")
+				(value "ESC-Reconstructed")
 			)
 			(property
 				(name "Sheetfile")
@@ -2343,7 +2343,7 @@
 			)
 			(property
 				(name "Sheetname")
-				(value "Root")
+				(value "ESC-Reconstructed")
 			)
 			(property
 				(name "Sheetfile")
@@ -2397,7 +2397,7 @@
 			)
 			(property
 				(name "Sheetname")
-				(value "Root")
+				(value "ESC-Reconstructed")
 			)
 			(property
 				(name "Sheetfile")
@@ -2451,7 +2451,7 @@
 			)
 			(property
 				(name "Sheetname")
-				(value "Root")
+				(value "ESC-Reconstructed")
 			)
 			(property
 				(name "Sheetfile")
@@ -2505,7 +2505,7 @@
 			)
 			(property
 				(name "Sheetname")
-				(value "Root")
+				(value "ESC-Reconstructed")
 			)
 			(property
 				(name "Sheetfile")
@@ -2559,7 +2559,7 @@
 			)
 			(property
 				(name "Sheetname")
-				(value "Root")
+				(value "ESC-Reconstructed")
 			)
 			(property
 				(name "Sheetfile")
@@ -2631,7 +2631,7 @@
 			)
 			(property
 				(name "Sheetname")
-				(value "Root")
+				(value "ESC-Reconstructed")
 			)
 			(property
 				(name "Sheetfile")
@@ -2706,7 +2706,7 @@
 			)
 			(property
 				(name "Sheetname")
-				(value "Root")
+				(value "ESC-Reconstructed")
 			)
 			(property
 				(name "Sheetfile")
@@ -2781,7 +2781,7 @@
 			)
 			(property
 				(name "Sheetname")
-				(value "Root")
+				(value "ESC-Reconstructed")
 			)
 			(property
 				(name "Sheetfile")
@@ -2856,7 +2856,7 @@
 			)
 			(property
 				(name "Sheetname")
-				(value "Root")
+				(value "ESC-Reconstructed")
 			)
 			(property
 				(name "Sheetfile")
@@ -2931,7 +2931,7 @@
 			)
 			(property
 				(name "Sheetname")
-				(value "Root")
+				(value "ESC-Reconstructed")
 			)
 			(property
 				(name "Sheetfile")
@@ -3003,7 +3003,7 @@
 			)
 			(property
 				(name "Sheetname")
-				(value "Root")
+				(value "ESC-Reconstructed")
 			)
 			(property
 				(name "Sheetfile")
@@ -3075,7 +3075,7 @@
 			)
 			(property
 				(name "Sheetname")
-				(value "Root")
+				(value "ESC-Reconstructed")
 			)
 			(property
 				(name "Sheetfile")
@@ -3147,7 +3147,7 @@
 			)
 			(property
 				(name "Sheetname")
-				(value "Root")
+				(value "ESC-Reconstructed")
 			)
 			(property
 				(name "Sheetfile")
@@ -3214,7 +3214,7 @@
 			)
 			(property
 				(name "Sheetname")
-				(value "Root")
+				(value "ESC-Reconstructed")
 			)
 			(property
 				(name "Sheetfile")
@@ -3260,7 +3260,7 @@
 			)
 			(property
 				(name "Sheetname")
-				(value "Root")
+				(value "ESC-Reconstructed")
 			)
 			(property
 				(name "Sheetfile")
@@ -3314,7 +3314,7 @@
 			)
 			(property
 				(name "Sheetname")
-				(value "Root")
+				(value "ESC-Reconstructed")
 			)
 			(property
 				(name "Sheetfile")
@@ -3377,7 +3377,7 @@
 			)
 			(property
 				(name "Sheetname")
-				(value "Root")
+				(value "ESC-Reconstructed")
 			)
 			(property
 				(name "Sheetfile")
@@ -3434,7 +3434,7 @@
 			)
 			(property
 				(name "Sheetname")
-				(value "Root")
+				(value "ESC-Reconstructed")
 			)
 			(property
 				(name "Sheetfile")
@@ -3494,7 +3494,7 @@
 			)
 			(property
 				(name "Sheetname")
-				(value "Root")
+				(value "ESC-Reconstructed")
 			)
 			(property
 				(name "Sheetfile")
@@ -3548,7 +3548,7 @@
 			)
 			(property
 				(name "Sheetname")
-				(value "Root")
+				(value "ESC-Reconstructed")
 			)
 			(property
 				(name "Sheetfile")
@@ -3632,7 +3632,7 @@
 			)
 			(property
 				(name "Sheetname")
-				(value "Root")
+				(value "ESC-Reconstructed")
 			)
 			(property
 				(name "Sheetfile")
@@ -3704,7 +3704,7 @@
 			)
 			(property
 				(name "Sheetname")
-				(value "Root")
+				(value "ESC-Reconstructed")
 			)
 			(property
 				(name "Sheetfile")
@@ -3786,7 +3786,7 @@
 			)
 			(property
 				(name "Sheetname")
-				(value "Root")
+				(value "ESC-Reconstructed")
 			)
 			(property
 				(name "Sheetfile")
@@ -3868,7 +3868,7 @@
 			)
 			(property
 				(name "Sheetname")
-				(value "Root")
+				(value "ESC-Reconstructed")
 			)
 			(property
 				(name "Sheetfile")
@@ -3950,7 +3950,7 @@
 			)
 			(property
 				(name "Sheetname")
-				(value "Root")
+				(value "ESC-Reconstructed")
 			)
 			(property
 				(name "Sheetfile")
@@ -4032,7 +4032,7 @@
 			)
 			(property
 				(name "Sheetname")
-				(value "Root")
+				(value "ESC-Reconstructed")
 			)
 			(property
 				(name "Sheetfile")
@@ -4114,7 +4114,7 @@
 			)
 			(property
 				(name "Sheetname")
-				(value "Root")
+				(value "ESC-Reconstructed")
 			)
 			(property
 				(name "Sheetfile")
@@ -4178,7 +4178,7 @@
 			)
 			(property
 				(name "Sheetname")
-				(value "Root")
+				(value "ESC-Reconstructed")
 			)
 			(property
 				(name "Sheetfile")
@@ -4232,7 +4232,7 @@
 			)
 			(property
 				(name "Sheetname")
-				(value "Root")
+				(value "ESC-Reconstructed")
 			)
 			(property
 				(name "Sheetfile")
@@ -4286,7 +4286,7 @@
 			)
 			(property
 				(name "Sheetname")
-				(value "Root")
+				(value "ESC-Reconstructed")
 			)
 			(property
 				(name "Sheetfile")
@@ -4340,7 +4340,7 @@
 			)
 			(property
 				(name "Sheetname")
-				(value "Root")
+				(value "ESC-Reconstructed")
 			)
 			(property
 				(name "Sheetfile")
@@ -4394,7 +4394,7 @@
 			)
 			(property
 				(name "Sheetname")
-				(value "Root")
+				(value "ESC-Reconstructed")
 			)
 			(property
 				(name "Sheetfile")
@@ -4448,7 +4448,7 @@
 			)
 			(property
 				(name "Sheetname")
-				(value "Root")
+				(value "ESC-Reconstructed")
 			)
 			(property
 				(name "Sheetfile")
@@ -4502,7 +4502,7 @@
 			)
 			(property
 				(name "Sheetname")
-				(value "Root")
+				(value "ESC-Reconstructed")
 			)
 			(property
 				(name "Sheetfile")
@@ -4556,7 +4556,7 @@
 			)
 			(property
 				(name "Sheetname")
-				(value "Root")
+				(value "ESC-Reconstructed")
 			)
 			(property
 				(name "Sheetfile")
@@ -4610,7 +4610,7 @@
 			)
 			(property
 				(name "Sheetname")
-				(value "Root")
+				(value "ESC-Reconstructed")
 			)
 			(property
 				(name "Sheetfile")
@@ -4664,7 +4664,7 @@
 			)
 			(property
 				(name "Sheetname")
-				(value "Root")
+				(value "ESC-Reconstructed")
 			)
 			(property
 				(name "Sheetfile")
@@ -4718,7 +4718,7 @@
 			)
 			(property
 				(name "Sheetname")
-				(value "Root")
+				(value "ESC-Reconstructed")
 			)
 			(property
 				(name "Sheetfile")
@@ -4772,7 +4772,7 @@
 			)
 			(property
 				(name "Sheetname")
-				(value "Root")
+				(value "ESC-Reconstructed")
 			)
 			(property
 				(name "Sheetfile")
@@ -4826,7 +4826,7 @@
 			)
 			(property
 				(name "Sheetname")
-				(value "Root")
+				(value "ESC-Reconstructed")
 			)
 			(property
 				(name "Sheetfile")
@@ -4880,7 +4880,7 @@
 			)
 			(property
 				(name "Sheetname")
-				(value "Root")
+				(value "ESC-Reconstructed")
 			)
 			(property
 				(name "Sheetfile")
@@ -4934,7 +4934,7 @@
 			)
 			(property
 				(name "Sheetname")
-				(value "Root")
+				(value "ESC-Reconstructed")
 			)
 			(property
 				(name "Sheetfile")
@@ -4988,7 +4988,7 @@
 			)
 			(property
 				(name "Sheetname")
-				(value "Root")
+				(value "ESC-Reconstructed")
 			)
 			(property
 				(name "Sheetfile")
@@ -5042,7 +5042,7 @@
 			)
 			(property
 				(name "Sheetname")
-				(value "Root")
+				(value "ESC-Reconstructed")
 			)
 			(property
 				(name "Sheetfile")
@@ -5096,7 +5096,7 @@
 			)
 			(property
 				(name "Sheetname")
-				(value "Root")
+				(value "ESC-Reconstructed")
 			)
 			(property
 				(name "Sheetfile")
@@ -5150,7 +5150,7 @@
 			)
 			(property
 				(name "Sheetname")
-				(value "Root")
+				(value "ESC-Reconstructed")
 			)
 			(property
 				(name "Sheetfile")
@@ -5204,7 +5204,7 @@
 			)
 			(property
 				(name "Sheetname")
-				(value "Root")
+				(value "ESC-Reconstructed")
 			)
 			(property
 				(name "Sheetfile")
@@ -5258,7 +5258,7 @@
 			)
 			(property
 				(name "Sheetname")
-				(value "Root")
+				(value "ESC-Reconstructed")
 			)
 			(property
 				(name "Sheetfile")
@@ -5312,7 +5312,7 @@
 			)
 			(property
 				(name "Sheetname")
-				(value "Root")
+				(value "ESC-Reconstructed")
 			)
 			(property
 				(name "Sheetfile")
@@ -5366,7 +5366,7 @@
 			)
 			(property
 				(name "Sheetname")
-				(value "Root")
+				(value "ESC-Reconstructed")
 			)
 			(property
 				(name "Sheetfile")
@@ -5420,7 +5420,7 @@
 			)
 			(property
 				(name "Sheetname")
-				(value "Root")
+				(value "ESC-Reconstructed")
 			)
 			(property
 				(name "Sheetfile")
@@ -5474,7 +5474,7 @@
 			)
 			(property
 				(name "Sheetname")
-				(value "Root")
+				(value "ESC-Reconstructed")
 			)
 			(property
 				(name "Sheetfile")
@@ -5528,7 +5528,7 @@
 			)
 			(property
 				(name "Sheetname")
-				(value "Root")
+				(value "ESC-Reconstructed")
 			)
 			(property
 				(name "Sheetfile")
@@ -5582,7 +5582,7 @@
 			)
 			(property
 				(name "Sheetname")
-				(value "Root")
+				(value "ESC-Reconstructed")
 			)
 			(property
 				(name "Sheetfile")
@@ -5636,7 +5636,7 @@
 			)
 			(property
 				(name "Sheetname")
-				(value "Root")
+				(value "ESC-Reconstructed")
 			)
 			(property
 				(name "Sheetfile")
@@ -5690,7 +5690,7 @@
 			)
 			(property
 				(name "Sheetname")
-				(value "Root")
+				(value "ESC-Reconstructed")
 			)
 			(property
 				(name "Sheetfile")
@@ -5744,7 +5744,7 @@
 			)
 			(property
 				(name "Sheetname")
-				(value "Root")
+				(value "ESC-Reconstructed")
 			)
 			(property
 				(name "Sheetfile")
@@ -5798,7 +5798,7 @@
 			)
 			(property
 				(name "Sheetname")
-				(value "Root")
+				(value "ESC-Reconstructed")
 			)
 			(property
 				(name "Sheetfile")
@@ -5852,7 +5852,7 @@
 			)
 			(property
 				(name "Sheetname")
-				(value "Root")
+				(value "ESC-Reconstructed")
 			)
 			(property
 				(name "Sheetfile")
@@ -5906,7 +5906,7 @@
 			)
 			(property
 				(name "Sheetname")
-				(value "Root")
+				(value "ESC-Reconstructed")
 			)
 			(property
 				(name "Sheetfile")
@@ -5960,7 +5960,7 @@
 			)
 			(property
 				(name "Sheetname")
-				(value "Root")
+				(value "ESC-Reconstructed")
 			)
 			(property
 				(name "Sheetfile")
@@ -6014,7 +6014,7 @@
 			)
 			(property
 				(name "Sheetname")
-				(value "Root")
+				(value "ESC-Reconstructed")
 			)
 			(property
 				(name "Sheetfile")
@@ -6068,7 +6068,7 @@
 			)
 			(property
 				(name "Sheetname")
-				(value "Root")
+				(value "ESC-Reconstructed")
 			)
 			(property
 				(name "Sheetfile")
@@ -6122,7 +6122,7 @@
 			)
 			(property
 				(name "Sheetname")
-				(value "Root")
+				(value "ESC-Reconstructed")
 			)
 			(property
 				(name "Sheetfile")
@@ -6176,7 +6176,7 @@
 			)
 			(property
 				(name "Sheetname")
-				(value "Root")
+				(value "ESC-Reconstructed")
 			)
 			(property
 				(name "Sheetfile")
@@ -6230,7 +6230,7 @@
 			)
 			(property
 				(name "Sheetname")
-				(value "Root")
+				(value "ESC-Reconstructed")
 			)
 			(property
 				(name "Sheetfile")
@@ -6284,7 +6284,7 @@
 			)
 			(property
 				(name "Sheetname")
-				(value "Root")
+				(value "ESC-Reconstructed")
 			)
 			(property
 				(name "Sheetfile")
@@ -6338,7 +6338,7 @@
 			)
 			(property
 				(name "Sheetname")
-				(value "Root")
+				(value "ESC-Reconstructed")
 			)
 			(property
 				(name "Sheetfile")
@@ -6392,7 +6392,7 @@
 			)
 			(property
 				(name "Sheetname")
-				(value "Root")
+				(value "ESC-Reconstructed")
 			)
 			(property
 				(name "Sheetfile")
@@ -6446,7 +6446,7 @@
 			)
 			(property
 				(name "Sheetname")
-				(value "Root")
+				(value "ESC-Reconstructed")
 			)
 			(property
 				(name "Sheetfile")
@@ -6500,7 +6500,7 @@
 			)
 			(property
 				(name "Sheetname")
-				(value "Root")
+				(value "ESC-Reconstructed")
 			)
 			(property
 				(name "Sheetfile")
@@ -6554,7 +6554,7 @@
 			)
 			(property
 				(name "Sheetname")
-				(value "Root")
+				(value "ESC-Reconstructed")
 			)
 			(property
 				(name "Sheetfile")
@@ -6608,7 +6608,7 @@
 			)
 			(property
 				(name "Sheetname")
-				(value "Root")
+				(value "ESC-Reconstructed")
 			)
 			(property
 				(name "Sheetfile")
@@ -6662,7 +6662,7 @@
 			)
 			(property
 				(name "Sheetname")
-				(value "Root")
+				(value "ESC-Reconstructed")
 			)
 			(property
 				(name "Sheetfile")
@@ -6716,7 +6716,7 @@
 			)
 			(property
 				(name "Sheetname")
-				(value "Root")
+				(value "ESC-Reconstructed")
 			)
 			(property
 				(name "Sheetfile")
@@ -6770,7 +6770,7 @@
 			)
 			(property
 				(name "Sheetname")
-				(value "Root")
+				(value "ESC-Reconstructed")
 			)
 			(property
 				(name "Sheetfile")
@@ -6824,7 +6824,7 @@
 			)
 			(property
 				(name "Sheetname")
-				(value "Root")
+				(value "ESC-Reconstructed")
 			)
 			(property
 				(name "Sheetfile")
@@ -6878,7 +6878,7 @@
 			)
 			(property
 				(name "Sheetname")
-				(value "Root")
+				(value "ESC-Reconstructed")
 			)
 			(property
 				(name "Sheetfile")
@@ -6932,7 +6932,7 @@
 			)
 			(property
 				(name "Sheetname")
-				(value "Root")
+				(value "ESC-Reconstructed")
 			)
 			(property
 				(name "Sheetfile")
@@ -6986,7 +6986,7 @@
 			)
 			(property
 				(name "Sheetname")
-				(value "Root")
+				(value "ESC-Reconstructed")
 			)
 			(property
 				(name "Sheetfile")
@@ -7040,7 +7040,7 @@
 			)
 			(property
 				(name "Sheetname")
-				(value "Root")
+				(value "ESC-Reconstructed")
 			)
 			(property
 				(name "Sheetfile")
@@ -7094,7 +7094,7 @@
 			)
 			(property
 				(name "Sheetname")
-				(value "Root")
+				(value "ESC-Reconstructed")
 			)
 			(property
 				(name "Sheetfile")
@@ -7148,7 +7148,7 @@
 			)
 			(property
 				(name "Sheetname")
-				(value "Root")
+				(value "ESC-Reconstructed")
 			)
 			(property
 				(name "Sheetfile")
@@ -7202,7 +7202,7 @@
 			)
 			(property
 				(name "Sheetname")
-				(value "Root")
+				(value "ESC-Reconstructed")
 			)
 			(property
 				(name "Sheetfile")
@@ -7256,7 +7256,7 @@
 			)
 			(property
 				(name "Sheetname")
-				(value "Root")
+				(value "ESC-Reconstructed")
 			)
 			(property
 				(name "Sheetfile")
@@ -7313,7 +7313,7 @@
 			)
 			(property
 				(name "Sheetname")
-				(value "Root")
+				(value "ESC-Reconstructed")
 			)
 			(property
 				(name "Sheetfile")
@@ -7370,7 +7370,7 @@
 			)
 			(property
 				(name "Sheetname")
-				(value "Root")
+				(value "ESC-Reconstructed")
 			)
 			(property
 				(name "Sheetfile")
@@ -7427,7 +7427,7 @@
 			)
 			(property
 				(name "Sheetname")
-				(value "Root")
+				(value "ESC-Reconstructed")
 			)
 			(property
 				(name "Sheetfile")
@@ -7481,7 +7481,7 @@
 			)
 			(property
 				(name "Sheetname")
-				(value "Root")
+				(value "ESC-Reconstructed")
 			)
 			(property
 				(name "Sheetfile")
@@ -7538,7 +7538,7 @@
 			)
 			(property
 				(name "Sheetname")
-				(value "Root")
+				(value "ESC-Reconstructed")
 			)
 			(property
 				(name "Sheetfile")
@@ -8674,19 +8674,35 @@
 	(libraries
 		(library
 			(logical "Connector")
-			(uri "${KICAD10_SYMBOL_DIR}/Connector.kicad_sym")
+			(uri "/usr/share/kicad/symbols/Connector.kicad_sym")
 		)
 		(library
 			(logical "Connector_Generic")
-			(uri "${KICAD10_SYMBOL_DIR}/Connector_Generic.kicad_sym")
+			(uri "/usr/share/kicad/symbols/Connector_Generic.kicad_sym")
 		)
 		(library
 			(logical "Device")
-			(uri "${KICAD10_SYMBOL_DIR}/Device.kicad_sym")
+			(uri "/usr/share/kicad/symbols/Device.kicad_sym")
 		)
 		(library
 			(logical "Diode")
-			(uri "${KICAD10_SYMBOL_DIR}/Diode.kicad_sym")
+			(uri "/usr/share/kicad/symbols/Diode.kicad_sym")
+		)
+		(library
+			(logical "PESD2CANFD27V-UX")
+			(uri "${KIPRJMOD}/Libraries/Symbols/PESD2CANFD27V-UX.kicad_sym")
+		)
+		(library
+			(logical "PMEG6020ELRX")
+			(uri "${KIPRJMOD}/Libraries/Symbols/PMEG6020ELRX.kicad_sym")
+		)
+		(library
+			(logical "SIJA72ADP-T1-GE3")
+			(uri "${KIPRJMOD}/Libraries/Symbols/SIJA72ADP-T1-GE3.kicad_sym")
+		)
+		(library
+			(logical "dsPIC33CDVC256MP506")
+			(uri "${KIPRJMOD}/Libraries/Symbols/2026-11-23_18-24-12.kicad_sym")
 		)
 	)
 	(nets
@@ -8847,28 +8863,6 @@
 		)
 		(net
 			(code "8")
-			(name "/AVDD")
-			(class "Default")
-			(node
-				(ref "U9")
-				(pin "19")
-				(pinfunction "AVDD_19")
-				(pintype "power_in")
-			)
-		)
-		(net
-			(code "9")
-			(name "/AVSS")
-			(class "Default")
-			(node
-				(ref "U9")
-				(pin "20")
-				(pinfunction "AVSS_20")
-				(pintype "power_out")
-			)
-		)
-		(net
-			(code "10")
 			(name "/CANH")
 			(class "Default")
 			(node
@@ -8906,7 +8900,7 @@
 			)
 		)
 		(net
-			(code "11")
+			(code "9")
 			(name "/CANL")
 			(class "Default")
 			(node
@@ -8944,7 +8938,7 @@
 			)
 		)
 		(net
-			(code "12")
+			(code "10")
 			(name "/CAN_RXD")
 			(class "Default")
 			(node
@@ -8955,9 +8949,14 @@
 			)
 		)
 		(net
-			(code "13")
+			(code "11")
 			(name "/CAP1")
 			(class "Default")
+			(node
+				(ref "C51")
+				(pin "1")
+				(pintype "passive")
+			)
 			(node
 				(ref "U9")
 				(pin "9")
@@ -8966,9 +8965,14 @@
 			)
 		)
 		(net
-			(code "14")
+			(code "12")
 			(name "/CAP2")
 			(class "Default")
+			(node
+				(ref "C51")
+				(pin "2")
+				(pintype "passive")
+			)
 			(node
 				(ref "U9")
 				(pin "8")
@@ -8977,7 +8981,7 @@
 			)
 		)
 		(net
-			(code "15")
+			(code "13")
 			(name "/GND")
 			(class "Default")
 			(node
@@ -9082,11 +9086,6 @@
 			)
 			(node
 				(ref "C50")
-				(pin "2")
-				(pintype "passive")
-			)
-			(node
-				(ref "C51")
 				(pin "2")
 				(pintype "passive")
 			)
@@ -9374,16 +9373,10 @@
 				(pintype "passive")
 			)
 			(node
-				(ref "TP12")
-				(pin "1")
-				(pinfunction "1_1")
-				(pintype "passive")
-			)
-			(node
-				(ref "TP19")
-				(pin "1")
-				(pinfunction "1_1")
-				(pintype "passive")
+				(ref "U9")
+				(pin "20")
+				(pinfunction "AVSS_20")
+				(pintype "power_out")
 			)
 			(node
 				(ref "U9")
@@ -9411,7 +9404,7 @@
 			)
 		)
 		(net
-			(code "16")
+			(code "14")
 			(name "/HSA")
 			(class "Default")
 			(node
@@ -9427,7 +9420,7 @@
 			)
 		)
 		(net
-			(code "17")
+			(code "15")
 			(name "/HSB")
 			(class "Default")
 			(node
@@ -9443,7 +9436,7 @@
 			)
 		)
 		(net
-			(code "18")
+			(code "16")
 			(name "/HSC")
 			(class "Default")
 			(node
@@ -9459,7 +9452,7 @@
 			)
 		)
 		(net
-			(code "19")
+			(code "17")
 			(name "/HS_GATE_A")
 			(class "Default")
 			(node
@@ -9485,7 +9478,7 @@
 			)
 		)
 		(net
-			(code "20")
+			(code "18")
 			(name "/HS_GATE_B")
 			(class "Default")
 			(node
@@ -9511,7 +9504,7 @@
 			)
 		)
 		(net
-			(code "21")
+			(code "19")
 			(name "/HS_GATE_C")
 			(class "Default")
 			(node
@@ -9537,7 +9530,7 @@
 			)
 		)
 		(net
-			(code "22")
+			(code "20")
 			(name "/HVDD")
 			(class "Default")
 			(node
@@ -9558,7 +9551,7 @@
 			)
 		)
 		(net
-			(code "23")
+			(code "21")
 			(name "/HVSS")
 			(class "Default")
 			(node
@@ -9575,7 +9568,7 @@
 			)
 		)
 		(net
-			(code "24")
+			(code "22")
 			(name "/IA")
 			(class "Default")
 			(node
@@ -9589,11 +9582,6 @@
 				(pintype "passive")
 			)
 			(node
-				(ref "R76")
-				(pin "2")
-				(pintype "passive")
-			)
-			(node
 				(ref "U9")
 				(pin "33")
 				(pinfunction "OA2OUT/AN1/AN7/ANA0/CMP1D/CMP2D/CMP3D/RP34/SCL3/INT0/RB2_33")
@@ -9601,16 +9589,11 @@
 			)
 		)
 		(net
-			(code "25")
+			(code "23")
 			(name "/IB")
 			(class "Default")
 			(node
 				(ref "R85")
-				(pin "2")
-				(pintype "passive")
-			)
-			(node
-				(ref "R93")
 				(pin "2")
 				(pintype "passive")
 			)
@@ -9622,16 +9605,11 @@
 			)
 		)
 		(net
-			(code "26")
+			(code "24")
 			(name "/IBUS")
 			(class "Default")
 			(node
 				(ref "R52")
-				(pin "2")
-				(pintype "passive")
-			)
-			(node
-				(ref "R60")
 				(pin "2")
 				(pintype "passive")
 			)
@@ -9643,7 +9621,7 @@
 			)
 		)
 		(net
-			(code "27")
+			(code "25")
 			(name "/IBUS_FILT")
 			(class "Default")
 			(node
@@ -9654,7 +9632,7 @@
 			)
 		)
 		(net
-			(code "28")
+			(code "26")
 			(name "/LED")
 			(class "Default")
 			(node
@@ -9669,6 +9647,12 @@
 				(pintype "passive")
 			)
 			(node
+				(ref "TP17")
+				(pin "1")
+				(pinfunction "1_1")
+				(pintype "passive")
+			)
+			(node
 				(ref "U9")
 				(pin "29")
 				(pinfunction "OSCO/CLKO/AN6/RP33/PMA1/PMALH/PSA1/RB1_29")
@@ -9676,7 +9660,7 @@
 			)
 		)
 		(net
-			(code "29")
+			(code "27")
 			(name "/LSA")
 			(class "Default")
 			(node
@@ -9692,7 +9676,7 @@
 			)
 		)
 		(net
-			(code "30")
+			(code "28")
 			(name "/LSB")
 			(class "Default")
 			(node
@@ -9708,7 +9692,7 @@
 			)
 		)
 		(net
-			(code "31")
+			(code "29")
 			(name "/LSC")
 			(class "Default")
 			(node
@@ -9724,7 +9708,7 @@
 			)
 		)
 		(net
-			(code "32")
+			(code "30")
 			(name "/LS_GATE_A")
 			(class "Default")
 			(node
@@ -9750,7 +9734,7 @@
 			)
 		)
 		(net
-			(code "33")
+			(code "31")
 			(name "/LS_GATE_B")
 			(class "Default")
 			(node
@@ -9776,7 +9760,7 @@
 			)
 		)
 		(net
-			(code "34")
+			(code "32")
 			(name "/LS_GATE_C")
 			(class "Default")
 			(node
@@ -9802,7 +9786,7 @@
 			)
 		)
 		(net
-			(code "35")
+			(code "33")
 			(name "/MCLR")
 			(class "Default")
 			(node
@@ -9839,9 +9823,19 @@
 			)
 		)
 		(net
-			(code "36")
+			(code "34")
 			(name "/OA1IN+")
 			(class "Default")
+			(node
+				(ref "R59")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "R60")
+				(pin "1")
+				(pintype "passive")
+			)
 			(node
 				(ref "U9")
 				(pin "16")
@@ -9850,11 +9844,21 @@
 			)
 		)
 		(net
-			(code "37")
+			(code "35")
 			(name "/OA1IN-")
 			(class "Default")
 			(node
 				(ref "R2")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "R22")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "R52")
 				(pin "1")
 				(pintype "passive")
 			)
@@ -9866,9 +9870,19 @@
 			)
 		)
 		(net
-			(code "38")
+			(code "36")
 			(name "/OA2IN+")
 			(class "Default")
+			(node
+				(ref "R75")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "R76")
+				(pin "1")
+				(pintype "passive")
+			)
 			(node
 				(ref "U9")
 				(pin "35")
@@ -9877,9 +9891,19 @@
 			)
 		)
 		(net
-			(code "39")
+			(code "37")
 			(name "/OA2IN-")
 			(class "Default")
+			(node
+				(ref "R68")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "R69")
+				(pin "1")
+				(pintype "passive")
+			)
 			(node
 				(ref "U9")
 				(pin "34")
@@ -9888,9 +9912,19 @@
 			)
 		)
 		(net
-			(code "40")
+			(code "38")
 			(name "/OA3IN+")
 			(class "Default")
+			(node
+				(ref "R92")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "R93")
+				(pin "1")
+				(pintype "passive")
+			)
 			(node
 				(ref "U9")
 				(pin "23")
@@ -9899,9 +9933,19 @@
 			)
 		)
 		(net
-			(code "41")
+			(code "39")
 			(name "/OA3IN-")
 			(class "Default")
+			(node
+				(ref "R84")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "R85")
+				(pin "1")
+				(pintype "passive")
+			)
 			(node
 				(ref "U9")
 				(pin "22")
@@ -9910,7 +9954,7 @@
 			)
 		)
 		(net
-			(code "42")
+			(code "40")
 			(name "/PGC")
 			(class "Default")
 			(node
@@ -9927,7 +9971,7 @@
 			)
 		)
 		(net
-			(code "43")
+			(code "41")
 			(name "/PGD")
 			(class "Default")
 			(node
@@ -9944,7 +9988,7 @@
 			)
 		)
 		(net
-			(code "44")
+			(code "42")
 			(name "/PHASE_A")
 			(class "Default")
 			(node
@@ -10022,7 +10066,7 @@
 			)
 		)
 		(net
-			(code "45")
+			(code "43")
 			(name "/PHASE_B")
 			(class "Default")
 			(node
@@ -10110,7 +10154,7 @@
 			)
 		)
 		(net
-			(code "46")
+			(code "44")
 			(name "/PHASE_C")
 			(class "Default")
 			(node
@@ -10193,7 +10237,7 @@
 			)
 		)
 		(net
-			(code "47")
+			(code "45")
 			(name "/RSVD1")
 			(class "Default")
 			(node
@@ -10204,7 +10248,7 @@
 			)
 		)
 		(net
-			(code "48")
+			(code "46")
 			(name "/RSVD2")
 			(class "Default")
 			(node
@@ -10215,7 +10259,7 @@
 			)
 		)
 		(net
-			(code "49")
+			(code "47")
 			(name "/SHUNT_IA_N")
 			(class "Default")
 			(node
@@ -10230,7 +10274,7 @@
 			)
 		)
 		(net
-			(code "50")
+			(code "48")
 			(name "/SHUNT_IA_P")
 			(class "Default")
 			(node
@@ -10245,7 +10289,7 @@
 			)
 		)
 		(net
-			(code "51")
+			(code "49")
 			(name "/SHUNT_IBUS_N")
 			(class "Default")
 			(node
@@ -10260,7 +10304,7 @@
 			)
 		)
 		(net
-			(code "52")
+			(code "50")
 			(name "/SHUNT_IBUS_P")
 			(class "Default")
 			(node
@@ -10275,7 +10319,7 @@
 			)
 		)
 		(net
-			(code "53")
+			(code "51")
 			(name "/SHUNT_IB_N")
 			(class "Default")
 			(node
@@ -10290,7 +10334,7 @@
 			)
 		)
 		(net
-			(code "54")
+			(code "52")
 			(name "/SHUNT_IB_P")
 			(class "Default")
 			(node
@@ -10305,7 +10349,7 @@
 			)
 		)
 		(net
-			(code "55")
+			(code "53")
 			(name "/TEMP")
 			(class "Default")
 			(node
@@ -10316,40 +10360,7 @@
 			)
 		)
 		(net
-			(code "56")
-			(name "/TP13")
-			(class "Default")
-			(node
-				(ref "TP14")
-				(pin "1")
-				(pinfunction "1_1")
-				(pintype "passive")
-			)
-		)
-		(net
-			(code "57")
-			(name "/TP17")
-			(class "Default")
-			(node
-				(ref "TP17")
-				(pin "1")
-				(pinfunction "1_1")
-				(pintype "passive")
-			)
-		)
-		(net
-			(code "58")
-			(name "/TP19")
-			(class "Default")
-			(node
-				(ref "TP13")
-				(pin "1")
-				(pinfunction "1_1")
-				(pintype "passive")
-			)
-		)
-		(net
-			(code "59")
+			(code "54")
 			(name "/UART_PWM")
 			(class "Default")
 			(node
@@ -10376,7 +10387,7 @@
 			)
 		)
 		(net
-			(code "60")
+			(code "55")
 			(name "/VA")
 			(class "Default")
 			(node
@@ -10407,7 +10418,7 @@
 			)
 		)
 		(net
-			(code "61")
+			(code "56")
 			(name "/VB")
 			(class "Default")
 			(node
@@ -10438,7 +10449,7 @@
 			)
 		)
 		(net
-			(code "62")
+			(code "57")
 			(name "/VBA")
 			(class "Default")
 			(node
@@ -10455,7 +10466,7 @@
 			)
 		)
 		(net
-			(code "63")
+			(code "58")
 			(name "/VBB")
 			(class "Default")
 			(node
@@ -10472,7 +10483,7 @@
 			)
 		)
 		(net
-			(code "64")
+			(code "59")
 			(name "/VBC")
 			(class "Default")
 			(node
@@ -10489,7 +10500,7 @@
 			)
 		)
 		(net
-			(code "65")
+			(code "60")
 			(name "/VBOOT")
 			(class "Default")
 			(node
@@ -10518,11 +10529,6 @@
 				(pintype "passive")
 			)
 			(node
-				(ref "C51")
-				(pin "1")
-				(pintype "passive")
-			)
-			(node
 				(ref "D15")
 				(pin "1")
 				(pinfunction "K_1")
@@ -10541,6 +10547,12 @@
 				(pintype "passive")
 			)
 			(node
+				(ref "D24")
+				(pin "1")
+				(pinfunction "K_1")
+				(pintype "passive")
+			)
+			(node
 				(ref "U9")
 				(pin "4")
 				(pinfunction "VBOOT_4")
@@ -10548,7 +10560,7 @@
 			)
 		)
 		(net
-			(code "66")
+			(code "61")
 			(name "/VC")
 			(class "Default")
 			(node
@@ -10579,7 +10591,7 @@
 			)
 		)
 		(net
-			(code "67")
+			(code "62")
 			(name "/VDC")
 			(class "Default")
 			(node
@@ -10682,7 +10694,7 @@
 			)
 		)
 		(net
-			(code "68")
+			(code "63")
 			(name "/VDD")
 			(class "Default")
 			(node
@@ -10793,6 +10805,27 @@
 				(pintype "passive")
 			)
 			(node
+				(ref "R60")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "R76")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "R93")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "U9")
+				(pin "19")
+				(pinfunction "AVDD_19")
+				(pintype "power_in")
+			)
+			(node
 				(ref "U9")
 				(pin "25")
 				(pinfunction "VDD_25")
@@ -10812,15 +10845,9 @@
 			)
 		)
 		(net
-			(code "69")
+			(code "64")
 			(name "/VREG")
 			(class "Default")
-			(node
-				(ref "D24")
-				(pin "1")
-				(pinfunction "K_1")
-				(pintype "passive")
-			)
 			(node
 				(ref "R54")
 				(pin "1")
@@ -10834,7 +10861,7 @@
 			)
 		)
 		(net
-			(code "70")
+			(code "65")
 			(name "/V_BUS")
 			(class "Default")
 			(node
@@ -10870,18 +10897,7 @@
 			)
 		)
 		(net
-			(code "71")
-			(name "/WAKE")
-			(class "Default")
-			(node
-				(ref "U9")
-				(pin "55")
-				(pinfunction "WAKE_55")
-				(pintype "input")
-			)
-		)
-		(net
-			(code "72")
+			(code "66")
 			(name "/dsPIC_DEBUG_RX")
 			(class "Default")
 			(node
@@ -10898,7 +10914,7 @@
 			)
 		)
 		(net
-			(code "73")
+			(code "67")
 			(name "/dsPIC_DEBUG_TX")
 			(class "Default")
 			(node
@@ -10915,7 +10931,7 @@
 			)
 		)
 		(net
-			(code "74")
+			(code "68")
 			(name "Net-(C46-Pad1)")
 			(class "Default")
 			(node
@@ -10935,7 +10951,7 @@
 			)
 		)
 		(net
-			(code "75")
+			(code "69")
 			(name "Net-(C55-Pad1)")
 			(class "Default")
 			(node
@@ -10955,7 +10971,7 @@
 			)
 		)
 		(net
-			(code "76")
+			(code "70")
 			(name "Net-(C65-Pad1)")
 			(class "Default")
 			(node
@@ -10975,22 +10991,7 @@
 			)
 		)
 		(net
-			(code "77")
-			(name "Net-(R22-Pad2)")
-			(class "Default")
-			(node
-				(ref "R22")
-				(pin "2")
-				(pintype "passive")
-			)
-			(node
-				(ref "R52")
-				(pin "1")
-				(pintype "passive")
-			)
-		)
-		(net
-			(code "78")
+			(code "71")
 			(name "Net-(R58-Pad2)")
 			(class "Default")
 			(node
@@ -11005,37 +11006,7 @@
 			)
 		)
 		(net
-			(code "79")
-			(name "Net-(R59-Pad2)")
-			(class "Default")
-			(node
-				(ref "R59")
-				(pin "2")
-				(pintype "passive")
-			)
-			(node
-				(ref "R60")
-				(pin "1")
-				(pintype "passive")
-			)
-		)
-		(net
-			(code "80")
-			(name "Net-(R68-Pad2)")
-			(class "Default")
-			(node
-				(ref "R68")
-				(pin "2")
-				(pintype "passive")
-			)
-			(node
-				(ref "R69")
-				(pin "1")
-				(pintype "passive")
-			)
-		)
-		(net
-			(code "81")
+			(code "72")
 			(name "Net-(R74-Pad2)")
 			(class "Default")
 			(node
@@ -11050,37 +11021,7 @@
 			)
 		)
 		(net
-			(code "82")
-			(name "Net-(R75-Pad2)")
-			(class "Default")
-			(node
-				(ref "R75")
-				(pin "2")
-				(pintype "passive")
-			)
-			(node
-				(ref "R76")
-				(pin "1")
-				(pintype "passive")
-			)
-		)
-		(net
-			(code "83")
-			(name "Net-(R84-Pad2)")
-			(class "Default")
-			(node
-				(ref "R84")
-				(pin "2")
-				(pintype "passive")
-			)
-			(node
-				(ref "R85")
-				(pin "1")
-				(pintype "passive")
-			)
-		)
-		(net
-			(code "84")
+			(code "73")
 			(name "Net-(R91-Pad2)")
 			(class "Default")
 			(node
@@ -11095,22 +11036,51 @@
 			)
 		)
 		(net
-			(code "85")
-			(name "Net-(R92-Pad2)")
+			(code "74")
+			(name "unconnected-(TP12-Pad1)")
 			(class "Default")
 			(node
-				(ref "R92")
-				(pin "2")
-				(pintype "passive")
-			)
-			(node
-				(ref "R93")
+				(ref "TP12")
 				(pin "1")
-				(pintype "passive")
+				(pinfunction "1_1")
+				(pintype "passive+no_connect")
 			)
 		)
 		(net
-			(code "86")
+			(code "75")
+			(name "unconnected-(TP13-Pad1)")
+			(class "Default")
+			(node
+				(ref "TP13")
+				(pin "1")
+				(pinfunction "1_1")
+				(pintype "passive+no_connect")
+			)
+		)
+		(net
+			(code "76")
+			(name "unconnected-(TP14-Pad1)")
+			(class "Default")
+			(node
+				(ref "TP14")
+				(pin "1")
+				(pinfunction "1_1")
+				(pintype "passive+no_connect")
+			)
+		)
+		(net
+			(code "77")
+			(name "unconnected-(TP19-Pad1)")
+			(class "Default")
+			(node
+				(ref "TP19")
+				(pin "1")
+				(pinfunction "1_1")
+				(pintype "passive+no_connect")
+			)
+		)
+		(net
+			(code "78")
 			(name "unconnected-(U9-N{slash}C-Pad10)")
 			(class "Default")
 			(node
@@ -11121,7 +11091,7 @@
 			)
 		)
 		(net
-			(code "87")
+			(code "79")
 			(name "unconnected-(U9-N{slash}C-Pad11)")
 			(class "Default")
 			(node
@@ -11132,7 +11102,7 @@
 			)
 		)
 		(net
-			(code "88")
+			(code "80")
 			(name "unconnected-(U9-N{slash}C-Pad53)")
 			(class "Default")
 			(node
@@ -11143,7 +11113,7 @@
 			)
 		)
 		(net
-			(code "89")
+			(code "81")
 			(name "unconnected-(U9-N{slash}C-Pad54)")
 			(class "Default")
 			(node
@@ -11154,7 +11124,7 @@
 			)
 		)
 		(net
-			(code "90")
+			(code "82")
 			(name "unconnected-(U9-N{slash}C-Pad67)")
 			(class "Default")
 			(node
@@ -11162,6 +11132,17 @@
 				(pin "67")
 				(pinfunction "N/C_67")
 				(pintype "no_connect")
+			)
+		)
+		(net
+			(code "83")
+			(name "unconnected-(U9-WAKE-Pad55)")
+			(class "Default")
+			(node
+				(ref "U9")
+				(pin "55")
+				(pinfunction "WAKE_55")
+				(pintype "input+no_connect")
 			)
 		)
 	)
