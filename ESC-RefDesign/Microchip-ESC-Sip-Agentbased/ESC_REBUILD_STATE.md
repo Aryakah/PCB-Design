@@ -81,4 +81,4 @@
   - ESC-PCB-DRC.txt
 - ESC-PCB-PARITY-DRC.txt
 - ESC_POWER_FLAG_AUDIT.csv
-- Last Git checkpoint: `5761327` — Normalize final footprint and reference audits
+- Last Git checkpoint: `5278e08` — Audit remaining U9 ERC findings
