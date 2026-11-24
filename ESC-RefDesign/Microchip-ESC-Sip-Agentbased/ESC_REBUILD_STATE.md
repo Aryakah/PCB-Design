@@ -79,4 +79,4 @@
   - ESC-PCB-DRC.txt
 - ESC-PCB-PARITY-DRC.txt
 - ESC_POWER_FLAG_AUDIT.csv
-- Last Git checkpoint: pending generic-footprint, ERC-grid, and source-supported power-flag checkpoint
+- Last Git checkpoint: `5761327` — Normalize final footprint and reference audits
