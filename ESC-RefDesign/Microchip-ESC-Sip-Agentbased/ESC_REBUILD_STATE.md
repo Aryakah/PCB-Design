@@ -6,7 +6,7 @@
 - Automation interval: every 10 minutes
 - Current phase: Phase 4 — Final validation blocked on external exact assets
 - Current sheet: All four source-sheet standard networks represented; exact model-specific assets remain blocked
-- Last completed task: Integrated the supplied Microchip symbol/footprint/3D assets into the repository with project-relative library tables and revalidated the 117-reference target
+- Last completed task: Corrected J4 to the authoritative source pin table (`1=+5V, 2=CANL, 3=GND, 4=CANH`) and revalidated the integrated-library 117-reference target
 - Current task: Revalidate U9 against the integrated supplied library and distinguish remaining external exact-asset blockers
 - Exact next task: Resolve the remaining external exact symbols/footprints and authoritative pin documentation listed in `ESC_BLOCKERS.md`; then rerun ERC/source comparison. The supplied U9 library is integrated, but KiCad CLI still reports the custom-library warning.
 - Completed sheets: 0 of 4

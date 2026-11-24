@@ -82,6 +82,7 @@
 - With all independently resolvable reconstruction and validation work complete, the recurring continuation automation was removed. Resume after the exact external assets and authoritative pin documentation in `ESC_BLOCKERS.md` are supplied.
 - The supplied `Libraries.zip` was found at `../Libraries.zip`; its exact symbol, three footprints, and STEP model were copied into the repository under `Libraries/`. Both library tables now use `${KIPRJMOD}` paths. The integrated symbol has 67 pins and each footprint has 67 pads; exactly one U9 remains and no MCP8021/ATA6563 physical references exist.
 - KiCad CLI successfully regenerated ERC, netlist, and PDF after library integration. The ERC count remains 44 and the custom-library warning remains present in CLI output despite the valid project-relative table, so it is documented rather than suppressed.
+- Source user-guide Table 2-5 exposed a J4 mapping error in the prior reconstruction. Corrected the J4 labels and verified the exported netlist now assigns pin 1 +5V, pin 2 CANL, pin 3 GND, and pin 4 CANH. ERC remains 44 with no new violations.
 
 ## Native automation
 
