@@ -73,6 +73,7 @@
 - Corrected the phase-sense intermediate labels `V_A`, `V_B`, and `V_C` to the source nets `VA`, `VB`, and `VC`. This connects the divider outputs into the existing VA/VB/VC sensing nets and removes three isolated-label warnings; regenerated ERC reports 44 unsuppressed findings.
 - Created `ESC_ISOLATED_LABEL_AUDIT.csv` for all 27 remaining isolated-label findings. It distinguishes retained DNP test-point reference labels, gate-driver labels blocked by missing external assets, U9-only functional/control labels, and power labels whose warnings do not indicate a suppressed violation.
 - Exact footprint search found the installed `Connector_AMASS:AMASS_XT30U-M_1x02_P5.0mm_Vertical` footprint for J1, but no parseable existing 1x2 connector symbol path was found. No J1 instance was fabricated; header and LED exact assets remain blocked.
+- Embedded the existing installed `Connector_Generic:Conn_01x02` symbol definition using a KiCad-parseable schematic format, placed J1 with the exact XT30U-M footprint, and connected pin 1 to VDC and pin 2 to GND. Netlist now contains 113 references; ERC reports 45 findings, consisting of one endpoint-off-grid warning from the installed connector symbol geometry plus the pre-existing investigated findings.
 
 ## Native automation
 
