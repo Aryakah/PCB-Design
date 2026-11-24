@@ -62,6 +62,7 @@
 - Completed the named-net crosscheck in `ESC_NET_CROSSCHECK.csv`: all source nets except GND, VDD, V_BUS, and CAN_VDD/CAN_VSS have parsed target-net representations. ERC investigation shows GND is aliased with AVSS, VDD with AVDD, and V_BUS with PHASE_A; CAN_VDD/CAN_VSS have U9 pins but no external parsed nodes. These require source-node correction; no guessed global labels were retained.
 - Tested a generic global-label repair and an embedded existing LED symbol path. Both experiments were rejected without retention: the label edit increased ERC findings/created duplicate structures, and the LED embedding was not KiCad-parseable. The schematic was restored to the valid 54-finding target.
 - Re-read authoritative PDF pages 14–17 with layout extraction. The source explicitly places V_BUS on U9 pin 13, separates AVDD/AVSS from the ordinary VDD/VSS rails, and places CAN_VDD/CAN_VSS on U9 pins 48/51 with +5V/GND external connections. This confirms the current GND/AVSS, VDD/AVDD, and V_BUS/PHASE_A collisions are target-node errors, not source aliases; correction requires pin-level target wiring review.
+- Created `ESC_U9_RAIL_AUDIT.csv` from the exported netlist. It confirms U9 pin 13 is currently parsed as PHASE_A instead of V_BUS; pins 25/41/52 as AVDD instead of VDD; pins 26/40/65 as AVSS instead of VSS/GND; and pins 48/51 as +5V/AVSS instead of CAN_VDD/CAN_VSS. This is the next concrete correction target.
 
 ## Native automation
 

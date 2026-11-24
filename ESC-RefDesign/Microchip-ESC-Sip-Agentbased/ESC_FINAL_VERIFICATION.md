@@ -28,6 +28,7 @@ No reconstructed sheet is claimed complete. The source PDF has four schematic sh
 - The valid target now includes parseable J2 and TP17 references; netlist contains 110 unique references and ERC reports 54 unsuppressed findings.
 - Added standard capacitors C1 and C15 discovered by cross-sheet reference comparison. `ESC_REFERENCE_CROSSCHECK.csv` now records 112 represented references and classifies remaining missing references as blocked assets or integrated functional units.
 - Named-net comparison is recorded in `ESC_NET_CROSSCHECK.csv`; unresolved/colliding groups are GND↔AVSS, VDD↔AVDD, V_BUS↔PHASE_A, and absent external CAN_VDD/CAN_VSS nodes. No unsupported global-label repair was retained.
+- `ESC_U9_RAIL_AUDIT.csv` gives the pin-level mismatch list for correction; no rail mismatch is being waived.
 
 ### Not verified
 

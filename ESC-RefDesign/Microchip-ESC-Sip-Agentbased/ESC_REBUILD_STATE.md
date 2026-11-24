@@ -38,6 +38,7 @@
 - Current combined partial target has 54 ERC findings: 28 isolated named-net labels, 10 undriven power-input findings, 6 unconnected passive pins pending source-verified connector/diode context, 5 power-output conflict findings caused by the integrated U9 model, plus model-library/net-name warnings; none are suppressed.
 - Cross-sheet net comparison is recorded in `ESC_NET_CROSSCHECK.csv`. It identifies three target alias collisions (GND/AVSS, VDD/AVDD, V_BUS/PHASE_A) and absent external CAN rail nodes. The attempted global-label repair was rejected because it increased ERC findings and produced duplicate structures; the valid target was restored to checkpoint content.
 - Diode audit: `ESC_DIODE_PIN_AUDIT.csv` records exact installed BAS40-04 and PMEG4010CEH candidate pin counts and the absent D22/D24 assets.
+- `ESC_U9_RAIL_AUDIT.csv` records source-expected versus current parsed nets for U9 power/CAN pins; pin 13, the ordinary VDD/VSS group, and CAN pins 48/51 remain mismatched.
 - Files modified:
   - ESC_REBUILD_STATE.md
   - ESC_REBUILD_LOG.md
