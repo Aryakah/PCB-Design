@@ -27,7 +27,7 @@ No reconstructed sheet is claimed complete. The source PDF has four schematic sh
 - The valid target still parses and exports with 108 references and 53 unsuppressed ERC findings after the diode/connector audit experiments were discarded.
 - The valid target now includes parseable J2 and TP17 references; netlist contains 110 unique references and ERC reports 54 unsuppressed findings.
 - Added standard capacitors C1 and C15 discovered by cross-sheet reference comparison. `ESC_REFERENCE_CROSSCHECK.csv` now records 112 represented references and classifies remaining missing references as blocked assets or integrated functional units.
-- Named-net comparison is recorded in `ESC_NET_CROSSCHECK.csv`; unresolved parsed-net groups are GND, VDD, V_BUS, and CAN_VDD/CAN_VSS. No unsupported global-label repair was retained.
+- Named-net comparison is recorded in `ESC_NET_CROSSCHECK.csv`; unresolved/colliding groups are GND↔AVSS, VDD↔AVDD, V_BUS↔PHASE_A, and absent external CAN_VDD/CAN_VSS nodes. No unsupported global-label repair was retained.
 
 ### Not verified
 
