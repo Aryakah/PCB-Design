@@ -54,9 +54,13 @@
   - ESC_FINAL_VERIFICATION.md
   - ESC-Reconstructed.kicad_sch (sheet-1 partial target)
   - sym-lib-table
+  - fp-lib-table
+  - Libraries/Symbols/2026-11-23_18-24-12.kicad_sym
+  - Libraries/Footprints/dsPIC33CDVC256MP506_footprints.pretty/*
+  - Libraries/Models/VGQFN64_M9_MCH.step
 - ESC-Reconstructed-ERC.txt
 - ESC-Reconstructed-empty.pdf
 - ESC-Reconstructed-sheet1.pdf
   - ESC-Reconstructed-sheet1.net
 - ESC_U9_PIN_AUDIT.csv
-- Last Git checkpoint: `2b570af` — Add parseable J2 and TP17 references
+- Last Git checkpoint: `a3a4fd0` — Reconcile current verification status
