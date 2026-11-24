@@ -45,17 +45,16 @@ No reconstructed sheet is claimed complete. The source PDF has four schematic sh
 
 ### Not verified
 
-- Component placement
-- Symbol pin maps for missing library entries
-- Physical footprints for non-U9 components
+- Exact placement/footprints for blocked model-specific non-U9 components
+- Symbol pin maps for missing model-specific library entries
 - Exact model-specific non-U9 symbols, pin maps, and footprints
 - Final ERC cleanliness (the current 44 findings remain investigated but unresolved)
-- Inter-sheet connectivity in KiCad
+- Complete inter-sheet connectivity through the blocked model-specific circuitry
 - Visual comparison of a reconstructed KiCad schematic
 - Exact source-equivalent completion of blocked model-specific circuitry
 
-The empty-target ERC result is explicitly not a circuit validation result. The current combined partial-target ERC result has 53 findings and is not yet verified. No findings are suppressed.
+The empty-target ERC result is explicitly not a circuit validation result. The current combined partial-target ERC result has 44 findings and is not yet clean because the integrated-U9 power semantics and blocked circuitry remain under investigation. No findings are suppressed.
 
 ### Blocking discrepancy
 
-The supplied library set is incomplete for the requested reconstruction. Proceeding would require invented or unsupported symbols and pin assignments, which violates the project requirements.
+The supplied U9 library set is now integrated, but exact non-U9 model symbols/footprints and authoritative pin documentation remain unavailable. Proceeding with those parts would require invented or unsupported symbols and pin assignments, which violates the project requirements.
