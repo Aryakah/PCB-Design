@@ -33,6 +33,7 @@ No reconstructed sheet is claimed complete. The source PDF has four schematic sh
 - Corrected U9 pin 26’s source-equivalent ground connection; current ERC count is 53 unsuppressed findings.
 - Added missing source-derived labels for C75/C76/C78; current ERC count is 47 unsuppressed findings.
 - Corrected phase-sense intermediate labels to VA/VB/VC; current ERC count is 44 unsuppressed findings.
+- Remaining isolated-label findings are individually classified in `ESC_ISOLATED_LABEL_AUDIT.csv`; no ERC suppression or waiver was added.
 
 ### Not verified
 

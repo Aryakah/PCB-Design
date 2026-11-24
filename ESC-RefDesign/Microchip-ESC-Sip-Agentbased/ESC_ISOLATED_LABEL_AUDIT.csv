@@ -1,0 +1,28 @@
+Label,ERC coordinate,Parsed net node count,Disposition
+TP19,"110.49 mm, 219.71 mm",1,DNP test-point reference label retained; removing it creates an unconnected-pin error
+TP13,"110.49 mm, 229.87 mm",1,DNP test-point reference label retained; removing it creates an unconnected-pin error
+CAP2,"139.70 mm, 167.64 mm",1,Gate-driver functional-net label; external gate-driver/diode assets remain blocked
+CAP1,"139.70 mm, 170.18 mm",1,Gate-driver functional-net label; external gate-driver/diode assets remain blocked
+OA1IN+,"139.70 mm, 187.96 mm",1,Source-visible U9 functional label; no independently placeable standard node identified
+IBUS_FILT,"139.70 mm, 190.50 mm",1,Source-visible U9 functional label; no independently placeable standard node identified
+AVDD,"139.70 mm, 195.58 mm",1,Power label on U9/passive net; ERC isolated-label warning only
+AVSS,"139.70 mm, 198.12 mm",1,Power label on U9/passive net; ERC isolated-label warning only
+OA3IN-,"139.70 mm, 203.20 mm",1,Source-visible U9 functional label; no independently placeable standard node identified
+OA3IN+,"139.70 mm, 205.74 mm",1,Source-visible U9 functional label; no independently placeable standard node identified
+TEMP,"139.70 mm, 208.28 mm",1,Source-visible U9 functional label; no independently placeable standard node identified
+AUX1,"139.70 mm, 218.44 mm",1,U9 external/control label; source connector or transceiver context incomplete
+dsPIC_DEBUG_TX,"139.70 mm, 226.06 mm",1,Source-visible U9 functional label; no independently placeable standard node identified
+dsPIC_DEBUG_RX,"139.70 mm, 228.60 mm",1,Source-visible U9 functional label; no independently placeable standard node identified
+TP17,"340.36 mm, 320.04 mm",1,DNP test-point reference label retained; removing it creates an unconnected-pin error
+VBC,"358.14 mm, 157.48 mm",1,Gate-driver functional-net label; external gate-driver/diode assets remain blocked
+VBB,"358.14 mm, 165.10 mm",1,Gate-driver functional-net label; external gate-driver/diode assets remain blocked
+VBA,"358.14 mm, 172.72 mm",1,Gate-driver functional-net label; external gate-driver/diode assets remain blocked
+WAKE,"358.14 mm, 180.34 mm",1,U9 external/control label; source connector or transceiver context incomplete
+CAN_RXD,"358.14 mm, 210.82 mm",1,U9 external/control label; source connector or transceiver context incomplete
+RSVD1,"358.14 mm, 220.98 mm",1,U9 external/control label; source connector or transceiver context incomplete
+RSVD2,"358.14 mm, 223.52 mm",1,U9 external/control label; source connector or transceiver context incomplete
+AUX3,"358.14 mm, 226.06 mm",1,U9 external/control label; source connector or transceiver context incomplete
+AUX2,"358.14 mm, 228.60 mm",1,U9 external/control label; source connector or transceiver context incomplete
+OA2IN+,"358.14 mm, 231.14 mm",1,Source-visible U9 functional label; no independently placeable standard node identified
+OA2IN-,"358.14 mm, 233.68 mm",1,Source-visible U9 functional label; no independently placeable standard node identified
++3.3V_EXT,"396.24 mm, 190.50 mm",1,Source-visible U9 functional label; no independently placeable standard node identified
