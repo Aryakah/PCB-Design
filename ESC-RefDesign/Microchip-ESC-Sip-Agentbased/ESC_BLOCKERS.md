@@ -25,4 +25,6 @@ The supplied U9 definition can represent one physical U9 and has been placed onc
 1. authoritative model pin/footprint documentation checks for the remaining external semiconductors/connectors; and
 2. source-derived completion of the remaining U9 external functional connections.
 
+The cross-sheet net audit (`ESC_NET_CROSSCHECK.csv`) found that the source rail groups GND, VDD, V_BUS, and CAN_VDD/CAN_VSS are not currently emitted as parsed target nets. Their source-connected nodes must be matched before adding labels or wires; no global-label repair is being inferred.
+
 No unsupported physical ICs, fabricated symbols, or guessed pin assignments are being added. Sheet 1 now has all source-visible references and source-derived U9 external labels represented, but it remains electrically unverified because KiCad reports integrated-U9 power-input/output conflicts and undriven rails until the other source sheets are reconstructed. The remaining model-specific semiconductors and connectors remain blocked pending authoritative pin/footprint verification; independent standard-component reconstruction must continue.
