@@ -35,7 +35,7 @@
 - Current blockers:
   - Supplied U9 symbol is a single-unit symbol with all 67 physical pins; it does not support separate U9A/U9B/U9C functional units.
   - Model-specific MOSFET/diode-array/connector pin ordering and exact footprints still require source/documentation verification before placement. Installed Diode.kicad_sym contains exact BAS40-04 and PMEG4010CEH candidates; PESD2CANFD27V-UX, SIJA72ADP-T1-GE3, and PMEG6020ELRX are absent. A direct embedded-symbol experiment for generic connector variants was rejected by KiCad parsing and was discarded; the last valid checkpoint remains intact.
-- Current combined partial target has 53 ERC findings: 30 isolated named-net labels, 11 undriven power-input findings, 6 unconnected passive pins, 4 power-output conflict findings, and the model-library warning; none are suppressed.
+- Current combined partial target has 47 ERC findings: 30 isolated named-net labels, 11 undriven power-input findings, 4 power-output conflict findings, 1 undriven input warning, and the model-library warning; none are suppressed.
 - Cross-sheet net comparison is recorded in `ESC_NET_CROSSCHECK.csv`. The U9 rail correction removed the GND/AVSS, VDD/AVDD, and V_BUS/PHASE_A alias collisions; CAN rails now map to source-equivalent +5V/GND nodes.
 - Diode audit: `ESC_DIODE_PIN_AUDIT.csv` records exact installed BAS40-04 and PMEG4010CEH candidate pin counts and the absent D22/D24 assets.
 - `ESC_U9_RAIL_AUDIT.csv` records source-expected versus current parsed nets for U9 power/CAN pins; all audited pins now match source nets or documented source-equivalent rails.

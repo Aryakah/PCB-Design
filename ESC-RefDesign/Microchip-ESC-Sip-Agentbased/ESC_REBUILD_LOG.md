@@ -66,6 +66,7 @@
 - Authoritative source BOM extraction confirmed BAS40-04 uses SOT-23-3, PMEG4010CEH.115 uses SOD-123F, PMEG6020ELRX uses SOD-123W, and PESD2CANFD27V-UX uses SOT-323-3. Updated `ESC_DIODE_PIN_AUDIT.csv`; exact installed BAS40-04/PMEG4010CEH candidates are now footprint-verified, while D22/D24 remain symbol-blocked.
 - Corrected source-node collisions caused by overlapping C100/C85 and duplicate U9 rail labels: moved C85 to a non-overlapping position with V_BUS/GND labels, corrected C100 to PHASE_B, removed duplicate conflicting U9 labels, and regenerated exports. `ESC_U9_RAIL_AUDIT.csv` now shows all audited pins matching source nets or source-equivalent +5V/GND rails. ERC remains 54 findings, but the former three multiple-net-name collisions are gone.
 - Corrected U9 pin 26 from the isolated `VSS` label to the source-equivalent `GND` rail. ERC now reports 53 unsuppressed findings; the former VSS ground-rule violation is resolved without suppression. The next ERC targets are isolated labels and unconnected C75/C76/C78 passive pins.
+- Added the source-derived VA/GND, VB/GND, and VC/GND labels to C75, C76, and C78. All six passive-pin violations are resolved; regenerated exports now report 47 unsuppressed ERC findings.
 
 ## Native automation
 

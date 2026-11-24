@@ -2,7 +2,7 @@
 	(version "E")
 	(design
 		(source "/home/molla/Desktop/Main/Kicad/PCB-Design/ESC-RefDesign/Microchip-ESC-Sip-Agentbased/ESC-Reconstructed.kicad_sch")
-		(date "2026-11-24T01:24:08")
+		(date "2026-11-24T01:25:22")
 		(tool "Eeschema 10.0.6-10.0.6~ubuntu24.04.1")
 		(sheet
 			(number "1")
@@ -7297,6 +7297,21 @@
 				(pintype "passive")
 			)
 			(node
+				(ref "C75")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "C76")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "C78")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
 				(ref "C85")
 				(pin "2")
 				(pintype "passive")
@@ -8197,6 +8212,11 @@
 			(name "/VA")
 			(class "Default")
 			(node
+				(ref "C75")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
 				(ref "R114")
 				(pin "2")
 				(pintype "passive")
@@ -8217,6 +8237,11 @@
 			(code "61")
 			(name "/VB")
 			(class "Default")
+			(node
+				(ref "C76")
+				(pin "1")
+				(pintype "passive")
+			)
 			(node
 				(ref "R118")
 				(pin "2")
@@ -8312,6 +8337,11 @@
 			(code "66")
 			(name "/VC")
 			(class "Default")
+			(node
+				(ref "C78")
+				(pin "1")
+				(pintype "passive")
+			)
 			(node
 				(ref "R115")
 				(pin "2")
@@ -8771,66 +8801,6 @@
 		)
 		(net
 			(code "89")
-			(name "unconnected-(C75-Pad1)")
-			(class "Default")
-			(node
-				(ref "C75")
-				(pin "1")
-				(pintype "passive")
-			)
-		)
-		(net
-			(code "90")
-			(name "unconnected-(C75-Pad2)")
-			(class "Default")
-			(node
-				(ref "C75")
-				(pin "2")
-				(pintype "passive")
-			)
-		)
-		(net
-			(code "91")
-			(name "unconnected-(C76-Pad1)")
-			(class "Default")
-			(node
-				(ref "C76")
-				(pin "1")
-				(pintype "passive")
-			)
-		)
-		(net
-			(code "92")
-			(name "unconnected-(C76-Pad2)")
-			(class "Default")
-			(node
-				(ref "C76")
-				(pin "2")
-				(pintype "passive")
-			)
-		)
-		(net
-			(code "93")
-			(name "unconnected-(C78-Pad1)")
-			(class "Default")
-			(node
-				(ref "C78")
-				(pin "1")
-				(pintype "passive")
-			)
-		)
-		(net
-			(code "94")
-			(name "unconnected-(C78-Pad2)")
-			(class "Default")
-			(node
-				(ref "C78")
-				(pin "2")
-				(pintype "passive")
-			)
-		)
-		(net
-			(code "95")
 			(name "unconnected-(U9-N{slash}C-Pad10)")
 			(class "Default")
 			(node
@@ -8841,7 +8811,7 @@
 			)
 		)
 		(net
-			(code "96")
+			(code "90")
 			(name "unconnected-(U9-N{slash}C-Pad11)")
 			(class "Default")
 			(node
@@ -8852,7 +8822,7 @@
 			)
 		)
 		(net
-			(code "97")
+			(code "91")
 			(name "unconnected-(U9-N{slash}C-Pad53)")
 			(class "Default")
 			(node
@@ -8863,7 +8833,7 @@
 			)
 		)
 		(net
-			(code "98")
+			(code "92")
 			(name "unconnected-(U9-N{slash}C-Pad54)")
 			(class "Default")
 			(node
@@ -8874,7 +8844,7 @@
 			)
 		)
 		(net
-			(code "99")
+			(code "93")
 			(name "unconnected-(U9-N{slash}C-Pad67)")
 			(class "Default")
 			(node

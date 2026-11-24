@@ -13242,6 +13242,42 @@
 		(effects (font (size 1.27 1.27)) (justify left bottom))
 		(uuid "f48b39f1-3d95-40b1-b530-3315b5f45c21" )
 	)
+	(label "VA"
+		(at 320.0400 115.5700 0)
+		(fields_autoplaced yes)
+		(effects (font (size 1.27 1.27)) (justify left bottom))
+		(uuid "95f4143e-262e-4c03-a21c-17f3836ca677" )
+	)
+	(label "GND"
+		(at 320.0400 123.1900 0)
+		(fields_autoplaced yes)
+		(effects (font (size 1.27 1.27)) (justify left bottom))
+		(uuid "3bd71f6c-bbad-4176-a54f-142beb695067" )
+	)
+	(label "VB"
+		(at 340.3600 115.5700 0)
+		(fields_autoplaced yes)
+		(effects (font (size 1.27 1.27)) (justify left bottom))
+		(uuid "8e4ff1ee-2aba-432c-87bf-c303548dc937" )
+	)
+	(label "GND"
+		(at 340.3600 123.1900 0)
+		(fields_autoplaced yes)
+		(effects (font (size 1.27 1.27)) (justify left bottom))
+		(uuid "44fa9e56-e209-4db6-b0da-a5c4756c0262" )
+	)
+	(label "VC"
+		(at 359.4100 115.5700 0)
+		(fields_autoplaced yes)
+		(effects (font (size 1.27 1.27)) (justify left bottom))
+		(uuid "974c11d6-5fce-42cc-abe7-ec3b5ae65fb8" )
+	)
+	(label "GND"
+		(at 359.4100 123.1900 0)
+		(fields_autoplaced yes)
+		(effects (font (size 1.27 1.27)) (justify left bottom))
+		(uuid "485ba250-5c2e-4a74-9890-f9fb97e07d12" )
+	)
 
 	(sheet_instances
 		(path "/" (page "1"))
