@@ -10,12 +10,12 @@ The supplied custom library contains one symbol definition: `DSPIC33CDVC256MP506
 
 U9 unit-feasibility review: the supplied definition contains one top-level symbol body and one physical schematic instance with `unit 1`. It has no additional unit bodies or unit-specific pin groups that could be assigned to U9A/U9B/U9C. Partitioning it would require modifying the supplied symbol or duplicating physical pins, so a multi-unit representation is not authoritative or electrically safe under the one-physical-U9 constraint.
 
-The following still require exact pin/footprint verification before placement:
+The following status applies to the previously blocked groups:
 
 - MCP8021 gate-driver functional unit
 - ATA6563 CAN FD transceiver functional unit
-- PESD2CANFD27V-UX TVS array — downloaded native symbol/footprint/model integrated and electrically connected as D22
-- SIJA72ADP-T1-GE3 MOSFET — downloaded native symbol/footprint integrated for Q1–Q6 with source gate/power mappings
+- PESD2CANFD27V-UX TVS array — downloaded native symbol/footprint/model integrated and electrically connected as D22; verification is recorded in the audits
+- SIJA72ADP-T1-GE3 MOSFET — downloaded native symbol/footprint integrated for Q1–Q6 with source gate/power mappings; verification is recorded in the audits
 - BAS40-04 dual diode — installed exact symbol/polarity and source BOM SOT-23-3 footprint verified; D9–D12 are integrated with source pin mappings
 - PMEG4010CEH.115 and PMEG6020ELRX diodes — PMEG4010CEH family and source SOD-123F mapping are verified for D15–D17; downloaded PMEG6020ELRX native symbol/footprint/model is integrated as D24
 - Specified headers — J1 XT30U-M is represented with the installed parseable 1x2 connector symbol and exact footprint; J2, J3, J4, and J5 use parseable existing generic symbols with source-derived connectivity, but the exact Samtec manufacturer footprints remain unavailable for J2–J5. J5 is represented as a source-faithful 1x2 header with +3.3V_EXT/GND.
@@ -31,7 +31,7 @@ The remaining work is no longer blocked on the downloaded semiconductor assets o
 
 The manufacturer datasheet URL embedded in the supplied PESD package was checked, but Nexperia returned HTTP 403 in this environment. The integrated mappings therefore remain based on the supplied native KiCad symbols/footprints and authoritative source schematic, without unsupported datasheet claims.
 
-1. authoritative model pin/footprint documentation checks for the remaining external semiconductors/connectors; and
+1. authoritative model pin/footprint documentation checks for the remaining external connectors; and
 2. source-derived completion of the remaining U9 external functional connections.
 
 The cross-sheet net audit and U9 rail correction resolved the former GND/AVSS, VDD/AVDD, and V_BUS/PHASE_A collisions. CAN_VDD/CAN_VSS now use the source-equivalent +5V/GND external rails, and U9 VSS pin 26 is tied to source-equivalent GND; remaining blockers are exact model symbols/connectors and unresolved ERC investigation.

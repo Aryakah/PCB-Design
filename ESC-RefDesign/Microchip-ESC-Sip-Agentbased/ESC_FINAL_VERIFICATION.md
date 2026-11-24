@@ -59,4 +59,4 @@ The empty-target ERC result is explicitly not a circuit validation result. The c
 
 ### Blocking discrepancy
 
-The supplied U9 library set and the three downloaded semiconductor assets are now integrated. Exact BAS40-04 instances, Samtec footprints, and the Würth LED asset remain unresolved; fabricating them would violate the project requirements.
+The supplied U9 library set, BAS40-04 instances, and three downloaded semiconductor assets are now integrated. Exact Samtec footprints and the Würth LED asset remain unresolved; fabricating them would violate the project requirements.
