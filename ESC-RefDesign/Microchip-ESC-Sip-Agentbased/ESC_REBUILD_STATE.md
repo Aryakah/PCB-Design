@@ -46,7 +46,7 @@
 - Cross-sheet net comparison is recorded in `ESC_NET_CROSSCHECK.csv`. The U9 rail correction removed the GND/AVSS, VDD/AVDD, and V_BUS/PHASE_A alias collisions; CAN rails now map to source-equivalent +5V/GND nodes.
 - Diode audit: `ESC_DIODE_PIN_AUDIT.csv` records verified D22, D24, PMEG4010CEH, and BAS40-04 pin/polarity/footprint states.
 - `ESC_U9_RAIL_AUDIT.csv` records source-expected versus current parsed nets for U9 power/CAN pins; all audited pins now match source nets or documented source-equivalent rails.
-- `ESC_ISOLATED_LABEL_AUDIT.csv` classifies all 24 remaining isolated-label findings; none are suppressed.
+- `ESC_ISOLATED_LABEL_AUDIT.csv` classifies all 21 remaining isolated-label findings; none are suppressed.
 - Files modified:
   - ESC_REBUILD_STATE.md
   - ESC_REBUILD_LOG.md

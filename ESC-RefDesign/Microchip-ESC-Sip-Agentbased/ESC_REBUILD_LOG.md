@@ -88,6 +88,7 @@
 - Integrated D22, D24, and Q1–Q6 using the downloaded symbols and footprints; integrated D15–D17 using the verified installed PMEG4010CEH family symbol. Netlist verifies D22.1/2/3 = CANH/CANL/GND, D24.1/2 = VREG/GND, D15–D17 K/A mappings, and all six MOSFET gate/source/drain nets. Netlist now contains 128 references.
 - ERC decreased the newly added unconnected-pin errors to zero for the integrated semiconductor parts. Current report has 68 findings, including 8 footprint-table warnings and 9 custom-library/mismatch warnings that remain documented rather than suppressed.
 - Integrated the exact installed BAS40-04 symbol and SOT-23 footprint for D9–D12. Source sheet-3 visual inspection verified pin mappings for the three phase-sense branches and V_BUS branch. Netlist now contains 132 references; ERC reports 72 findings with no new semiconductor pin-not-connected errors.
+- Repeated whole-project and installed-library searches found no exact Samtec TSW-102/103/104/105 footprint files and no Würth 150060YS75000 asset. The SIJA downloaded package contains no 3D model; PESD and PMEG6020 model paths resolve locally from their copied footprint directories.
 
 ## Native automation
 

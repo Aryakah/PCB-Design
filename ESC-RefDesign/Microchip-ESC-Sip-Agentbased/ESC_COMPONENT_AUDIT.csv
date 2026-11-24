@@ -29,7 +29,7 @@ J4,4,Header,HDR-2.54 Male 1x4,Connector_Generic,Conn_01x04,1,VERIFIED: Conn_01x0
 J5,3,Header,HDR-2.54 Male 1x2,Connector_Generic,Conn_01x02,1,VERIFIED: Conn_01x02 numbered pins,,,Separate,AVAILABLE STANDARD,BOM and sheet 3
 J6,1,Header,HDR-2.54 Male 1x5 staggered DNP,Connector_Generic,Conn_01x05,1,VERIFIED: Conn_01x05 numbered pins,,,Separate,AVAILABLE STANDARD,BOM and sheet 1
 LD1,3,LED,YELLOW,LED,LED,1,VERIFIED: pins 1/2 (K/A),,,Separate,AVAILABLE STANDARD,BOM and sheet 3
-"Q1,Q2,Q3,Q4,Q5,Q6",2,N-channel MOSFET,SIJA72ADP-T1-GE3,SIJA72ADP-T1-GE3,SIJA72ADP-T1-GE3,1,"VERIFIED: downloaded native symbol pins 1-3=S, 4=G, 5-8=D",External_Components,SIJA72ADPT1GE3,Separate,INTEGRATED — STRUCTURALLY/ELECTRICALLY VERIFIED,Downloaded native KiCad asset; PowerPAK SO-8L pad groups verified from supplied footprint and source; Q1/Q3/Q5 high-side and Q2/Q4/Q6 low-side source nets verified in netlist
+"Q1,Q2,Q3,Q4,Q5,Q6",2,N-channel MOSFET,SIJA72ADP-T1-GE3,SIJA72ADP-T1-GE3,SIJA72ADP-T1-GE3,1,"VERIFIED: downloaded native symbol pins 1-3=S, 4=G, 5-8=D",External_Components,SIJA72ADPT1GE3,Separate,INTEGRATED — STRUCTURALLY/ELECTRICALLY VERIFIED,Downloaded native KiCad asset; PowerPAK SO-8L pad groups verified from supplied footprint and source; Q1/Q3/Q5 high-side and Q2/Q4/Q6 low-side source nets verified in netlist; no SIJA 3D model was supplied
 "R1,R11,R12",3,Resistor,0R 0402,Device,R,1,VERIFIED: pins 1/2 passive,,,Separate,AVAILABLE STANDARD,BOM and sheet 3
 R2,1,Resistor,2.2k 1% 0402,Device,R,1,VERIFIED: pins 1/2 passive,,,Separate,AVAILABLE STANDARD,BOM and sheet 1
 R9,3,Resistor,0R 2512,Device,R,1,VERIFIED: pins 1/2 passive,,,Separate,AVAILABLE STANDARD,BOM and sheet 3
