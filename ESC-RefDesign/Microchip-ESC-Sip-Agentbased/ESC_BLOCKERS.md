@@ -14,8 +14,8 @@ The following still require exact pin/footprint verification before placement:
 - ATA6563 CAN FD transceiver functional unit
 - PESD2CANFD27V-UX TVS array — no exact local symbol or supplied asset
 - SIJA72ADP-T1-GE3 MOSFET — no exact local symbol or supplied asset
-- BAS40-04 dual diode — installed symbol pin semantics verified; linked Vishay datasheet fetch returned HTTP 404, so final source footprint confirmation remains blocked
-- PMEG4010CEH.115 and PMEG6020ELRX diodes — PMEG4010CEH installed symbol pin semantics verified; linked Nexperia datasheet fetch returned HTTP 403; PMEG6020ELRX exact asset absent
+- BAS40-04 dual diode — installed symbol/polarity and source BOM SOT-23-3 footprint verified; instance embedding remains blocked by the target's parseable-library format
+- PMEG4010CEH.115 and PMEG6020ELRX diodes — PMEG4010CEH symbol/polarity and source BOM SOD-123F footprint verified; PMEG6020ELRX source BOM identifies SOD-123W but exact symbol asset is absent
 - XT30U-M connector and the specified headers
 
 ## Consequence and continued work
