@@ -64,6 +64,7 @@
 - Re-read authoritative PDF pages 14–17 with layout extraction. The source explicitly places V_BUS on U9 pin 13, separates AVDD/AVSS from the ordinary VDD/VSS rails, and places CAN_VDD/CAN_VSS on U9 pins 48/51 with +5V/GND external connections. This confirms the current GND/AVSS, VDD/AVDD, and V_BUS/PHASE_A collisions are target-node errors, not source aliases; correction requires pin-level target wiring review.
 - Created `ESC_U9_RAIL_AUDIT.csv` from the exported netlist. It confirms U9 pin 13 is currently parsed as PHASE_A instead of V_BUS; pins 25/41/52 as AVDD instead of VDD; pins 26/40/65 as AVSS instead of VSS/GND; and pins 48/51 as +5V/AVSS instead of CAN_VDD/CAN_VSS. This is the next concrete correction target.
 - Authoritative source BOM extraction confirmed BAS40-04 uses SOT-23-3, PMEG4010CEH.115 uses SOD-123F, PMEG6020ELRX uses SOD-123W, and PESD2CANFD27V-UX uses SOT-323-3. Updated `ESC_DIODE_PIN_AUDIT.csv`; exact installed BAS40-04/PMEG4010CEH candidates are now footprint-verified, while D22/D24 remain symbol-blocked.
+- Corrected source-node collisions caused by overlapping C100/C85 and duplicate U9 rail labels: moved C85 to a non-overlapping position with V_BUS/GND labels, corrected C100 to PHASE_B, removed duplicate conflicting U9 labels, and regenerated exports. `ESC_U9_RAIL_AUDIT.csv` now shows all audited pins matching source nets or source-equivalent +5V/GND rails. ERC remains 54 findings, but the former three multiple-net-name collisions are gone.
 
 ## Native automation
 

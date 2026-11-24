@@ -8,7 +8,7 @@
 - Current sheet: Sheet 4 — standard passive network in progress; sheets 1–3 source mappings retained
 - Last completed task: Added missing standard capacitors C1 and C15 with source-derived IA/VDC/GND nets and generated `ESC_REFERENCE_CROSSCHECK.csv`; the valid target now contains 112 references
 - Current task: Verify sheet-4 connector/test-point-independent CAN network and authoritative PESD2CANFD27V-UX mapping
-- Exact next task: Correct the source-node mappings identified in `ESC_NET_CROSSCHECK.csv` using the PDF pin evidence: V_BUS→U9 pin 13, separate AVDD/AVSS from VDD/VSS, and connect CAN_VDD/CAN_VSS at U9 pins 48/51 to the source +5V/GND nodes; do not add guessed labels or blocked substitutions
+- Exact next task: Investigate the remaining ERC findings after the source-node correction, beginning with the single VSS ground-rule violation and the now-isolated labels; then continue exact connector/model-asset audits without suppressing findings
 - Completed sheets: 0 of 4
 - Remaining sheets: Sheets 1, 2, 3, 4
 - Completed validation checks:
@@ -35,10 +35,10 @@
 - Current blockers:
   - Supplied U9 symbol is a single-unit symbol with all 67 physical pins; it does not support separate U9A/U9B/U9C functional units.
   - Model-specific MOSFET/diode-array/connector pin ordering and exact footprints still require source/documentation verification before placement. Installed Diode.kicad_sym contains exact BAS40-04 and PMEG4010CEH candidates; PESD2CANFD27V-UX, SIJA72ADP-T1-GE3, and PMEG6020ELRX are absent. A direct embedded-symbol experiment for generic connector variants was rejected by KiCad parsing and was discarded; the last valid checkpoint remains intact.
-- Current combined partial target has 54 ERC findings: 28 isolated named-net labels, 10 undriven power-input findings, 6 unconnected passive pins pending source-verified connector/diode context, 5 power-output conflict findings caused by the integrated U9 model, plus model-library/net-name warnings; none are suppressed.
-- Cross-sheet net comparison is recorded in `ESC_NET_CROSSCHECK.csv`. It identifies three target alias collisions (GND/AVSS, VDD/AVDD, V_BUS/PHASE_A) and absent external CAN rail nodes. The attempted global-label repair was rejected because it increased ERC findings and produced duplicate structures; the valid target was restored to checkpoint content.
+- Current combined partial target has 54 ERC findings: 31 isolated named-net labels, 11 undriven power-input findings, 6 unconnected passive pins, 3 power-output conflict findings, 1 VSS ground-rule violation, and the model-library warning; none are suppressed.
+- Cross-sheet net comparison is recorded in `ESC_NET_CROSSCHECK.csv`. The U9 rail correction removed the GND/AVSS, VDD/AVDD, and V_BUS/PHASE_A alias collisions; CAN rails now map to source-equivalent +5V/GND nodes.
 - Diode audit: `ESC_DIODE_PIN_AUDIT.csv` records exact installed BAS40-04 and PMEG4010CEH candidate pin counts and the absent D22/D24 assets.
-- `ESC_U9_RAIL_AUDIT.csv` records source-expected versus current parsed nets for U9 power/CAN pins; pin 13, the ordinary VDD/VSS group, and CAN pins 48/51 remain mismatched.
+- `ESC_U9_RAIL_AUDIT.csv` records source-expected versus current parsed nets for U9 power/CAN pins; all audited pins now match source nets or documented source-equivalent rails.
 - Files modified:
   - ESC_REBUILD_STATE.md
   - ESC_REBUILD_LOG.md

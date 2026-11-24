@@ -2,7 +2,7 @@
 	(version "E")
 	(design
 		(source "/home/molla/Desktop/Main/Kicad/PCB-Design/ESC-RefDesign/Microchip-ESC-Sip-Agentbased/ESC-Reconstructed.kicad_sch")
-		(date "2026-11-24T00:57:49")
+		(date "2026-11-24T01:22:16")
 		(tool "Eeschema 10.0.6-10.0.6~ubuntu24.04.1")
 		(sheet
 			(number "1")
@@ -7005,120 +7005,111 @@
 			(name "/AVDD")
 			(class "Default")
 			(node
-				(ref "C39")
-				(pin "1")
-				(pintype "passive")
-			)
-			(node
-				(ref "C4")
-				(pin "1")
-				(pintype "passive")
-			)
-			(node
-				(ref "C5")
-				(pin "1")
-				(pintype "passive")
-			)
-			(node
-				(ref "C53")
-				(pin "1")
-				(pintype "passive")
-			)
-			(node
-				(ref "C54")
-				(pin "1")
-				(pintype "passive")
-			)
-			(node
-				(ref "C56")
-				(pin "1")
-				(pintype "passive")
-			)
-			(node
-				(ref "C57")
-				(pin "1")
-				(pintype "passive")
-			)
-			(node
-				(ref "C58")
-				(pin "1")
-				(pintype "passive")
-			)
-			(node
-				(ref "C6")
-				(pin "1")
-				(pintype "passive")
-			)
-			(node
-				(ref "C60")
-				(pin "1")
-				(pintype "passive")
-			)
-			(node
-				(ref "C61")
-				(pin "1")
-				(pintype "passive")
-			)
-			(node
-				(ref "C62")
-				(pin "1")
-				(pintype "passive")
-			)
-			(node
-				(ref "C63")
-				(pin "1")
-				(pintype "passive")
-			)
-			(node
-				(ref "J2")
-				(pin "4")
-				(pinfunction "Pin_4_4")
-				(pintype "passive")
-			)
-			(node
-				(ref "J6")
-				(pin "2")
-				(pinfunction "Pin_2_2")
-				(pintype "passive")
-			)
-			(node
-				(ref "R181")
-				(pin "1")
-				(pintype "passive")
-			)
-			(node
-				(ref "R2")
-				(pin "2")
-				(pintype "passive")
-			)
-			(node
 				(ref "U9")
 				(pin "19")
 				(pinfunction "AVDD_19")
-				(pintype "power_in")
-			)
-			(node
-				(ref "U9")
-				(pin "25")
-				(pinfunction "VDD_25")
-				(pintype "power_in")
-			)
-			(node
-				(ref "U9")
-				(pin "41")
-				(pinfunction "VDD_41")
-				(pintype "power_in")
-			)
-			(node
-				(ref "U9")
-				(pin "52")
-				(pinfunction "VDD_52")
 				(pintype "power_in")
 			)
 		)
 		(net
 			(code "9")
 			(name "/AVSS")
+			(class "Default")
+			(node
+				(ref "U9")
+				(pin "20")
+				(pinfunction "AVSS_20")
+				(pintype "power_out")
+			)
+		)
+		(net
+			(code "10")
+			(name "/CANH")
+			(class "Default")
+			(node
+				(ref "R103")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "R99")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "R99")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "U9")
+				(pin "50")
+				(pinfunction "CANH_50")
+				(pintype "bidirectional")
+			)
+		)
+		(net
+			(code "11")
+			(name "/CANL")
+			(class "Default")
+			(node
+				(ref "R100")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "R100")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "R103")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "U9")
+				(pin "49")
+				(pinfunction "CANL_49")
+				(pintype "bidirectional")
+			)
+		)
+		(net
+			(code "12")
+			(name "/CAN_RXD")
+			(class "Default")
+			(node
+				(ref "U9")
+				(pin "43")
+				(pinfunction "CAN_RXD_43")
+				(pintype "output")
+			)
+		)
+		(net
+			(code "13")
+			(name "/CAP1")
+			(class "Default")
+			(node
+				(ref "U9")
+				(pin "9")
+				(pinfunction "CAP1_9")
+				(pintype "power_in")
+			)
+		)
+		(net
+			(code "14")
+			(name "/CAP2")
+			(class "Default")
+			(node
+				(ref "U9")
+				(pin "8")
+				(pinfunction "CAP2_8")
+				(pintype "power_in")
+			)
+		)
+		(net
+			(code "15")
+			(name "/GND")
 			(class "Default")
 			(node
 				(ref "C1")
@@ -7396,18 +7387,6 @@
 			)
 			(node
 				(ref "U9")
-				(pin "20")
-				(pinfunction "AVSS_20")
-				(pintype "power_out")
-			)
-			(node
-				(ref "U9")
-				(pin "26")
-				(pinfunction "VSS_26")
-				(pintype "power_out")
-			)
-			(node
-				(ref "U9")
 				(pin "40")
 				(pinfunction "VSS_40")
 				(pintype "power_out")
@@ -7426,92 +7405,7 @@
 			)
 		)
 		(net
-			(code "10")
-			(name "/CANH")
-			(class "Default")
-			(node
-				(ref "R103")
-				(pin "2")
-				(pintype "passive")
-			)
-			(node
-				(ref "R99")
-				(pin "1")
-				(pintype "passive")
-			)
-			(node
-				(ref "R99")
-				(pin "2")
-				(pintype "passive")
-			)
-			(node
-				(ref "U9")
-				(pin "50")
-				(pinfunction "CANH_50")
-				(pintype "bidirectional")
-			)
-		)
-		(net
-			(code "11")
-			(name "/CANL")
-			(class "Default")
-			(node
-				(ref "R100")
-				(pin "1")
-				(pintype "passive")
-			)
-			(node
-				(ref "R100")
-				(pin "2")
-				(pintype "passive")
-			)
-			(node
-				(ref "R103")
-				(pin "1")
-				(pintype "passive")
-			)
-			(node
-				(ref "U9")
-				(pin "49")
-				(pinfunction "CANL_49")
-				(pintype "bidirectional")
-			)
-		)
-		(net
-			(code "12")
-			(name "/CAN_RXD")
-			(class "Default")
-			(node
-				(ref "U9")
-				(pin "43")
-				(pinfunction "CAN_RXD_43")
-				(pintype "output")
-			)
-		)
-		(net
-			(code "13")
-			(name "/CAP1")
-			(class "Default")
-			(node
-				(ref "U9")
-				(pin "9")
-				(pinfunction "CAP1_9")
-				(pintype "power_in")
-			)
-		)
-		(net
-			(code "14")
-			(name "/CAP2")
-			(class "Default")
-			(node
-				(ref "U9")
-				(pin "8")
-				(pinfunction "CAP2_8")
-				(pintype "power_in")
-			)
-		)
-		(net
-			(code "15")
+			(code "16")
 			(name "/HSA")
 			(class "Default")
 			(node
@@ -7527,7 +7421,7 @@
 			)
 		)
 		(net
-			(code "16")
+			(code "17")
 			(name "/HSB")
 			(class "Default")
 			(node
@@ -7543,7 +7437,7 @@
 			)
 		)
 		(net
-			(code "17")
+			(code "18")
 			(name "/HSC")
 			(class "Default")
 			(node
@@ -7559,7 +7453,7 @@
 			)
 		)
 		(net
-			(code "18")
+			(code "19")
 			(name "/HS_GATE_A")
 			(class "Default")
 			(node
@@ -7579,7 +7473,7 @@
 			)
 		)
 		(net
-			(code "19")
+			(code "20")
 			(name "/HS_GATE_B")
 			(class "Default")
 			(node
@@ -7599,7 +7493,7 @@
 			)
 		)
 		(net
-			(code "20")
+			(code "21")
 			(name "/HS_GATE_C")
 			(class "Default")
 			(node
@@ -7619,7 +7513,7 @@
 			)
 		)
 		(net
-			(code "21")
+			(code "22")
 			(name "/HVDD")
 			(class "Default")
 			(node
@@ -7640,7 +7534,7 @@
 			)
 		)
 		(net
-			(code "22")
+			(code "23")
 			(name "/HVSS")
 			(class "Default")
 			(node
@@ -7657,7 +7551,7 @@
 			)
 		)
 		(net
-			(code "23")
+			(code "24")
 			(name "/IA")
 			(class "Default")
 			(node
@@ -7683,7 +7577,7 @@
 			)
 		)
 		(net
-			(code "24")
+			(code "25")
 			(name "/IB")
 			(class "Default")
 			(node
@@ -7704,7 +7598,7 @@
 			)
 		)
 		(net
-			(code "25")
+			(code "26")
 			(name "/IBUS")
 			(class "Default")
 			(node
@@ -7725,7 +7619,7 @@
 			)
 		)
 		(net
-			(code "26")
+			(code "27")
 			(name "/IBUS_FILT")
 			(class "Default")
 			(node
@@ -7736,7 +7630,7 @@
 			)
 		)
 		(net
-			(code "27")
+			(code "28")
 			(name "/LED")
 			(class "Default")
 			(node
@@ -7752,7 +7646,7 @@
 			)
 		)
 		(net
-			(code "28")
+			(code "29")
 			(name "/LSA")
 			(class "Default")
 			(node
@@ -7768,7 +7662,7 @@
 			)
 		)
 		(net
-			(code "29")
+			(code "30")
 			(name "/LSB")
 			(class "Default")
 			(node
@@ -7784,7 +7678,7 @@
 			)
 		)
 		(net
-			(code "30")
+			(code "31")
 			(name "/LSC")
 			(class "Default")
 			(node
@@ -7800,7 +7694,7 @@
 			)
 		)
 		(net
-			(code "31")
+			(code "32")
 			(name "/LS_GATE_A")
 			(class "Default")
 			(node
@@ -7820,7 +7714,7 @@
 			)
 		)
 		(net
-			(code "32")
+			(code "33")
 			(name "/LS_GATE_B")
 			(class "Default")
 			(node
@@ -7840,7 +7734,7 @@
 			)
 		)
 		(net
-			(code "33")
+			(code "34")
 			(name "/LS_GATE_C")
 			(class "Default")
 			(node
@@ -7860,7 +7754,7 @@
 			)
 		)
 		(net
-			(code "34")
+			(code "35")
 			(name "/MCLR")
 			(class "Default")
 			(node
@@ -7897,7 +7791,7 @@
 			)
 		)
 		(net
-			(code "35")
+			(code "36")
 			(name "/OA1IN+")
 			(class "Default")
 			(node
@@ -7908,7 +7802,7 @@
 			)
 		)
 		(net
-			(code "36")
+			(code "37")
 			(name "/OA1IN-")
 			(class "Default")
 			(node
@@ -7924,7 +7818,7 @@
 			)
 		)
 		(net
-			(code "37")
+			(code "38")
 			(name "/OA2IN+")
 			(class "Default")
 			(node
@@ -7935,7 +7829,7 @@
 			)
 		)
 		(net
-			(code "38")
+			(code "39")
 			(name "/OA2IN-")
 			(class "Default")
 			(node
@@ -7946,7 +7840,7 @@
 			)
 		)
 		(net
-			(code "39")
+			(code "40")
 			(name "/OA3IN+")
 			(class "Default")
 			(node
@@ -7957,7 +7851,7 @@
 			)
 		)
 		(net
-			(code "40")
+			(code "41")
 			(name "/OA3IN-")
 			(class "Default")
 			(node
@@ -7968,7 +7862,7 @@
 			)
 		)
 		(net
-			(code "41")
+			(code "42")
 			(name "/PGC")
 			(class "Default")
 			(node
@@ -7985,7 +7879,7 @@
 			)
 		)
 		(net
-			(code "42")
+			(code "43")
 			(name "/PGD")
 			(class "Default")
 			(node
@@ -8002,14 +7896,9 @@
 			)
 		)
 		(net
-			(code "43")
+			(code "44")
 			(name "/PHASE_A")
 			(class "Default")
-			(node
-				(ref "C100")
-				(pin "1")
-				(pintype "passive")
-			)
 			(node
 				(ref "C106")
 				(pin "2")
@@ -8021,27 +7910,7 @@
 				(pintype "passive")
 			)
 			(node
-				(ref "C85")
-				(pin "1")
-				(pintype "passive")
-			)
-			(node
 				(ref "R110")
-				(pin "2")
-				(pintype "passive")
-			)
-			(node
-				(ref "R128")
-				(pin "1")
-				(pintype "passive")
-			)
-			(node
-				(ref "R133")
-				(pin "2")
-				(pintype "passive")
-			)
-			(node
-				(ref "R137")
 				(pin "2")
 				(pintype "passive")
 			)
@@ -8052,21 +7921,20 @@
 			)
 			(node
 				(ref "U9")
-				(pin "13")
-				(pinfunction "AN12/ANN0/RP48/RC0_13")
-				(pintype "bidirectional")
-			)
-			(node
-				(ref "U9")
 				(pin "56")
 				(pinfunction "PHA_56")
 				(pintype "bidirectional")
 			)
 		)
 		(net
-			(code "44")
+			(code "45")
 			(name "/PHASE_B")
 			(class "Default")
+			(node
+				(ref "C100")
+				(pin "1")
+				(pintype "passive")
+			)
 			(node
 				(ref "C102")
 				(pin "1")
@@ -8100,7 +7968,7 @@
 			)
 		)
 		(net
-			(code "45")
+			(code "46")
 			(name "/PHASE_C")
 			(class "Default")
 			(node
@@ -8136,7 +8004,7 @@
 			)
 		)
 		(net
-			(code "46")
+			(code "47")
 			(name "/RSVD1")
 			(class "Default")
 			(node
@@ -8147,7 +8015,7 @@
 			)
 		)
 		(net
-			(code "47")
+			(code "48")
 			(name "/RSVD2")
 			(class "Default")
 			(node
@@ -8158,7 +8026,7 @@
 			)
 		)
 		(net
-			(code "48")
+			(code "49")
 			(name "/SHUNT_IA_N")
 			(class "Default")
 			(node
@@ -8173,7 +8041,7 @@
 			)
 		)
 		(net
-			(code "49")
+			(code "50")
 			(name "/SHUNT_IA_P")
 			(class "Default")
 			(node
@@ -8188,7 +8056,7 @@
 			)
 		)
 		(net
-			(code "50")
+			(code "51")
 			(name "/SHUNT_IBUS_N")
 			(class "Default")
 			(node
@@ -8203,7 +8071,7 @@
 			)
 		)
 		(net
-			(code "51")
+			(code "52")
 			(name "/SHUNT_IBUS_P")
 			(class "Default")
 			(node
@@ -8218,7 +8086,7 @@
 			)
 		)
 		(net
-			(code "52")
+			(code "53")
 			(name "/SHUNT_IB_N")
 			(class "Default")
 			(node
@@ -8233,7 +8101,7 @@
 			)
 		)
 		(net
-			(code "53")
+			(code "54")
 			(name "/SHUNT_IB_P")
 			(class "Default")
 			(node
@@ -8248,7 +8116,7 @@
 			)
 		)
 		(net
-			(code "54")
+			(code "55")
 			(name "/TEMP")
 			(class "Default")
 			(node
@@ -8259,7 +8127,7 @@
 			)
 		)
 		(net
-			(code "55")
+			(code "56")
 			(name "/TP13")
 			(class "Default")
 			(node
@@ -8270,7 +8138,7 @@
 			)
 		)
 		(net
-			(code "56")
+			(code "57")
 			(name "/TP17")
 			(class "Default")
 			(node
@@ -8281,7 +8149,7 @@
 			)
 		)
 		(net
-			(code "57")
+			(code "58")
 			(name "/TP19")
 			(class "Default")
 			(node
@@ -8292,7 +8160,7 @@
 			)
 		)
 		(net
-			(code "58")
+			(code "59")
 			(name "/UART_PWM")
 			(class "Default")
 			(node
@@ -8319,7 +8187,7 @@
 			)
 		)
 		(net
-			(code "59")
+			(code "60")
 			(name "/VA")
 			(class "Default")
 			(node
@@ -8340,7 +8208,7 @@
 			)
 		)
 		(net
-			(code "60")
+			(code "61")
 			(name "/VB")
 			(class "Default")
 			(node
@@ -8361,7 +8229,7 @@
 			)
 		)
 		(net
-			(code "61")
+			(code "62")
 			(name "/VBA")
 			(class "Default")
 			(node
@@ -8372,7 +8240,7 @@
 			)
 		)
 		(net
-			(code "62")
+			(code "63")
 			(name "/VBB")
 			(class "Default")
 			(node
@@ -8383,7 +8251,7 @@
 			)
 		)
 		(net
-			(code "63")
+			(code "64")
 			(name "/VBC")
 			(class "Default")
 			(node
@@ -8394,7 +8262,7 @@
 			)
 		)
 		(net
-			(code "64")
+			(code "65")
 			(name "/VBOOT")
 			(class "Default")
 			(node
@@ -8435,7 +8303,7 @@
 			)
 		)
 		(net
-			(code "65")
+			(code "66")
 			(name "/VC")
 			(class "Default")
 			(node
@@ -8456,7 +8324,7 @@
 			)
 		)
 		(net
-			(code "66")
+			(code "67")
 			(name "/VDC")
 			(class "Default")
 			(node
@@ -8481,7 +8349,117 @@
 			)
 		)
 		(net
-			(code "67")
+			(code "68")
+			(name "/VDD")
+			(class "Default")
+			(node
+				(ref "C39")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "C4")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "C5")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "C53")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "C54")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "C56")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "C57")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "C58")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "C6")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "C60")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "C61")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "C62")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "C63")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "J2")
+				(pin "4")
+				(pinfunction "Pin_4_4")
+				(pintype "passive")
+			)
+			(node
+				(ref "J6")
+				(pin "2")
+				(pinfunction "Pin_2_2")
+				(pintype "passive")
+			)
+			(node
+				(ref "R181")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "R2")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "U9")
+				(pin "25")
+				(pinfunction "VDD_25")
+				(pintype "power_in")
+			)
+			(node
+				(ref "U9")
+				(pin "41")
+				(pinfunction "VDD_41")
+				(pintype "power_in")
+			)
+			(node
+				(ref "U9")
+				(pin "52")
+				(pinfunction "VDD_52")
+				(pintype "power_in")
+			)
+		)
+		(net
+			(code "69")
 			(name "/VREG")
 			(class "Default")
 			(node
@@ -8497,7 +8475,18 @@
 			)
 		)
 		(net
-			(code "68")
+			(code "70")
+			(name "/VSS")
+			(class "Default")
+			(node
+				(ref "U9")
+				(pin "26")
+				(pinfunction "VSS_26")
+				(pintype "power_out")
+			)
+		)
+		(net
+			(code "71")
 			(name "/V_A")
 			(class "Default")
 			(node
@@ -8507,7 +8496,7 @@
 			)
 		)
 		(net
-			(code "69")
+			(code "72")
 			(name "/V_B")
 			(class "Default")
 			(node
@@ -8517,7 +8506,38 @@
 			)
 		)
 		(net
-			(code "70")
+			(code "73")
+			(name "/V_BUS")
+			(class "Default")
+			(node
+				(ref "C85")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "R128")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "R133")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "R137")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "U9")
+				(pin "13")
+				(pinfunction "AN12/ANN0/RP48/RC0_13")
+				(pintype "bidirectional")
+			)
+		)
+		(net
+			(code "74")
 			(name "/V_C")
 			(class "Default")
 			(node
@@ -8527,7 +8547,7 @@
 			)
 		)
 		(net
-			(code "71")
+			(code "75")
 			(name "/WAKE")
 			(class "Default")
 			(node
@@ -8538,7 +8558,7 @@
 			)
 		)
 		(net
-			(code "72")
+			(code "76")
 			(name "/dsPIC_DEBUG_RX")
 			(class "Default")
 			(node
@@ -8549,7 +8569,7 @@
 			)
 		)
 		(net
-			(code "73")
+			(code "77")
 			(name "/dsPIC_DEBUG_TX")
 			(class "Default")
 			(node
@@ -8560,7 +8580,7 @@
 			)
 		)
 		(net
-			(code "74")
+			(code "78")
 			(name "Net-(C46-Pad1)")
 			(class "Default")
 			(node
@@ -8580,7 +8600,7 @@
 			)
 		)
 		(net
-			(code "75")
+			(code "79")
 			(name "Net-(C55-Pad1)")
 			(class "Default")
 			(node
@@ -8600,7 +8620,7 @@
 			)
 		)
 		(net
-			(code "76")
+			(code "80")
 			(name "Net-(C65-Pad1)")
 			(class "Default")
 			(node
@@ -8620,7 +8640,7 @@
 			)
 		)
 		(net
-			(code "77")
+			(code "81")
 			(name "Net-(R22-Pad2)")
 			(class "Default")
 			(node
@@ -8635,7 +8655,7 @@
 			)
 		)
 		(net
-			(code "78")
+			(code "82")
 			(name "Net-(R58-Pad2)")
 			(class "Default")
 			(node
@@ -8650,7 +8670,7 @@
 			)
 		)
 		(net
-			(code "79")
+			(code "83")
 			(name "Net-(R59-Pad2)")
 			(class "Default")
 			(node
@@ -8665,7 +8685,7 @@
 			)
 		)
 		(net
-			(code "80")
+			(code "84")
 			(name "Net-(R68-Pad2)")
 			(class "Default")
 			(node
@@ -8680,7 +8700,7 @@
 			)
 		)
 		(net
-			(code "81")
+			(code "85")
 			(name "Net-(R74-Pad2)")
 			(class "Default")
 			(node
@@ -8695,7 +8715,7 @@
 			)
 		)
 		(net
-			(code "82")
+			(code "86")
 			(name "Net-(R75-Pad2)")
 			(class "Default")
 			(node
@@ -8710,7 +8730,7 @@
 			)
 		)
 		(net
-			(code "83")
+			(code "87")
 			(name "Net-(R84-Pad2)")
 			(class "Default")
 			(node
@@ -8725,7 +8745,7 @@
 			)
 		)
 		(net
-			(code "84")
+			(code "88")
 			(name "Net-(R91-Pad2)")
 			(class "Default")
 			(node
@@ -8740,7 +8760,7 @@
 			)
 		)
 		(net
-			(code "85")
+			(code "89")
 			(name "Net-(R92-Pad2)")
 			(class "Default")
 			(node
@@ -8755,7 +8775,7 @@
 			)
 		)
 		(net
-			(code "86")
+			(code "90")
 			(name "unconnected-(C75-Pad1)")
 			(class "Default")
 			(node
@@ -8765,7 +8785,7 @@
 			)
 		)
 		(net
-			(code "87")
+			(code "91")
 			(name "unconnected-(C75-Pad2)")
 			(class "Default")
 			(node
@@ -8775,7 +8795,7 @@
 			)
 		)
 		(net
-			(code "88")
+			(code "92")
 			(name "unconnected-(C76-Pad1)")
 			(class "Default")
 			(node
@@ -8785,7 +8805,7 @@
 			)
 		)
 		(net
-			(code "89")
+			(code "93")
 			(name "unconnected-(C76-Pad2)")
 			(class "Default")
 			(node
@@ -8795,7 +8815,7 @@
 			)
 		)
 		(net
-			(code "90")
+			(code "94")
 			(name "unconnected-(C78-Pad1)")
 			(class "Default")
 			(node
@@ -8805,7 +8825,7 @@
 			)
 		)
 		(net
-			(code "91")
+			(code "95")
 			(name "unconnected-(C78-Pad2)")
 			(class "Default")
 			(node
@@ -8815,7 +8835,7 @@
 			)
 		)
 		(net
-			(code "92")
+			(code "96")
 			(name "unconnected-(U9-N{slash}C-Pad10)")
 			(class "Default")
 			(node
@@ -8826,7 +8846,7 @@
 			)
 		)
 		(net
-			(code "93")
+			(code "97")
 			(name "unconnected-(U9-N{slash}C-Pad11)")
 			(class "Default")
 			(node
@@ -8837,7 +8857,7 @@
 			)
 		)
 		(net
-			(code "94")
+			(code "98")
 			(name "unconnected-(U9-N{slash}C-Pad53)")
 			(class "Default")
 			(node
@@ -8848,7 +8868,7 @@
 			)
 		)
 		(net
-			(code "95")
+			(code "99")
 			(name "unconnected-(U9-N{slash}C-Pad54)")
 			(class "Default")
 			(node
@@ -8859,7 +8879,7 @@
 			)
 		)
 		(net
-			(code "96")
+			(code "100")
 			(name "unconnected-(U9-N{slash}C-Pad67)")
 			(class "Default")
 			(node

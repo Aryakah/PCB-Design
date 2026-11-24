@@ -7078,30 +7078,15 @@
 		(effects (font (size 1.27 1.27)) (justify left bottom))
 		(uuid "1681863a-b343-4edf-81a6-b6fd53f5d476")
 	)
-	(label "VDD"
-		(at 139.7000 195.5800 0)
-		(fields_autoplaced yes)
-		(effects (font (size 1.27 1.27)) (justify left bottom))
-		(uuid "af9cc073-1b3a-4fe9-93ac-dcafff529872")
-	)
-	(label "GND"
-		(at 139.7000 198.1200 0)
-		(fields_autoplaced yes)
-		(effects (font (size 1.27 1.27)) (justify left bottom))
-		(uuid "2ebdd53c-38fb-43b7-a030-557ba63c2d9c")
-	)
+	
+	
 	(label "VDD"
 		(at 139.7000 210.8200 0)
 		(fields_autoplaced yes)
 		(effects (font (size 1.27 1.27)) (justify left bottom))
 		(uuid "57da2dd0-28a8-4605-b71a-5c295990702b")
 	)
-	(label "GND"
-		(at 139.7000 213.3600 0)
-		(fields_autoplaced yes)
-		(effects (font (size 1.27 1.27)) (justify left bottom))
-		(uuid "adc38b0b-5fce-4c4a-9143-9221bee1528e")
-	)
+	
 	(label "GND"
 		(at 358.1400 218.4400 0)
 		(fields_autoplaced yes)
@@ -9449,7 +9434,7 @@
 		(effects (font (size 1.27 1.27)) (justify left bottom))
 		(uuid "15390fa1-66bd-4b6f-a68b-d63a895b32fe")
 	)
-	(label "PHASE_A"
+	(label "PHASE_B"
 		(at 379.7300 115.5700 0)
 		(fields_autoplaced yes)
 		(effects (font (size 1.27 1.27)) (justify left bottom))
@@ -9534,12 +9519,7 @@
 		(effects (font (size 1.27 1.27)) (justify left bottom))
 		(uuid "cc4fdad9-3093-4e70-b59c-96c0c1616f78" )
 	)
-	(label "PHASE_A"
-		(at 379.7300 115.5700 0)
-		(fields_autoplaced yes)
-		(effects (font (size 1.27 1.27)) (justify left bottom))
-		(uuid "f5c32bca-3945-4be2-ad5e-8313512cf5ae" )
-	)
+	
 	(label "GND"
 		(at 379.7300 123.1900 0)
 		(fields_autoplaced yes)
@@ -10161,7 +10141,7 @@
 		)
 	)(symbol
 		(lib_id "Device:C")
-		(at 379.7300 119.3800 0)
+		(at 430.5300 119.3800 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -10170,7 +10150,7 @@
 		(fields_autoplaced yes)
 		(uuid "21bd3f51-4430-4b24-817b-cf9657ed2ca7")
 		(property "Reference" "C85"
-			(at 383.5400 118.1100 0)
+			(at 434.3400 118.1100 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -10179,7 +10159,7 @@
 			)
 		)
 		(property "Value" "0.1uF 16V"
-			(at 383.5400 120.6500 0)
+			(at 434.3400 120.6500 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -10188,7 +10168,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 381.0000 123.1900 0)
+			(at 431.8000 123.1900 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -10197,7 +10177,7 @@
 			)
 		)
 		(property "Datasheet" "~"
-			(at 379.7300 119.3800 0)
+			(at 430.5300 119.3800 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -10206,7 +10186,7 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor"
-			(at 379.7300 119.3800 0)
+			(at 430.5300 119.3800 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -11791,12 +11771,7 @@
 		(effects (font (size 1.27 1.27)) (justify left bottom))
 		(uuid "fe0d38fa-f081-4cc7-9c9c-500fc3da0b4f" )
 	)
-	(label "V_BUS"
-		(at 379.7300 115.5700 0)
-		(fields_autoplaced yes)
-		(effects (font (size 1.27 1.27)) (justify left bottom))
-		(uuid "a9242d88-99ec-4a6c-9669-85ef3e66c118" )
-	)
+	
 	(label "GND"
 		(at 379.7300 123.1900 0)
 		(fields_autoplaced yes)
@@ -13253,6 +13228,19 @@
 		(fields_autoplaced yes)
 		(effects (font (size 1.27 1.27)) (justify left bottom))
 		(uuid "99099018-b200-4a5a-bf3b-05fa9dd9d00c" )
+	)
+
+	(label "V_BUS"
+		(at 430.5300 115.5700 0)
+		(fields_autoplaced yes)
+		(effects (font (size 1.27 1.27)) (justify left bottom))
+		(uuid "87e260a1-8ea9-4477-9ef0-52fe800d0bf6" )
+	)
+	(label "GND"
+		(at 430.5300 123.1900 0)
+		(fields_autoplaced yes)
+		(effects (font (size 1.27 1.27)) (justify left bottom))
+		(uuid "f48b39f1-3d95-40b1-b530-3315b5f45c21" )
 	)
 
 	(sheet_instances
