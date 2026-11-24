@@ -1,0 +1,30 @@
+# ESC Source-to-Schematic Comparison
+
+Source authority: `Drone-ESC.pdf`, schematic pages 14–17.
+
+| Source sheet | Compared content | Current target result |
+|---|---|---|
+| 1 / PDF 14 | U9A DSC labels, current sensing, ICSP/test points, passive networks | Represented; U9A is part of the single physical U9 |
+| 2 / PDF 15 | Q1–Q6 bridge, D15–D17 bootstrap, D24, gate/phase/shunt nets | Represented; downloaded MOSFET/diode mappings verified in netlist |
+| 3 / PDF 16 | VDC/HVDD/VREG supply, D9–D12 sensing, J1/J2/J3/J5, LD1, PWM/ADC/UART | Represented; source MPN values retained with approved generic footprints |
+| 4 / PDF 17 | D22 CAN protection, CAN passives, J4, CAN_VDD/CAN_VSS | Represented; D22 pin mapping and J4 mapping verified |
+
+## Key electrical checks
+
+- J2: `1=AD_PWM_IN1`, `2=VDD`, `3=GND`, `4=AD_PWM_IN2`, `5=UART_PWM`.
+- J3: `1=dsPIC_DEBUG_TX`, `2=dsPIC_DEBUG_RX`, `3=GND`.
+- J4: `1=+5V`, `2=CANL`, `3=GND`, `4=CANH`.
+- J5: `1=+3.3V_EXT`, `2=GND`.
+- LD1: pin 1 K/GND, pin 2 A/LED.
+- D22: pin 1 CANH, pin 2 CANL, pin 3 GND.
+- D24: pin 1 VREG, pin 2 GND.
+- Q1/Q3/Q5: high-side VDC-to-phase devices; Q2/Q4/Q6: low-side phase-to-GND devices.
+- D15–D17: K=VBOOT and A=VBA/VBB/VBC respectively.
+- The netlist contains 132 references and exactly one physical U9. No standalone MCP8021 or ATA6563 references exist.
+
+## Exceptions and limitations
+
+- U9A/U9B/U9C are represented functionally within one supplied 67-pin U9 symbol because the vendor library does not provide authoritative multi-unit bodies.
+- J2–J5 and LD1 use approved generic footprints; electrical pin mapping is source-verified while exact manufacturer body details remain provisional.
+- `ESC_REFERENCE_CROSSCHECK.csv` contains 135 source-reference rows with no unexpected missing electrical references; U9A/U9B/U9C are intentionally represented by physical U9 and LABEL1 is mechanical/BOM-only.
+- Remaining ERC findings are individually assessed in the U9/power/WAKE and ERC review audits.

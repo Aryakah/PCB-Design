@@ -44,7 +44,8 @@ No reconstructed sheet is claimed complete. The source PDF has four schematic sh
 - Integrated downloaded PESD2CANFD27V-UX, SIJA72ADP-T1-GE3, and PMEG6020ELRX native KiCad assets. D22, Q1–Q6, and D24 are present with source-derived connectivity; D15–D17 are also represented using the verified PMEG4010CEH family symbol.
 - Integrated BAS40-04 D9–D12 using the exact installed symbol and SOT-23 footprint. Source sheet-3 mappings are verified: D9–D11 pin 1=GND, pin 2=VDD, pin 3=PHASE_A/B/C; D12 pin 1=GND, pin 2=VDD, pin 3=V_BUS.
 - Assigned generic standard vertical 2.54 mm through-hole footprints to J2–J5 and the standard 0603 LED footprint to LD1. Source pin mappings and MPN values are preserved; geometry and provisional-equivalence evidence are recorded in `ESC_FOOTPRINT_AUDIT.csv`.
-- Corrected all 18 off-grid endpoint warnings by snapping affected symbol origins and named-label endpoints to the KiCad 50-mil electrical grid. Project-context ERC now reports 37 findings with no pin-not-connected or dangling-label findings.
+- Corrected all 18 off-grid endpoint warnings by snapping affected symbol origins and named-label endpoints to the KiCad 50-mil electrical grid. Project-context ERC now reports 34 findings with no pin-not-connected or dangling-label findings.
+- Completed individual audits for all remaining U9 power inputs, shared power-output conflicts, WAKE, and 21 isolated labels. Evidence and dispositions are recorded in the dedicated U9/ERC audit files.
 - Remaining isolated-label findings are individually classified in `ESC_ISOLATED_LABEL_AUDIT.csv`; no ERC suppression or waiver was added.
 
 ### Not verified

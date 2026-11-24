@@ -34,6 +34,6 @@ The manufacturer datasheet URL embedded in the supplied PESD package was checked
 1. source-derived completion and review of the remaining U9 external functional connections; and
 2. final ERC, four-sheet comparison, and PCB-association validation.
 
-The cross-sheet net audit and U9 rail correction resolved the former GND/AVSS, VDD/AVDD, and V_BUS/PHASE_A collisions. CAN_VDD/CAN_VSS now use the source-equivalent +5V/GND external rails, and U9 VSS pin 26 is tied to source-equivalent GND; remaining blockers are exact model symbols/connectors and unresolved ERC investigation.
+The cross-sheet net audit and U9 rail correction resolved the former GND/AVSS, VDD/AVDD, and V_BUS/PHASE_A collisions. CAN_VDD/CAN_VSS now use the source-equivalent +5V/GND external rails, and U9 VSS pin 26 is tied to source-equivalent GND; remaining limitations are the single-unit U9 representation, justified ERC findings, and the sparse legacy PCB.
 
 No unsupported physical ICs, fabricated symbols, or guessed pin assignments are being added. Sheet 1 has all source-visible references and source-derived U9 external labels represented. Remaining ERC findings are documented in `ESC_ERC_REVIEW.csv`; they are concentrated in the supplied single-unit U9 power semantics, intentionally shared U9 return pins, source-visible isolated labels, and the undriven WAKE input. The PCB remains a sparse legacy board with only one existing footprint, so full board fabrication validation is not possible.

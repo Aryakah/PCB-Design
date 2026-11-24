@@ -98,6 +98,7 @@
 - Ran PCB DRC on the existing board: 7 violations and 0 unconnected items. The board contains only one existing footprint and is not sufficiently populated for fabrication-readiness validation; this limitation is retained.
 - Added four nonphysical PWR_FLAG markers only on source-supported supply-entry/derived rails: VDC at J1, VDD at J2, +5V at J4, and HVDD after source resistor R9. `ESC_POWER_FLAG_AUDIT.csv` records the evidence. ERC decreased from 37 to 34, resolving three undriven U9 supply-input findings without changing pin types or adding physical parts.
 - PCB DRC with schematic parity reports the same 7 board violations plus one extra-footprint parity warning for legacy board reference U1; the board is not the reconstructed target and cannot be called fabrication-ready.
+- Completed individual U9 power-input, shared-output conflict, WAKE, and isolated-label audits. Added `ESC_SOURCE_COMPARISON.md`; all four source sheets now have explicit comparison results and documented U9/generic-footprint exceptions.
 
 ## Native automation
 
@@ -106,7 +107,7 @@
 
 ## Current stopping point
 
-Sheets 1–4 have source-derived standard passive networks represented in the valid target. Installed BAS40-04 and PMEG4010CEH symbol/footprint pin audits are complete; the next action is connector/LED/test-point representation using a KiCad-parseable existing-symbol format, while absent model-specific assets remain documented blockers.
+Sheets 1–4 have source-derived networks represented in the valid target. Generic connector/LED footprints, semiconductor mappings, U9 power flags, and grid corrections are validated. The remaining work is limited to final review of justified U9 ERC findings and the sparse legacy PCB.
 
 ## Stopping point
 

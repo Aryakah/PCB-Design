@@ -76,9 +76,13 @@ Named cross-sheet nets include:
 
 The complete evidence/status list is in `ESC_NET_AUDIT.csv`.
 
-## Unclear or blocked details
+## Current verification status
 
-- Exact source symbol unit/pin implementation for U9A/U9B/U9C is not supplied in the local library.
-- Exact KiCad symbols and pin mappings for all non-U9 components are not supplied.
-- PDF visuals establish source connectivity, but cannot authorize unsupported library substitutions.
-- No schematic sheet has been marked verified because no sheet has been placed.
+- The reconstructed target contains all 132 netlist references required by the current source crosscheck; `ESC_REFERENCE_CROSSCHECK.csv` reports no unexpected missing electrical references.
+- Sheet 1 source networks, U9A labels, current sensing, test points, and ICSP representation are present.
+- Sheet 2 MOSFET bridge, bootstrap, gate, phase, and shunt networks are present with Q1–Q6, D15–D17, and D24.
+- Sheet 3 power supply, phase-voltage sensing, J1/J2/J3/J5, LD1, and external control networks are present.
+- Sheet 4 CAN protection, CAN passives, J4, and U9 CAN rails are present.
+- Generic J2–J5 and LD1 footprints are approved electrical substitutions; their provisional mechanical status is recorded in `ESC_FOOTPRINT_AUDIT.csv`.
+- Remaining non-clean ERC findings are documented in `ESC_ERC_REVIEW.csv`, `ESC_U9_POWER_AUDIT.csv`, `ESC_U9_POWER_CONFLICT_AUDIT.csv`, and `ESC_WAKE_AUDIT.csv`.
+- The single supplied U9 symbol cannot reproduce the source U9A/U9B/U9C visual-unit split without modifying the vendor symbol or duplicating physical pins.

@@ -18,8 +18,8 @@ pin_to_pin,error,"358.14 mm, 218.44 mm","Symbol U9 Pin 40 [VSS, Power output, Li
 pin_to_pin,error,"358.14 mm, 190.50 mm","Symbol U9 Pin 51 [CAN_VSS, Power output, Line]",Intentional shared U9 package return/output nets represented by multiple physical pins,Retain; changing pin types or splitting U9 would be unsupported
 isolated_pin_label,warning,"110.49 mm, 219.71 mm",Label 'TP19',DNP test-point reference label retained; removing it creates an unconnected-pin error,Retain; no suppression
 isolated_pin_label,warning,"110.49 mm, 229.87 mm",Label 'TP13',DNP test-point reference label retained; removing it creates an unconnected-pin error,Retain; no suppression
-isolated_pin_label,warning,"139.70 mm, 167.64 mm",Label 'CAP2',Gate-driver functional-net label; external gate-driver/diode assets remain blocked,Retain; no suppression
-isolated_pin_label,warning,"139.70 mm, 170.18 mm",Label 'CAP1',Gate-driver functional-net label; external gate-driver/diode assets remain blocked,Retain; no suppression
+isolated_pin_label,warning,"139.70 mm, 167.64 mm",Label 'CAP2',Gate-driver functional-net label; integrated U9B CAP2 support node is represented by the source capacitor network,Retain; no suppression
+isolated_pin_label,warning,"139.70 mm, 170.18 mm",Label 'CAP1',Gate-driver functional-net label; integrated U9B CAP1 support node is represented by the source capacitor network,Retain; no suppression
 isolated_pin_label,warning,"139.70 mm, 187.96 mm",Label 'OA1IN+',Source-visible U9 functional label; no independently placeable standard node identified,Retain; no suppression
 isolated_pin_label,warning,"139.70 mm, 190.50 mm",Label 'IBUS_FILT',Source-visible U9 functional label; no independently placeable standard node identified,Retain; no suppression
 isolated_pin_label,warning,"139.70 mm, 195.58 mm",Label 'AVDD',Power label on U9/passive net; ERC isolated-label warning only,Retain; no suppression
