@@ -6,9 +6,9 @@
 - Automation interval: every 10 minutes
 - Current phase: Phase 3 — Build schematic structure
 - Current sheet: Sheet 4 — standard passive network in progress; sheets 1–3 source mappings retained
-- Last completed task: Added parseable source-faithful J1, J3, and J4 using existing Connector_Generic definitions and source-derived VDC/GND, UART, and CAN header nets; the valid target now contains 115 references
+- Last completed task: Added parseable source-faithful J1, J3, J4, J5, and LD1 using existing installed symbols, source-derived header/LED nets, and verified standard footprints; the valid target now contains 117 references
 - Current task: Verify sheet-4 connector/test-point-independent CAN network and authoritative PESD2CANFD27V-UX mapping
-- Exact next task: Resolve J5’s source pin mapping and audit the remaining LD1 asset path; then investigate the installed connector endpoint-off-grid warning without changing verified connectivity
+- Exact next task: Complete the remaining source/net/component comparison, classify the two endpoint-off-grid warnings from embedded symbol geometry, and perform final PDF/netlist/ERC verification
 - Completed sheets: 0 of 4
 - Remaining sheets: Sheets 1, 2, 3, 4
 - Completed validation checks:
@@ -35,11 +35,11 @@
 - Current blockers:
   - Supplied U9 symbol is a single-unit symbol with all 67 physical pins; it does not support separate U9A/U9B/U9C functional units.
   - Model-specific MOSFET/diode-array/connector pin ordering and exact footprints still require source/documentation verification before placement. Installed Diode.kicad_sym contains exact BAS40-04 and PMEG4010CEH candidates; PESD2CANFD27V-UX, SIJA72ADP-T1-GE3, and PMEG6020ELRX are absent. A direct embedded-symbol experiment for generic connector variants was rejected by KiCad parsing and was discarded; the last valid checkpoint remains intact.
-- Current combined partial target has 43 ERC findings: 25 isolated named-net labels, 11 undriven power-input findings, 4 power-output conflict findings, 1 endpoint-off-grid warning, 1 undriven input warning, and the model-library warning; none are suppressed.
+- Current combined partial target has 44 ERC findings: 24 isolated named-net labels, 11 undriven power-input findings, 4 power-output conflict findings, 3 endpoint-off-grid warnings, 1 undriven input warning, and the model-library warning; none are suppressed.
 - Cross-sheet net comparison is recorded in `ESC_NET_CROSSCHECK.csv`. The U9 rail correction removed the GND/AVSS, VDD/AVDD, and V_BUS/PHASE_A alias collisions; CAN rails now map to source-equivalent +5V/GND nodes.
 - Diode audit: `ESC_DIODE_PIN_AUDIT.csv` records exact installed BAS40-04 and PMEG4010CEH candidate pin counts and the absent D22/D24 assets.
 - `ESC_U9_RAIL_AUDIT.csv` records source-expected versus current parsed nets for U9 power/CAN pins; all audited pins now match source nets or documented source-equivalent rails.
-- `ESC_ISOLATED_LABEL_AUDIT.csv` classifies all 27 remaining isolated-label findings; none are suppressed.
+- `ESC_ISOLATED_LABEL_AUDIT.csv` classifies all 24 remaining isolated-label findings; none are suppressed.
 - Files modified:
   - ESC_REBUILD_STATE.md
   - ESC_REBUILD_LOG.md

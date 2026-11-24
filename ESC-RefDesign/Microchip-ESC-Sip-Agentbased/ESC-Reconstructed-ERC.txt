@@ -1,4 +1,4 @@
-ERC report (2026-11-24T05:51:01, Encoding UTF8)
+ERC report (2026-11-24T05:57:16, Encoding UTF8)
 Report includes: Errors, Warnings
 
 ***** Sheet /
@@ -95,6 +95,12 @@ Report includes: Errors, Warnings
     @(139.70 mm, 218.44 mm): Label 'AUX1'
 [endpoint_off_grid]: Symbol pin or wire end off connection grid
     ; warning
+    @(225.08 mm, 320.00 mm): Symbol J5 Pin 1 [Pin_1, Passive, Line]
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(240.00 mm, 323.85 mm): Symbol LD1 Pin 1 [K, Passive, Line]
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
     @(265.00 mm, 260.00 mm): Symbol J1 Pin 1 [Pin_1, Passive, Line]
 [isolated_pin_label]: Label connected to only one pin
     ; warning
@@ -132,11 +138,8 @@ Report includes: Errors, Warnings
 [isolated_pin_label]: Label connected to only one pin
     ; warning
     @(358.14 mm, 233.68 mm): Label 'OA2IN-'
-[isolated_pin_label]: Label connected to only one pin
-    ; warning
-    @(396.24 mm, 190.50 mm): Label '+3.3V_EXT'
 
- ** ERC messages: 43  Errors 16  Warnings 27
+ ** ERC messages: 44  Errors 16  Warnings 28
 
  ** Ignored checks:
     - Global label only appears once in the schematic

@@ -16,8 +16,8 @@ The following still require exact pin/footprint verification before placement:
 - SIJA72ADP-T1-GE3 MOSFET — no exact local symbol or supplied asset
 - BAS40-04 dual diode — installed symbol/polarity and source BOM SOT-23-3 footprint verified; instance embedding remains blocked by the target's parseable-library format
 - PMEG4010CEH.115 and PMEG6020ELRX diodes — PMEG4010CEH symbol/polarity and source BOM SOD-123F footprint verified; PMEG6020ELRX source BOM identifies SOD-123W but exact symbol asset is absent
-- Specified headers — J1 XT30U-M is represented with the installed parseable 1x2 connector symbol and exact footprint; J2, J3, and J4 now use parseable existing 1x5/1x3/1x4 generic symbols with source-derived connectivity, but their exact manufacturer footprints remain unavailable. J5 TSW-102-08-G-S remains unplaced pending source pin mapping and exact footprint.
-- LD1 exact Wurth 150060YS75000 LED asset/parseable embedded symbol; source footprint is SMD 0603
+- Specified headers — J1 XT30U-M is represented with the installed parseable 1x2 connector symbol and exact footprint; J2, J3, J4, and J5 use parseable existing generic symbols with source-derived connectivity, but the exact Samtec manufacturer footprints remain unavailable for J2–J5. J5 is represented as a source-faithful 1x2 header with +3.3V_EXT/GND.
+- LD1 exact Wurth 150060YS75000 asset remains unavailable, but the installed standard `Device:LED` symbol and verified `LED_SMD:LED_0603_1608Metric` footprint now represent the source pin count, polarity, value, and package without fabricating a symbol.
 
 ## Consequence and continued work
 
