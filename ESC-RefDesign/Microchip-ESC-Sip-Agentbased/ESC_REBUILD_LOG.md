@@ -70,6 +70,7 @@
 - Audited TP19/TP13/TP17 isolated labels: they are source-visible DNP test-point reference labels in the current flat representation. Removing them merely converts three warnings into three unconnected-pin errors, so no change was retained; the findings remain explicitly investigated rather than suppressed.
 - Source BOM extraction also confirms LD1 is Wurth 150060YS75000, yellow 2 V LED, SMD 0603. The exact installed generic LED symbol remains unavailable in a target-parseable embedded format, so LD1 placement remains blocked without fabrication.
 - Source BOM extraction confirmed connector identities and packages: J1 XT30U-M 5 mm 1x2 male through-hole; J2 TSW-105-26-S-S; J3 TSW-103-08-G-S; J4 TSW-104-07-G-S; J5 TSW-102-08-G-S. J2 is represented with the parseable existing 1x5 symbol; J1/J3/J4/J5 remain blocked from exact local symbol/footprint representation.
+- Corrected the phase-sense intermediate labels `V_A`, `V_B`, and `V_C` to the source nets `VA`, `VB`, and `VC`. This connects the divider outputs into the existing VA/VB/VC sensing nets and removes three isolated-label warnings; regenerated ERC reports 44 unsuppressed findings.
 
 ## Native automation
 

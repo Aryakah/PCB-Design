@@ -32,6 +32,7 @@ No reconstructed sheet is claimed complete. The source PDF has four schematic sh
 - Corrected the documented U9 rail collisions and the overlapping C100/C85 placement; regenerated PDF/netlist/ERC. The rail audit now has no unresolved mismatches, while the remaining ERC findings are still under investigation.
 - Corrected U9 pin 26’s source-equivalent ground connection; current ERC count is 53 unsuppressed findings.
 - Added missing source-derived labels for C75/C76/C78; current ERC count is 47 unsuppressed findings.
+- Corrected phase-sense intermediate labels to VA/VB/VC; current ERC count is 44 unsuppressed findings.
 
 ### Not verified
 

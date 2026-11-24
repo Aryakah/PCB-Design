@@ -11796,7 +11796,7 @@
 		(effects (font (size 1.27 1.27)) (justify left bottom))
 		(uuid "86054d4f-0874-4901-9729-4d7201ca22af" )
 	)
-	(label "V_A"
+	(label "VA"
 		(at 323.8500 219.7100 0)
 		(fields_autoplaced yes)
 		(effects (font (size 1.27 1.27)) (justify left bottom))
@@ -11808,7 +11808,7 @@
 		(effects (font (size 1.27 1.27)) (justify left bottom))
 		(uuid "e311be77-0f47-4886-903e-600f4c9787be" )
 	)
-	(label "V_B"
+	(label "VB"
 		(at 344.1700 219.7100 0)
 		(fields_autoplaced yes)
 		(effects (font (size 1.27 1.27)) (justify left bottom))
@@ -11820,7 +11820,7 @@
 		(effects (font (size 1.27 1.27)) (justify left bottom))
 		(uuid "8decc3c7-bb32-4a0c-b6e3-968bfd02379e" )
 	)
-	(label "V_C"
+	(label "VC"
 		(at 363.2200 219.7100 0)
 		(fields_autoplaced yes)
 		(effects (font (size 1.27 1.27)) (justify left bottom))

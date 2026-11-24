@@ -1,4 +1,4 @@
-ERC report (2026-11-24T01:25:22, Encoding UTF8)
+ERC report (2026-11-24T01:35:06, Encoding UTF8)
 Report includes: Errors, Warnings
 
 ***** Sheet /
@@ -101,13 +101,7 @@ Report includes: Errors, Warnings
     @(139.70 mm, 228.60 mm): Label 'dsPIC_DEBUG_RX'
 [isolated_pin_label]: Label connected to only one pin
     ; warning
-    @(323.85 mm, 219.71 mm): Label 'V_A'
-[isolated_pin_label]: Label connected to only one pin
-    ; warning
     @(340.36 mm, 320.04 mm): Label 'TP17'
-[isolated_pin_label]: Label connected to only one pin
-    ; warning
-    @(344.17 mm, 219.71 mm): Label 'V_B'
 [isolated_pin_label]: Label connected to only one pin
     ; warning
     @(358.14 mm, 157.48 mm): Label 'VBC'
@@ -143,12 +137,9 @@ Report includes: Errors, Warnings
     @(358.14 mm, 233.68 mm): Label 'OA2IN-'
 [isolated_pin_label]: Label connected to only one pin
     ; warning
-    @(363.22 mm, 219.71 mm): Label 'V_C'
-[isolated_pin_label]: Label connected to only one pin
-    ; warning
     @(396.24 mm, 190.50 mm): Label '+3.3V_EXT'
 
- ** ERC messages: 47  Errors 16  Warnings 31
+ ** ERC messages: 44  Errors 16  Warnings 28
 
  ** Ignored checks:
     - Global label only appears once in the schematic
