@@ -8,6 +8,8 @@ The project’s `sym-lib-table` now includes installed standard KiCad libraries 
 
 The supplied custom library contains one symbol definition: `DSPIC33CDVC256MP506-E_M9`. Inspection confirms it is a single top-level unit with 67 physical pins, not separate U9A/U9B/U9C functional units. The source schematic explicitly uses the same physical U9 for the DSC, gate-driver, and CAN transceiver functions.
 
+U9 unit-feasibility review: the supplied definition contains one top-level symbol body and one physical schematic instance with `unit 1`. It has no additional unit bodies or unit-specific pin groups that could be assigned to U9A/U9B/U9C. Partitioning it would require modifying the supplied symbol or duplicating physical pins, so a multi-unit representation is not authoritative or electrically safe under the one-physical-U9 constraint.
+
 The following still require exact pin/footprint verification before placement:
 
 - MCP8021 gate-driver functional unit
@@ -26,6 +28,8 @@ The supplied U9 definition can represent one physical U9 and has been placed onc
 ## External action required before completion
 
 The remaining work is no longer blocked on the downloaded semiconductor assets or BAS40-04. Exact Samtec TSW footprints, Würth LED asset verification, and final U9/ERC/source checks remain. Do not fabricate any still-missing assets.
+
+The manufacturer datasheet URL embedded in the supplied PESD package was checked, but Nexperia returned HTTP 403 in this environment. The integrated mappings therefore remain based on the supplied native KiCad symbols/footprints and authoritative source schematic, without unsupported datasheet claims.
 
 1. authoritative model pin/footprint documentation checks for the remaining external semiconductors/connectors; and
 2. source-derived completion of the remaining U9 external functional connections.

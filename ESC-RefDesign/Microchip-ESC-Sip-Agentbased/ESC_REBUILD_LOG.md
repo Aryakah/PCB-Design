@@ -89,6 +89,8 @@
 - ERC decreased the newly added unconnected-pin errors to zero for the integrated semiconductor parts. Current report has 68 findings, including 8 footprint-table warnings and 9 custom-library/mismatch warnings that remain documented rather than suppressed.
 - Integrated the exact installed BAS40-04 symbol and SOT-23 footprint for D9–D12. Source sheet-3 visual inspection verified pin mappings for the three phase-sense branches and V_BUS branch. Netlist now contains 132 references; ERC reports 72 findings with no new semiconductor pin-not-connected errors.
 - Repeated whole-project and installed-library searches found no exact Samtec TSW-102/103/104/105 footprint files and no Würth 150060YS75000 asset. The SIJA downloaded package contains no 3D model; PESD and PMEG6020 model paths resolve locally from their copied footprint directories.
+- Reviewed U9 multi-unit feasibility: the supplied symbol has one top-level unit/body and one embedded `unit 1` instance. No authoritative partition into U9A/U9B/U9C exists; modifying or duplicating it would violate the one-physical-U9 and no-symbol-definition-modification constraints.
+- Re-ran valid checkpoint exports after discarding a failed coordinate-alignment experiment. Netlist remains 132 references and ERC remains 72 unsuppressed findings; the alignment experiment was not retained.
 
 ## Native automation
 

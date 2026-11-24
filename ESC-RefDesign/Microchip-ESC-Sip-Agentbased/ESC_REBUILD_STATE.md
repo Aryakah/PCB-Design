@@ -8,7 +8,7 @@
 - Current sheet: All four source-sheet standard networks represented; exact model-specific assets remain blocked
 - Last completed task: Integrated BAS40-04 D9–D12 with source-verified pin mappings; the valid target now contains 132 references
 - Current task: Validate the complete semiconductor integration and reconcile the remaining ERC findings
-- Exact next task: Continue with exact Samtec TSW footprint search and LD1 asset verification; then investigate remaining ERC findings
+- Exact next task: Complete final source/netlist/BOM comparison, classify the remaining ERC findings, and retain the documented Samtec/LED blockers without fabrication
 - Completed sheets: 0 of 4
 - Remaining sheets: Sheets 1, 2, 3, 4
 - Completed validation checks:
@@ -42,6 +42,7 @@
   - Exact Samtec TSW footprints and Würth LED asset remain unavailable; generic source-connected representations are retained
   - A direct embedded-symbol experiment for generic connector variants was rejected by KiCad parsing and was discarded; the last valid checkpoint remains intact.
   - Whole-project and installed-library search found no exact TSW-102/103/104/105 Samtec assets or Wurth 150060YS75000 asset; generic existing symbols are used only where pin counts and source connectivity are independently established.
+  - U9 multi-unit feasibility review found only one supplied symbol unit/body; no authoritative U9A/U9B/U9C partition can be made without modifying the symbol or duplicating physical pins.
 - Current combined partial target has 72 ERC findings after complete semiconductor integration: 21 isolated named-net labels, 11 undriven power-input findings, 4 power-output conflicts, 18 endpoint-off-grid warnings, 8 footprint-library warnings, 1 undriven input warning, and 9 symbol-library warnings; none are suppressed.
 - Cross-sheet net comparison is recorded in `ESC_NET_CROSSCHECK.csv`. The U9 rail correction removed the GND/AVSS, VDD/AVDD, and V_BUS/PHASE_A alias collisions; CAN rails now map to source-equivalent +5V/GND nodes.
 - Diode audit: `ESC_DIODE_PIN_AUDIT.csv` records verified D22, D24, PMEG4010CEH, and BAS40-04 pin/polarity/footprint states.
