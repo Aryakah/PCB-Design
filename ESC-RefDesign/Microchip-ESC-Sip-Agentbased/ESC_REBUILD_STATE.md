@@ -86,4 +86,4 @@
   - ESC-PCB-DRC.txt
 - ESC-PCB-PARITY-DRC.txt
 - ESC_POWER_FLAG_AUDIT.csv
-- Last Git checkpoint: `48e026e` — Document PCB DRC and source comparison; schematic corrections pending checkpoint
+- Last Git checkpoint: `0fc9f17` — Correct source schematic connectivity
