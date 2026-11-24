@@ -8,7 +8,7 @@
 - Current sheet: Sheet 4 — standard passive network in progress; sheets 1–3 source mappings retained
 - Last completed task: Added missing standard capacitors C1 and C15 with source-derived IA/VDC/GND nets and generated `ESC_REFERENCE_CROSSCHECK.csv`; the valid target now contains 112 references
 - Current task: Verify sheet-4 connector/test-point-independent CAN network and authoritative PESD2CANFD27V-UX mapping
-- Exact next task: Correct the source-node mappings identified in `ESC_NET_CROSSCHECK.csv`: GND is aliased with AVSS, VDD with AVDD, and V_BUS with PHASE_A in the current target; then investigate absent CAN_VDD/CAN_VSS external nodes without adding guessed labels or blocked substitutions
+- Exact next task: Correct the source-node mappings identified in `ESC_NET_CROSSCHECK.csv` using the PDF pin evidence: V_BUS→U9 pin 13, separate AVDD/AVSS from VDD/VSS, and connect CAN_VDD/CAN_VSS at U9 pins 48/51 to the source +5V/GND nodes; do not add guessed labels or blocked substitutions
 - Completed sheets: 0 of 4
 - Remaining sheets: Sheets 1, 2, 3, 4
 - Completed validation checks:

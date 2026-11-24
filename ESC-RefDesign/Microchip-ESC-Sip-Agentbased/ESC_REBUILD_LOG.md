@@ -61,6 +61,7 @@
 - Cross-sheet reference comparison found missing but independently standard capacitors C1 and C15. Added both with source-derived nets, regenerated exports, and created `ESC_REFERENCE_CROSSCHECK.csv`; netlist now contains 112 references. Remaining missing physical references are model-specific diodes/MOSFETs, blocked connector variants, and LD1.
 - Completed the named-net crosscheck in `ESC_NET_CROSSCHECK.csv`: all source nets except GND, VDD, V_BUS, and CAN_VDD/CAN_VSS have parsed target-net representations. ERC investigation shows GND is aliased with AVSS, VDD with AVDD, and V_BUS with PHASE_A; CAN_VDD/CAN_VSS have U9 pins but no external parsed nodes. These require source-node correction; no guessed global labels were retained.
 - Tested a generic global-label repair and an embedded existing LED symbol path. Both experiments were rejected without retention: the label edit increased ERC findings/created duplicate structures, and the LED embedding was not KiCad-parseable. The schematic was restored to the valid 54-finding target.
+- Re-read authoritative PDF pages 14–17 with layout extraction. The source explicitly places V_BUS on U9 pin 13, separates AVDD/AVSS from the ordinary VDD/VSS rails, and places CAN_VDD/CAN_VSS on U9 pins 48/51 with +5V/GND external connections. This confirms the current GND/AVSS, VDD/AVDD, and V_BUS/PHASE_A collisions are target-node errors, not source aliases; correction requires pin-level target wiring review.
 
 ## Native automation
 
