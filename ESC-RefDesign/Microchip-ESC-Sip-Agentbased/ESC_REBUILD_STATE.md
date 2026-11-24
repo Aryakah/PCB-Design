@@ -6,8 +6,8 @@
 - Automation interval: every 10 minutes
 - Current phase: Phase 4 — Final electrical, source-comparison, and PCB validation
 - Current sheet: All four source-sheet standard networks represented; exact model-specific assets remain blocked
-- Last completed task: Assigned approved generic J2–J5 and LD1 footprints and snapped all 18 affected symbol endpoints to the KiCad electrical grid; the valid target remains at 132 references
-- Current task: Resolve or technically classify the remaining 37 project-context ERC findings and complete PCB/source comparison
+- Last completed task: Added source-supported external-supply PWR_FLAG markers after generic footprint/grid validation; the valid target remains at 132 references
+- Current task: Technically classify the remaining 34 project-context ERC findings and complete PCB/source comparison
 - Exact next task: Review U9 power semantics, compare all four source sheets, validate the sparse PCB, and regenerate final outputs
 - Completed sheets: 0 of 4
 - Remaining sheets: Sheets 1, 2, 3, 4
@@ -46,13 +46,14 @@
   - Historical whole-project search found no exact TSW-102/103/104/105 Samtec assets or Wurth 150060YS75000 asset; approved generic footprints are now used because the user authorized them.
   - U9 multi-unit feasibility review found only one supplied symbol unit/body; no authoritative U9A/U9B/U9C partition can be made without modifying the symbol or duplicating physical pins.
   - Generic connector/LED footprint substitutions are assigned and recorded in `ESC_FOOTPRINT_AUDIT.csv`; all 18 endpoint-off-grid findings were corrected by grid snapping.
-- In project-context ERC, the corrected target has 37 findings: 21 isolated named-net labels, 11 undriven power-input findings, 4 power-output conflicts, and 1 undriven input warning; all 18 endpoint-off-grid findings were resolved without suppressions. A standalone CLI invocation may report additional library-resolution warnings because the target schematic has no same-basename project file; those are invocation-context artifacts, not electrical findings.
+- In project-context ERC, the corrected target has 34 findings: 21 isolated named-net labels, 8 undriven power-input findings, 4 power-output conflicts, and 1 undriven input warning. All 18 endpoint-off-grid findings and 3 source-supported supply-input findings were resolved without suppressions. A standalone CLI invocation may report additional library-resolution warnings because the target schematic has no same-basename project file; those are invocation-context artifacts, not electrical findings.
 - Cross-sheet net comparison is recorded in `ESC_NET_CROSSCHECK.csv`. The U9 rail correction removed the GND/AVSS, VDD/AVDD, and V_BUS/PHASE_A alias collisions; CAN rails now map to source-equivalent +5V/GND nodes.
 - Diode audit: `ESC_DIODE_PIN_AUDIT.csv` records verified D22, D24, PMEG4010CEH, and BAS40-04 pin/polarity/footprint states.
 - `ESC_U9_RAIL_AUDIT.csv` records source-expected versus current parsed nets for U9 power/CAN pins; all audited pins now match source nets or documented source-equivalent rails.
 - `ESC_ISOLATED_LABEL_AUDIT.csv` classifies all 21 remaining isolated-label findings; none are suppressed.
 - `ESC_FOOTPRINT_AUDIT.csv` records the approved generic connector/LED footprint geometry and provisional mechanical-equivalence status.
 - `ESC_ERC_REVIEW.csv` records the technical assessment and disposition of all remaining ERC findings/items.
+- `ESC_POWER_FLAG_AUDIT.csv` records the four source-supported nonphysical supply markers used for VDC, VDD, +5V, and HVDD.
 - Files modified:
   - ESC_REBUILD_STATE.md
   - ESC_REBUILD_LOG.md
@@ -77,4 +78,5 @@
   - ESC-Reconstructed-BOM.csv
   - ESC-PCB-DRC.txt
 - ESC-PCB-PARITY-DRC.txt
-- Last Git checkpoint: pending generic-footprint and ERC-grid validation checkpoint
+- ESC_POWER_FLAG_AUDIT.csv
+- Last Git checkpoint: pending generic-footprint, ERC-grid, and source-supported power-flag checkpoint

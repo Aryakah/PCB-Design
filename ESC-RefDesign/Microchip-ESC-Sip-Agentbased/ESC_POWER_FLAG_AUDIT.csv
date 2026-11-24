@@ -1,0 +1,5 @@
+Flag,Net,Source evidence,Placed at,Disposition
+#FLG01,VDC,J1 pin 1 is the external VDC power entry and feeds HVDD through source resistor R9,265.43 260.35,Source-supported external supply marker; no physical BOM component
+#FLG02,VDD,J2 pin 2 is the external VDD supply entry,284.48 317.50,Source-supported external supply marker; no physical BOM component
+#FLG03,+5V,J4 pin 1 is the external CAN/transceiver +5V supply entry,375.92 317.50,Source-supported external supply marker; no physical BOM component
+#FLG04,HVDD,Source R9 connects VDC to the HVDD rail feeding U9/U9B power circuitry,383.54 190.50,Source-supported derived-rail marker; no physical BOM component

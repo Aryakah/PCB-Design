@@ -52,13 +52,13 @@ No reconstructed sheet is claimed complete. The source PDF has four schematic sh
 - Exact placement/footprints for blocked model-specific non-U9 components
 - Symbol pin maps for missing model-specific library entries
 - Exact manufacturer Samtec/Würth CAD bodies are not required; generic footprint substitutions are documented
-- Final ERC cleanliness (the current project-context 37 findings remain investigated but unresolved)
+- Final ERC cleanliness (the current project-context 34 findings remain investigated but unresolved)
 - PCB association/parity is limited: the existing board contains only legacy footprint U1, while the reconstructed target contains U9 and 132 references. PCB DRC reports 7 board violations, 0 unconnected items, and 1 extra-footprint parity warning.
 - Complete inter-sheet connectivity through the blocked model-specific circuitry
 - Visual comparison of a reconstructed KiCad schematic
 - Exact source-equivalent completion of blocked model-specific circuitry
 
-The empty-target ERC result is explicitly not a circuit validation result. The current project-context partial-target ERC result has 37 findings after generic footprint integration and grid correction. The former 18 endpoint-off-grid findings are resolved; U9 power semantics and remaining circuitry remain under investigation. No findings are suppressed.
+The empty-target ERC result is explicitly not a circuit validation result. The current project-context partial-target ERC result has 34 findings after generic footprint integration, grid correction, and source-supported supply flags. The former 18 endpoint-off-grid findings and three externally sourced supply-input findings are resolved; U9 power semantics and remaining circuitry remain under investigation. No findings are suppressed.
 
 ### Blocking discrepancy
 

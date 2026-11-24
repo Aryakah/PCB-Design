@@ -17390,6 +17390,158 @@
 		(uuid "912e535d-4d54-4283-8e88-903f2d1fddb7" )
 	)
 
+(symbol
+	(lib_id "power:PWR_FLAG")
+	(at 265.4300 260.3500 0)
+	(unit 1)
+	(exclude_from_sim no)
+	(in_bom no)
+	(on_board no)
+	(dnp no)
+	(uuid "e927194e-d27d-4f14-9725-1f1b8b3ca812")
+	(property "Reference" "#FLG01"
+		(at 0 1.905 0)
+		(effects (font (size 1.27 1.27)) hide)
+	)
+	(property "Value" "PWR_FLAG"
+		(at 0 3.81 0)
+		(effects (font (size 1.27 1.27)))
+	)
+	(property "Footprint" ""
+		(at 0 0 0)
+		(effects (font (size 1.27 1.27)) hide)
+	)
+	(property "Datasheet" "~"
+		(at 0 0 0)
+		(effects (font (size 1.27 1.27)) hide)
+	)
+	(pin "1"
+		(uuid "e3a7ebaf-52c6-4cda-801e-12ebe5103335")
+	)
+	(instances
+		(project "Q17ng"
+			(path "/cafff4e3-949d-4238-9c26-62c53b5e7c3a"
+				(reference "#FLG01")
+				(unit 1)
+			)
+		)
+	)
+)
+
+(symbol
+	(lib_id "power:PWR_FLAG")
+	(at 284.4800 317.5000 0)
+	(unit 1)
+	(exclude_from_sim no)
+	(in_bom no)
+	(on_board no)
+	(dnp no)
+	(uuid "9a42e58b-dcd4-47dc-bb1d-46618611ecac")
+	(property "Reference" "#FLG02"
+		(at 0 1.905 0)
+		(effects (font (size 1.27 1.27)) hide)
+	)
+	(property "Value" "PWR_FLAG"
+		(at 0 3.81 0)
+		(effects (font (size 1.27 1.27)))
+	)
+	(property "Footprint" ""
+		(at 0 0 0)
+		(effects (font (size 1.27 1.27)) hide)
+	)
+	(property "Datasheet" "~"
+		(at 0 0 0)
+		(effects (font (size 1.27 1.27)) hide)
+	)
+	(pin "1"
+		(uuid "2c32faad-f139-4a52-8c0b-b9b68216c15f")
+	)
+	(instances
+		(project "Q17ng"
+			(path "/cafff4e3-949d-4238-9c26-62c53b5e7c3a"
+				(reference "#FLG02")
+				(unit 1)
+			)
+		)
+	)
+)
+
+(symbol
+	(lib_id "power:PWR_FLAG")
+	(at 375.9200 317.5000 0)
+	(unit 1)
+	(exclude_from_sim no)
+	(in_bom no)
+	(on_board no)
+	(dnp no)
+	(uuid "41704f9e-0212-44b7-990c-6afbac051a50")
+	(property "Reference" "#FLG03"
+		(at 0 1.905 0)
+		(effects (font (size 1.27 1.27)) hide)
+	)
+	(property "Value" "PWR_FLAG"
+		(at 0 3.81 0)
+		(effects (font (size 1.27 1.27)))
+	)
+	(property "Footprint" ""
+		(at 0 0 0)
+		(effects (font (size 1.27 1.27)) hide)
+	)
+	(property "Datasheet" "~"
+		(at 0 0 0)
+		(effects (font (size 1.27 1.27)) hide)
+	)
+	(pin "1"
+		(uuid "17dfcc87-135c-4e10-92d8-67b8477fc4a0")
+	)
+	(instances
+		(project "Q17ng"
+			(path "/cafff4e3-949d-4238-9c26-62c53b5e7c3a"
+				(reference "#FLG03")
+				(unit 1)
+			)
+		)
+	)
+)
+
+(symbol
+	(lib_id "power:PWR_FLAG")
+	(at 383.5400 190.5000 0)
+	(unit 1)
+	(exclude_from_sim no)
+	(in_bom no)
+	(on_board no)
+	(dnp no)
+	(uuid "be1c11c0-1479-43bd-9a26-b47e6cbdfab2")
+	(property "Reference" "#FLG04"
+		(at 0 1.905 0)
+		(effects (font (size 1.27 1.27)) hide)
+	)
+	(property "Value" "PWR_FLAG"
+		(at 0 3.81 0)
+		(effects (font (size 1.27 1.27)))
+	)
+	(property "Footprint" ""
+		(at 0 0 0)
+		(effects (font (size 1.27 1.27)) hide)
+	)
+	(property "Datasheet" "~"
+		(at 0 0 0)
+		(effects (font (size 1.27 1.27)) hide)
+	)
+	(pin "1"
+		(uuid "724fe0d7-41e5-4215-89f6-3b89388aa44d")
+	)
+	(instances
+		(project "Q17ng"
+			(path "/cafff4e3-949d-4238-9c26-62c53b5e7c3a"
+				(reference "#FLG04")
+				(unit 1)
+			)
+		)
+	)
+)
+
 	(sheet_instances
 		(path "/" (page "1"))
 	)
