@@ -79,6 +79,7 @@
 - Embedded the installed `Device:LED` symbol for LD1, assigned the source BOM value YELLOW and verified `LED_SMD:LED_0603_1608Metric`, and connected its source LED/GND nets. Netlist now contains 117 references and ERC reports 44 findings; endpoint-off-grid warnings from the embedded LED/J1/J5 symbol geometry are not suppressed.
 - Regenerated the authoritative netlist, PDF, ERC report, reference crosscheck, and isolated-label audit after J5/LD1 integration. All source references are either represented or explicitly classified as the single-U9 functional-unit representation, mechanical label, or externally blocked D9–D17/D22/D24/Q1–Q6 assets. Current netlist has 117 unique references; ERC has 44 unsuppressed findings, including three investigated endpoint-off-grid warnings from embedded symbol geometry.
 - Final installed-library and project-parent search found no exact Samtec TSW-102-08-G-S, TSW-103-08-G-S, TSW-104-07-G-S, TSW-105-26-S-S, or Wurth 150060YS75000 assets. No fabricated exact assets were added. BOM export succeeds; the remaining exact-asset work is externally blocked while the generic, source-verified representations remain retained.
+- With all independently resolvable reconstruction and validation work complete, the recurring continuation automation was removed. Resume after the exact external assets and authoritative pin documentation in `ESC_BLOCKERS.md` are supplied.
 
 ## Native automation
 

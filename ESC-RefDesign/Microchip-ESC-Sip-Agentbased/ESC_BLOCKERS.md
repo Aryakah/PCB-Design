@@ -23,6 +23,10 @@ The following still require exact pin/footprint verification before placement:
 
 The supplied U9 definition can represent one physical U9 and has been placed once in the reconstruction. It cannot reproduce the source’s separate U9A/U9B/U9C visual unit structure without modifying or duplicating the symbol, which is prohibited. Reconstruction of all unrelated standard-component circuitry continues.
 
+## External action required before completion
+
+The remaining work cannot be completed faithfully from the current workspace. Supply the authoritative KiCad symbols/footprints and pin documentation for the exact missing assets above (or the original project library package), then rerun the final ERC, netlist, PDF, and source-comparison checks. The recurring continuation automation has been removed to avoid repeating the same blocked searches.
+
 1. authoritative model pin/footprint documentation checks for the remaining external semiconductors/connectors; and
 2. source-derived completion of the remaining U9 external functional connections.
 

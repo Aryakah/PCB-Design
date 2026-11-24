@@ -1,14 +1,14 @@
 # ESC Reconstruction State
 
-- Project status: IN PROGRESS
-- Native automation: ACTIVE
-- Automation ID: `aut_20a01cb35001hEkbFkAdvg8BfM`
+- Project status: BLOCKED — external exact assets/documentation required
+- Native automation: REMOVED after completing all independently resolvable reconstruction work
+- Automation ID: `aut_20a01cb35001hEkbFkAdvg8BfM` (removed)
 - Automation interval: every 10 minutes
-- Current phase: Phase 3 — Build schematic structure
-- Current sheet: Sheet 4 — standard passive network in progress; sheets 1–3 source mappings retained
+- Current phase: Phase 4 — Final validation blocked on external exact assets
+- Current sheet: All four source-sheet standard networks represented; exact model-specific assets remain blocked
 - Last completed task: Added parseable source-faithful J1, J3, J4, J5, and LD1 using existing installed symbols, source-derived header/LED nets, and verified standard footprints; the valid target now contains 117 references
 - Current task: Verify sheet-4 connector/test-point-independent CAN network and authoritative PESD2CANFD27V-UX mapping
-- Exact next task: Preserve the completed source/net/component comparison, record the external-asset search result, and maintain the final exported PDF/netlist/ERC artifacts while independent blockers remain documented
+- Exact next task: Obtain the authoritative exact symbols/footprints and pin documentation listed in `ESC_BLOCKERS.md`, then replace only the explicitly generic/blocker representations and rerun ERC/source comparison
 - Completed sheets: 0 of 4
 - Remaining sheets: Sheets 1, 2, 3, 4
 - Completed validation checks:
