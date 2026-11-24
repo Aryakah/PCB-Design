@@ -55,6 +55,7 @@ No reconstructed sheet is claimed complete. The source PDF has four schematic sh
 - Exact manufacturer Samtec/Würth CAD bodies are not required; generic footprint substitutions are documented
 - Final ERC cleanliness (the current project-context 34 findings remain investigated but unresolved)
 - PCB association/parity is limited: the existing board contains only legacy footprint U1, while the reconstructed target contains U9 and 132 references. PCB DRC reports 7 board violations, 0 unconnected items, and 1 extra-footprint parity warning.
+- `ESC_PCB_DRC_REVIEW.csv` classifies the malformed outline, four U1 pad-clearance violations, two U1 silkscreen violations, and the legacy U1 parity mismatch.
 - Complete inter-sheet connectivity through the blocked model-specific circuitry
 - Visual comparison of a reconstructed KiCad schematic
 - Exact source-equivalent completion of blocked model-specific circuitry

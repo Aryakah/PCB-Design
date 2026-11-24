@@ -99,6 +99,7 @@
 - Added four nonphysical PWR_FLAG markers only on source-supported supply-entry/derived rails: VDC at J1, VDD at J2, +5V at J4, and HVDD after source resistor R9. `ESC_POWER_FLAG_AUDIT.csv` records the evidence. ERC decreased from 37 to 34, resolving three undriven U9 supply-input findings without changing pin types or adding physical parts.
 - PCB DRC with schematic parity reports the same 7 board violations plus one extra-footprint parity warning for legacy board reference U1; the board is not the reconstructed target and cannot be called fabrication-ready.
 - Completed individual U9 power-input, shared-output conflict, WAKE, and isolated-label audits. Added `ESC_SOURCE_COMPARISON.md`; all four source sheets now have explicit comparison results and documented U9/generic-footprint exceptions.
+- Completed `ESC_PCB_DRC_REVIEW.csv`: all seven existing board violations and the separate legacy U1 schematic-parity warning are individually classified; no unsupported PCB edits were made.
 
 ## Native automation
 

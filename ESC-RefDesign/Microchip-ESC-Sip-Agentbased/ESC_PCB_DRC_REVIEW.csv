@@ -1,0 +1,9 @@
+Violation,Type,Affected references/geometry,Assessment,Disposition
+1,invalid_outline,PCB Edge.Cuts,Existing board has no Edge.Cuts outline; incomplete legacy board geometry,Retain; board cannot be fabrication-ready
+2,clearance,U1 pads 1 and 64,Existing U1 footprint pad clearance is 0.1561 mm versus 0.2000 mm rule,Legacy footprint geometry; do not alter without source PCB/layout authority
+3,clearance,U1 pads 16 and 17,Existing U1 footprint pad clearance is 0.1561 mm versus 0.2000 mm rule,Legacy footprint geometry; do not alter without source PCB/layout authority
+4,clearance,U1 pads 32 and 33,Existing U1 footprint pad clearance is 0.1561 mm versus 0.2000 mm rule,Legacy footprint geometry; do not alter without source PCB/layout authority
+5,clearance,U1 pads 48 and 49,Existing U1 footprint pad clearance is 0.1561 mm versus 0.2000 mm rule,Legacy footprint geometry; do not alter without source PCB/layout authority
+6,silk_overlap,U1 footprint text,Reference/value text overlap on sparse legacy footprint,Layout cleanup possible but outside source-supported reconstruction scope
+7,silk_over_copper,U1 reference field and pad 65,Reference text is clipped by solder mask/pad,Layout cleanup possible but board is not reconstructed target
+8,schematic_parity,Extra footprint U1,PCB contains legacy U1 while reconstructed schematic has physical U9 and 132 references,Intentional board/schematic mismatch; do not populate board automatically

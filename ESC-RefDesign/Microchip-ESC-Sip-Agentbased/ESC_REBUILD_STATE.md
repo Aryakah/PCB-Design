@@ -54,6 +54,7 @@
 - `ESC_FOOTPRINT_AUDIT.csv` records the approved generic connector/LED footprint geometry and provisional mechanical-equivalence status.
 - `ESC_ERC_REVIEW.csv` records the technical assessment and disposition of all remaining ERC findings/items.
 - `ESC_POWER_FLAG_AUDIT.csv` records the four source-supported nonphysical supply markers used for VDC, VDD, +5V, and HVDD.
+- `ESC_PCB_DRC_REVIEW.csv` records each of the seven board DRC violations and the separate legacy extra-footprint parity warning.
 - `ESC_U9_POWER_AUDIT.csv`, `ESC_U9_POWER_CONFLICT_AUDIT.csv`, and `ESC_WAKE_AUDIT.csv` record the individual U9 ERC investigations.
 - `ESC_SOURCE_COMPARISON.md` records the four-sheet source-to-schematic comparison and documented exceptions.
 - Files modified:

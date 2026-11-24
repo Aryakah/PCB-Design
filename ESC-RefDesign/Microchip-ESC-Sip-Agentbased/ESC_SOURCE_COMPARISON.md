@@ -28,3 +28,7 @@ Source authority: `Drone-ESC.pdf`, schematic pages 14–17.
 - J2–J5 and LD1 use approved generic footprints; electrical pin mapping is source-verified while exact manufacturer body details remain provisional.
 - `ESC_REFERENCE_CROSSCHECK.csv` contains 135 source-reference rows with no unexpected missing electrical references; U9A/U9B/U9C are intentionally represented by physical U9 and LABEL1 is mechanical/BOM-only.
 - Remaining ERC findings are individually assessed in the U9/power/WAKE and ERC review audits.
+
+## PCB comparison
+
+`Microchip-ESC-Sip-Agentbased.kicad_pcb` contains one legacy footprint, reference `U1`, and does not represent the reconstructed 132-reference target. `ESC_PCB_DRC_REVIEW.csv` records all seven board DRC violations plus the one schematic-parity extra-footprint warning. No automatic PCB population or routing was performed.
