@@ -18,8 +18,8 @@ The following status applies to the previously blocked groups:
 - SIJA72ADP-T1-GE3 MOSFET — downloaded native symbol/footprint integrated for Q1–Q6 with source gate/power mappings; verification is recorded in the audits
 - BAS40-04 dual diode — installed exact symbol/polarity and source BOM SOT-23-3 footprint verified; D9–D12 are integrated with source pin mappings
 - PMEG4010CEH.115 and PMEG6020ELRX diodes — PMEG4010CEH family and source SOD-123F mapping are verified for D15–D17; downloaded PMEG6020ELRX native symbol/footprint/model is integrated as D24
-- Specified headers — J1 XT30U-M is represented with the installed parseable 1x2 connector symbol and exact footprint; J2, J3, J4, and J5 use parseable existing generic symbols with source-derived connectivity, but the exact Samtec manufacturer footprints remain unavailable for J2–J5. J5 is represented as a source-faithful 1x2 header with +3.3V_EXT/GND.
-- LD1 exact Wurth 150060YS75000 asset remains unavailable, but the installed standard `Device:LED` symbol and verified `LED_SMD:LED_0603_1608Metric` footprint now represent the source pin count, polarity, value, and package without fabricating a symbol.
+- Specified headers — J1 XT30U-M retains its exact footprint; J2–J5 now use standard single-row vertical 2.54 mm through-hole pin-header footprints matching the source row count, pitch, construction, and pin numbering. Exact Samtec body/plating details remain provisional and are recorded in `ESC_FOOTPRINT_AUDIT.csv`.
+- LD1 — the source value `150060YS75000` is retained with the approved standard `LED_SMD:LED_0603_1608Metric` footprint. The two-pad 0603 land pattern and K/A polarity are verified; exact Würth body details and 3D model remain nonessential.
 
 ## Consequence and continued work
 
@@ -27,13 +27,13 @@ The supplied U9 definition can represent one physical U9 and has been placed onc
 
 ## External action required before completion
 
-The remaining work is no longer blocked on the downloaded semiconductor assets or BAS40-04. Exact Samtec TSW footprints, Würth LED asset verification, and final U9/ERC/source checks remain. Do not fabricate any still-missing assets.
+The remaining work is no longer blocked on the downloaded semiconductor assets, BAS40-04, Samtec CAD, or Würth CAD. Generic connector/LED substitutions are electrically integrated; exact manufacturer mechanical equivalence remains explicitly provisional where documented.
 
 The manufacturer datasheet URL embedded in the supplied PESD package was checked, but Nexperia returned HTTP 403 in this environment. The integrated mappings therefore remain based on the supplied native KiCad symbols/footprints and authoritative source schematic, without unsupported datasheet claims.
 
-1. authoritative model pin/footprint documentation checks for the remaining external connectors; and
-2. source-derived completion of the remaining U9 external functional connections.
+1. source-derived completion and review of the remaining U9 external functional connections; and
+2. final ERC, four-sheet comparison, and PCB-association validation.
 
 The cross-sheet net audit and U9 rail correction resolved the former GND/AVSS, VDD/AVDD, and V_BUS/PHASE_A collisions. CAN_VDD/CAN_VSS now use the source-equivalent +5V/GND external rails, and U9 VSS pin 26 is tied to source-equivalent GND; remaining blockers are exact model symbols/connectors and unresolved ERC investigation.
 
-No unsupported physical ICs, fabricated symbols, or guessed pin assignments are being added. Sheet 1 now has all source-visible references and source-derived U9 external labels represented, but it remains electrically unverified because KiCad reports integrated-U9 power-input/output conflicts and undriven rails until the other source sheets are reconstructed. The remaining model-specific semiconductors and connectors remain blocked pending authoritative pin/footprint verification; independent standard-component reconstruction must continue.
+No unsupported physical ICs, fabricated symbols, or guessed pin assignments are being added. Sheet 1 has all source-visible references and source-derived U9 external labels represented. Remaining ERC findings are documented in `ESC_ERC_REVIEW.csv`; they are concentrated in the supplied single-unit U9 power semantics, intentionally shared U9 return pins, source-visible isolated labels, and the undriven WAKE input. The PCB remains a sparse legacy board with only one existing footprint, so full board fabrication validation is not possible.

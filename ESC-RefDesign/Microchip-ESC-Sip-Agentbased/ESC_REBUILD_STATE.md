@@ -1,14 +1,14 @@
 # ESC Reconstruction State
 
-- Project status: IN PROGRESS — downloaded semiconductor assets integrated; remaining exact assets still open
+- Project status: IN PROGRESS — generic connector/LED footprints integrated; final electrical and PCB validation remains
 - Native automation: REMOVED after completing all independently resolvable reconstruction work
 - Automation ID: `aut_20a01cb35001hEkbFkAdvg8BfM` (removed)
 - Automation interval: every 10 minutes
-- Current phase: Phase 4 — Final validation blocked on external exact assets
+- Current phase: Phase 4 — Final electrical, source-comparison, and PCB validation
 - Current sheet: All four source-sheet standard networks represented; exact model-specific assets remain blocked
-- Last completed task: Integrated BAS40-04 D9–D12 with source-verified pin mappings; the valid target now contains 132 references
-- Current task: Validate the complete semiconductor integration and reconcile the remaining ERC findings
-- Exact next task: Complete final source/netlist/BOM comparison, classify the remaining ERC findings, and retain the documented Samtec/LED blockers without fabrication
+- Last completed task: Assigned approved generic J2–J5 and LD1 footprints and snapped all 18 affected symbol endpoints to the KiCad electrical grid; the valid target remains at 132 references
+- Current task: Resolve or technically classify the remaining 37 project-context ERC findings and complete PCB/source comparison
+- Exact next task: Review U9 power semantics, compare all four source sheets, validate the sparse PCB, and regenerate final outputs
 - Completed sheets: 0 of 4
 - Remaining sheets: Sheets 1, 2, 3, 4
 - Completed validation checks:
@@ -31,23 +31,28 @@
   - Project-relative `sym-lib-table` and `fp-lib-table` validated by successful KiCad PDF/netlist/ERC loading
   - Downloaded native symbols, footprints, and supplied 3D models integrated for PESD2CANFD27V-UX, SIJA72ADP-T1-GE3, and PMEG6020ELRX
   - D22, D24, Q1–Q6, and D15–D17 netlist mappings verified against source sheets and installed symbol pin definitions
+  - Generic J2–J5 and LD1 footprints assigned, pad geometry/model paths verified, and source values retained
+  - Final project-context ERC, netlist, BOM, schematic PDF, and PCB DRC regenerated
+  - Four-sheet reference crosscheck has no unexpected missing electrical references
 - Remaining validation checks:
-  - Exact symbol/pin/footprint audit for model-specific semiconductors and connectors
-  - Schematic placement and connectivity
+  - Final U9 power-semantic and source-context review
   - Per-sheet ERC/netlist validation
   - Visual comparison against source
-  - Final PDF export
+  - PCB parity limitations and sparse-board review
 - Current blockers:
   - Supplied U9 symbol is a single-unit symbol with all 67 physical pins; it does not support separate U9A/U9B/U9C functional units.
-  - Exact Samtec TSW footprints and Würth LED asset remain unavailable; generic source-connected representations are retained
+  - Exact Samtec/Würth CAD bodies are not used; approved generic footprints are assigned and their provisional mechanical status is recorded in `ESC_FOOTPRINT_AUDIT.csv`
   - A direct embedded-symbol experiment for generic connector variants was rejected by KiCad parsing and was discarded; the last valid checkpoint remains intact.
-  - Whole-project and installed-library search found no exact TSW-102/103/104/105 Samtec assets or Wurth 150060YS75000 asset; generic existing symbols are used only where pin counts and source connectivity are independently established.
+  - Historical whole-project search found no exact TSW-102/103/104/105 Samtec assets or Wurth 150060YS75000 asset; approved generic footprints are now used because the user authorized them.
   - U9 multi-unit feasibility review found only one supplied symbol unit/body; no authoritative U9A/U9B/U9C partition can be made without modifying the symbol or duplicating physical pins.
-- In project-context ERC, the complete semiconductor target has 55 findings: 21 isolated named-net labels, 11 undriven power-input findings, 4 power-output conflicts, 18 endpoint-off-grid warnings, and 1 undriven input warning; none are suppressed. A standalone CLI invocation reports 17 additional library-resolution warnings because the target schematic has no same-basename project file; those are invocation-context artifacts, not electrical findings.
+  - Generic connector/LED footprint substitutions are assigned and recorded in `ESC_FOOTPRINT_AUDIT.csv`; all 18 endpoint-off-grid findings were corrected by grid snapping.
+- In project-context ERC, the corrected target has 37 findings: 21 isolated named-net labels, 11 undriven power-input findings, 4 power-output conflicts, and 1 undriven input warning; all 18 endpoint-off-grid findings were resolved without suppressions. A standalone CLI invocation may report additional library-resolution warnings because the target schematic has no same-basename project file; those are invocation-context artifacts, not electrical findings.
 - Cross-sheet net comparison is recorded in `ESC_NET_CROSSCHECK.csv`. The U9 rail correction removed the GND/AVSS, VDD/AVDD, and V_BUS/PHASE_A alias collisions; CAN rails now map to source-equivalent +5V/GND nodes.
 - Diode audit: `ESC_DIODE_PIN_AUDIT.csv` records verified D22, D24, PMEG4010CEH, and BAS40-04 pin/polarity/footprint states.
 - `ESC_U9_RAIL_AUDIT.csv` records source-expected versus current parsed nets for U9 power/CAN pins; all audited pins now match source nets or documented source-equivalent rails.
 - `ESC_ISOLATED_LABEL_AUDIT.csv` classifies all 21 remaining isolated-label findings; none are suppressed.
+- `ESC_FOOTPRINT_AUDIT.csv` records the approved generic connector/LED footprint geometry and provisional mechanical-equivalence status.
+- `ESC_ERC_REVIEW.csv` records the technical assessment and disposition of all remaining ERC findings/items.
 - Files modified:
   - ESC_REBUILD_STATE.md
   - ESC_REBUILD_LOG.md
@@ -66,5 +71,10 @@
 - ESC-Reconstructed-empty.pdf
 - ESC-Reconstructed-sheet1.pdf
   - ESC-Reconstructed-sheet1.net
-- ESC_U9_PIN_AUDIT.csv
-- Last Git checkpoint: pending verified semiconductor integration checkpoint
+  - ESC_U9_PIN_AUDIT.csv
+  - ESC_FOOTPRINT_AUDIT.csv
+  - ESC_ERC_REVIEW.csv
+  - ESC-Reconstructed-BOM.csv
+  - ESC-PCB-DRC.txt
+- ESC-PCB-PARITY-DRC.txt
+- Last Git checkpoint: pending generic-footprint and ERC-grid validation checkpoint

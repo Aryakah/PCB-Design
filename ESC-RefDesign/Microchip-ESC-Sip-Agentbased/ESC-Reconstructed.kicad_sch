@@ -14475,7 +14475,7 @@
 				)
 			)
 		)
-		(property "Value" "HDR-2.54 Male 1x5"
+		(property "Value" "TSW-105-26-S-S"
 			(at 279.4000 311.1500 0)
 			(effects
 				(font
@@ -14483,7 +14483,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Connector_PinHeader_2.54mm:PinHeader_1x05_P2.54mm_Vertical"
 			(at 279.4000 320.0400 0)
 			(effects
 				(font
@@ -14868,7 +14868,7 @@
 
 (symbol
 		(lib_id "Connector_Generic:Conn_01x02")
-		(at 259.9200 260.0000 180)
+		(at 260.3500 260.3500 180)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -14935,13 +14935,13 @@
 		)
 	)
 	(label "VDC"
-		(at 265.0000 260.0000 0)
+		(at 265.4300 260.3500 0)
 		(fields_autoplaced yes)
 		(effects (font (size 1.27 1.27)) (justify left bottom))
 		(uuid "c5d457a4-cc7f-4dd9-b1e6-fb350cd3d560" )
 	)
 	(label "GND"
-		(at 265.0000 257.4600 0)
+		(at 265.4300 257.8100 0)
 		(fields_autoplaced yes)
 		(effects (font (size 1.27 1.27)) (justify left bottom))
 		(uuid "d59676e8-69df-404d-834f-9816c8947b5e" )
@@ -14966,7 +14966,7 @@
 				)
 			)
 		)
-		(property "Value" "HDR-2.54 Male 1x3"
+		(property "Value" "TSW-103-08-G-S"
 			(at 320.0400 311.1500 0)
 			(effects
 				(font
@@ -14974,7 +14974,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Connector_PinHeader_2.54mm:PinHeader_1x03_P2.54mm_Vertical"
 			(at 320.0400 320.0400 0)
 			(effects
 				(font
@@ -15037,7 +15037,7 @@
 				)
 			)
 		)
-		(property "Value" "HDR-2.54 Male 1x4"
+		(property "Value" "TSW-104-07-G-S"
 			(at 370.8400 311.1500 0)
 			(effects
 				(font
@@ -15045,7 +15045,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Connector_PinHeader_2.54mm:PinHeader_1x04_P2.54mm_Vertical"
 			(at 370.8400 320.0400 0)
 			(effects
 				(font
@@ -15141,7 +15141,7 @@
 
 (symbol
 		(lib_id "Device:LED")
-		(at 240.0000 320.0400 90)
+		(at 240.0300 320.0400 90)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -15157,7 +15157,7 @@
 				(justify right)
 			)
 		)
-		(property "Value" "YELLOW"
+		(property "Value" "150060YS75000"
 			(at 242.9211 321.3798 90)
 			(effects
 				(font
@@ -15238,13 +15238,13 @@
 	
 	
 	(label "LED"
-		(at 240.0000 316.2300 0)
+		(at 240.0300 316.2300 0)
 		(fields_autoplaced yes)
 		(effects (font (size 1.27 1.27)) (justify left bottom))
 		(uuid "54c252b7-1f52-45cf-8d4f-47e4d529a2ff" )
 	)
 	(label "GND"
-		(at 240.0000 323.8500 0)
+		(at 240.0300 323.8500 0)
 		(fields_autoplaced yes)
 		(effects (font (size 1.27 1.27)) (justify left bottom))
 		(uuid "0188f2eb-24b9-4856-9894-0e9082afcd8d" )
@@ -15252,7 +15252,7 @@
 
 (symbol
 		(lib_id "Connector_Generic:Conn_01x02")
-		(at 220.0000 320.0000 180)
+		(at 219.7100 320.0400 180)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -15268,7 +15268,7 @@
 				)
 			)
 		)
-		(property "Value" "HDR-2.54 Male 1x2"
+		(property "Value" "TSW-102-08-G-S"
 			(at 220.0000 313.6500 0)
 			(effects
 				(font
@@ -15276,7 +15276,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical"
 			(at 220.0800 320.0000 0)
 			(effects
 				(font
@@ -15318,13 +15318,13 @@
 			)
 		)
 	)	(label "+3.3V_EXT"
-		(at 225.0800 320.0000 0)
+		(at 224.7900 320.0400 0)
 		(fields_autoplaced yes)
 		(effects (font (size 1.27 1.27)) (justify left bottom))
 		(uuid "cd9aebd5-9922-4a0b-ba7c-8dfe0baa8557" )
 	)
 	(label "GND"
-		(at 225.0800 317.4600 0)
+		(at 224.7900 317.5000 0)
 		(fields_autoplaced yes)
 		(effects (font (size 1.27 1.27)) (justify left bottom))
 		(uuid "6d9fffea-2682-4fef-8b06-975b390bfc69" )
@@ -15332,7 +15332,7 @@
 
 (symbol
 		(lib_id "PESD2CANFD27V-UX:PESD2CANFD27V-UX")
-		(at 430.0000 100.0000 0)
+		(at 429.2600 99.0600 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -15430,21 +15430,21 @@
 		)
 	)
 	(label "CANH"
-		(at 430.0000 100.0000 0)
+		(at 429.2600 99.0600 0)
 		(fields_autoplaced yes)
 		(effects (font (size 1.27 1.27)) (justify left bottom))
 		(uuid "83e4780e-de6f-4eec-96ca-1bc9061dd891" )
 	)
 
 	(label "CANL"
-		(at 430.0000 102.5400 0)
+		(at 429.2600 101.6000 0)
 		(fields_autoplaced yes)
 		(effects (font (size 1.27 1.27)) (justify left bottom))
 		(uuid "aa0af8ec-c1e9-4c80-a3b5-3eccc8576875" )
 	)
 
 	(label "GND"
-		(at 452.8600 100.0000 0)
+		(at 452.1200 99.0600 0)
 		(fields_autoplaced yes)
 		(effects (font (size 1.27 1.27)) (justify left bottom))
 		(uuid "104c83ed-89c0-4f23-b3a7-29b0e766d87a" )
@@ -15452,7 +15452,7 @@
 
 (symbol
 		(lib_id "PMEG6020ELRX:PMEG6020ELRX")
-		(at 400.0000 160.0000 0)
+		(at 398.7800 160.0200 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -15547,14 +15547,14 @@
 		)
 	)
 	(label "VREG"
-		(at 402.5400 160.0000 0)
+		(at 401.3200 160.0200 0)
 		(fields_autoplaced yes)
 		(effects (font (size 1.27 1.27)) (justify left bottom))
 		(uuid "d1a18959-f77b-42bc-b057-f1f996fc40ed" )
 	)
 
 	(label "GND"
-		(at 417.7800 160.0000 0)
+		(at 416.5600 160.0200 0)
 		(fields_autoplaced yes)
 		(effects (font (size 1.27 1.27)) (justify left bottom))
 		(uuid "b98dd9a5-7d30-49db-9493-04ac1cccf5f0" )
@@ -15562,7 +15562,7 @@
 
 (symbol
 		(lib_id "Diode:PMEG40T10ER")
-		(at 410.0000 180.0000 0)
+		(at 408.9400 180.3400 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -15657,14 +15657,14 @@
 		)
 	)
 	(label "VBOOT"
-		(at 406.1900 180.0000 0)
+		(at 405.1300 180.3400 0)
 		(fields_autoplaced yes)
 		(effects (font (size 1.27 1.27)) (justify left bottom))
 		(uuid "87801c77-d6d4-44a1-abb0-3b78deea9da1" )
 	)
 
 	(label "VBA"
-		(at 413.8100 180.0000 0)
+		(at 412.7500 180.3400 0)
 		(fields_autoplaced yes)
 		(effects (font (size 1.27 1.27)) (justify left bottom))
 		(uuid "77f1588f-4c47-4ce3-bdc4-af5fa1869aa3" )
@@ -15672,7 +15672,7 @@
 
 (symbol
 		(lib_id "Diode:PMEG40T10ER")
-		(at 430.0000 180.0000 0)
+		(at 429.2600 180.3400 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -15767,14 +15767,14 @@
 		)
 	)
 	(label "VBOOT"
-		(at 426.1900 180.0000 0)
+		(at 425.4500 180.3400 0)
 		(fields_autoplaced yes)
 		(effects (font (size 1.27 1.27)) (justify left bottom))
 		(uuid "b8bbff16-7e62-40be-b00d-c9fc21c0530d" )
 	)
 
 	(label "VBB"
-		(at 433.8100 180.0000 0)
+		(at 433.0700 180.3400 0)
 		(fields_autoplaced yes)
 		(effects (font (size 1.27 1.27)) (justify left bottom))
 		(uuid "b054c9cf-cf51-426d-b990-05ba4bce2b6a" )
@@ -15782,7 +15782,7 @@
 
 (symbol
 		(lib_id "Diode:PMEG40T10ER")
-		(at 450.0000 180.0000 0)
+		(at 449.5800 180.3400 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -15877,14 +15877,14 @@
 		)
 	)
 	(label "VBOOT"
-		(at 446.1900 180.0000 0)
+		(at 445.7700 180.3400 0)
 		(fields_autoplaced yes)
 		(effects (font (size 1.27 1.27)) (justify left bottom))
 		(uuid "d6f7d8cc-2592-464c-965b-4dafd1186c0b" )
 	)
 
 	(label "VBC"
-		(at 453.8100 180.0000 0)
+		(at 453.3900 180.3400 0)
 		(fields_autoplaced yes)
 		(effects (font (size 1.27 1.27)) (justify left bottom))
 		(uuid "f92592ed-67f0-4388-8572-37f0a66d36ed" )
@@ -15892,7 +15892,7 @@
 
 (symbol
 		(lib_id "SIJA72ADP-T1-GE3:SIJA72ADP-T1-GE3")
-		(at 470.0000 180.0000 0)
+		(at 469.9000 180.3400 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -16005,56 +16005,56 @@
 		)
 	)
 	(label "PHASE_A"
-		(at 470.0000 180.0000 0)
+		(at 469.9000 180.3400 0)
 		(fields_autoplaced yes)
 		(effects (font (size 1.27 1.27)) (justify left bottom))
 		(uuid "4a9ce9f8-5723-4143-8298-34c1b5d31125" )
 	)
 
 	(label "PHASE_A"
-		(at 470.0000 182.5400 0)
+		(at 469.9000 182.8800 0)
 		(fields_autoplaced yes)
 		(effects (font (size 1.27 1.27)) (justify left bottom))
 		(uuid "41d818e5-7c21-4795-bb64-84a3fc0b5455" )
 	)
 
 	(label "PHASE_A"
-		(at 470.0000 185.0800 0)
+		(at 469.9000 185.4200 0)
 		(fields_autoplaced yes)
 		(effects (font (size 1.27 1.27)) (justify left bottom))
 		(uuid "3154ac00-7624-47dc-9f95-c1a6efeb72be" )
 	)
 
 	(label "HS_GATE_A"
-		(at 470.0000 187.6200 0)
+		(at 469.9000 187.9600 0)
 		(fields_autoplaced yes)
 		(effects (font (size 1.27 1.27)) (justify left bottom))
 		(uuid "bc0e612c-0e84-492a-9681-2b1cfd611de9" )
 	)
 
 	(label "VDC"
-		(at 495.4000 180.0000 0)
+		(at 495.3000 180.3400 0)
 		(fields_autoplaced yes)
 		(effects (font (size 1.27 1.27)) (justify left bottom))
 		(uuid "9db0fa21-a6a0-4c94-a833-a7a7911ecdcb" )
 	)
 
 	(label "VDC"
-		(at 495.4000 182.5400 0)
+		(at 495.3000 182.8800 0)
 		(fields_autoplaced yes)
 		(effects (font (size 1.27 1.27)) (justify left bottom))
 		(uuid "1f016848-5da5-411b-be5d-ca342dc87f50" )
 	)
 
 	(label "VDC"
-		(at 495.4000 185.0800 0)
+		(at 495.3000 185.4200 0)
 		(fields_autoplaced yes)
 		(effects (font (size 1.27 1.27)) (justify left bottom))
 		(uuid "cbf4353e-423a-4155-a4cb-3a3eb804a92f" )
 	)
 
 	(label "VDC"
-		(at 495.4000 187.6200 0)
+		(at 495.3000 187.9600 0)
 		(fields_autoplaced yes)
 		(effects (font (size 1.27 1.27)) (justify left bottom))
 		(uuid "ebc7c159-c505-4527-a703-9f462329f7ba" )
@@ -16062,7 +16062,7 @@
 
 (symbol
 		(lib_id "SIJA72ADP-T1-GE3:SIJA72ADP-T1-GE3")
-		(at 470.0000 220.0000 0)
+		(at 469.9000 219.7100 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -16175,56 +16175,56 @@
 		)
 	)
 	(label "GND"
-		(at 470.0000 220.0000 0)
+		(at 469.9000 219.7100 0)
 		(fields_autoplaced yes)
 		(effects (font (size 1.27 1.27)) (justify left bottom))
 		(uuid "8de2dd20-0961-4035-bb10-2cdf2741a205" )
 	)
 
 	(label "GND"
-		(at 470.0000 222.5400 0)
+		(at 469.9000 222.2500 0)
 		(fields_autoplaced yes)
 		(effects (font (size 1.27 1.27)) (justify left bottom))
 		(uuid "ac0de97d-d009-4bfb-af4e-8a7c6f0431d9" )
 	)
 
 	(label "GND"
-		(at 470.0000 225.0800 0)
+		(at 469.9000 224.7900 0)
 		(fields_autoplaced yes)
 		(effects (font (size 1.27 1.27)) (justify left bottom))
 		(uuid "916ceb01-61ab-4336-a2b4-f12b68b32e2b" )
 	)
 
 	(label "LS_GATE_A"
-		(at 470.0000 227.6200 0)
+		(at 469.9000 227.3300 0)
 		(fields_autoplaced yes)
 		(effects (font (size 1.27 1.27)) (justify left bottom))
 		(uuid "90b96936-9ec2-4034-b331-65ebae08e9a0" )
 	)
 
 	(label "PHASE_A"
-		(at 495.4000 220.0000 0)
+		(at 495.3000 219.7100 0)
 		(fields_autoplaced yes)
 		(effects (font (size 1.27 1.27)) (justify left bottom))
 		(uuid "982e4952-0c79-4fb0-8251-61a5f673afa3" )
 	)
 
 	(label "PHASE_A"
-		(at 495.4000 222.5400 0)
+		(at 495.3000 222.2500 0)
 		(fields_autoplaced yes)
 		(effects (font (size 1.27 1.27)) (justify left bottom))
 		(uuid "6cd367b1-dbe1-40db-8201-05bcc875c518" )
 	)
 
 	(label "PHASE_A"
-		(at 495.4000 225.0800 0)
+		(at 495.3000 224.7900 0)
 		(fields_autoplaced yes)
 		(effects (font (size 1.27 1.27)) (justify left bottom))
 		(uuid "24cb6ca7-f3c0-4b32-9c34-77f2c80dae36" )
 	)
 
 	(label "PHASE_A"
-		(at 495.4000 227.6200 0)
+		(at 495.3000 227.3300 0)
 		(fields_autoplaced yes)
 		(effects (font (size 1.27 1.27)) (justify left bottom))
 		(uuid "efc8cdc9-56b5-4b45-b0de-15abdfb6abc2" )
@@ -16232,7 +16232,7 @@
 
 (symbol
 		(lib_id "SIJA72ADP-T1-GE3:SIJA72ADP-T1-GE3")
-		(at 510.0000 180.0000 0)
+		(at 510.5400 180.3400 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -16345,56 +16345,56 @@
 		)
 	)
 	(label "PHASE_B"
-		(at 510.0000 180.0000 0)
+		(at 510.5400 180.3400 0)
 		(fields_autoplaced yes)
 		(effects (font (size 1.27 1.27)) (justify left bottom))
 		(uuid "c622dff2-f3b8-4954-909a-89c4a5fe951a" )
 	)
 
 	(label "PHASE_B"
-		(at 510.0000 182.5400 0)
+		(at 510.5400 182.8800 0)
 		(fields_autoplaced yes)
 		(effects (font (size 1.27 1.27)) (justify left bottom))
 		(uuid "4074b84f-534a-4e53-9367-f1ef738659f1" )
 	)
 
 	(label "PHASE_B"
-		(at 510.0000 185.0800 0)
+		(at 510.5400 185.4200 0)
 		(fields_autoplaced yes)
 		(effects (font (size 1.27 1.27)) (justify left bottom))
 		(uuid "5591d2e3-8b9f-4eef-815c-ced6f080f03d" )
 	)
 
 	(label "HS_GATE_B"
-		(at 510.0000 187.6200 0)
+		(at 510.5400 187.9600 0)
 		(fields_autoplaced yes)
 		(effects (font (size 1.27 1.27)) (justify left bottom))
 		(uuid "5ef3da83-f66c-4a69-923f-1c1b650bb28a" )
 	)
 
 	(label "VDC"
-		(at 535.4000 180.0000 0)
+		(at 535.9400 180.3400 0)
 		(fields_autoplaced yes)
 		(effects (font (size 1.27 1.27)) (justify left bottom))
 		(uuid "e5148c9d-9a81-4b29-86c9-52098e877b45" )
 	)
 
 	(label "VDC"
-		(at 535.4000 182.5400 0)
+		(at 535.9400 182.8800 0)
 		(fields_autoplaced yes)
 		(effects (font (size 1.27 1.27)) (justify left bottom))
 		(uuid "cec635a3-1235-4574-9b14-0a5570be5177" )
 	)
 
 	(label "VDC"
-		(at 535.4000 185.0800 0)
+		(at 535.9400 185.4200 0)
 		(fields_autoplaced yes)
 		(effects (font (size 1.27 1.27)) (justify left bottom))
 		(uuid "819ed0dc-2347-478f-b980-71b588dfc9de" )
 	)
 
 	(label "VDC"
-		(at 535.4000 187.6200 0)
+		(at 535.9400 187.9600 0)
 		(fields_autoplaced yes)
 		(effects (font (size 1.27 1.27)) (justify left bottom))
 		(uuid "df04a7af-72e4-4139-9408-f5d185bde7f1" )
@@ -16402,7 +16402,7 @@
 
 (symbol
 		(lib_id "SIJA72ADP-T1-GE3:SIJA72ADP-T1-GE3")
-		(at 510.0000 220.0000 0)
+		(at 510.5400 219.7100 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -16515,56 +16515,56 @@
 		)
 	)
 	(label "GND"
-		(at 510.0000 220.0000 0)
+		(at 510.5400 219.7100 0)
 		(fields_autoplaced yes)
 		(effects (font (size 1.27 1.27)) (justify left bottom))
 		(uuid "206e72d1-4420-443c-8567-cfb7d0151f2b" )
 	)
 
 	(label "GND"
-		(at 510.0000 222.5400 0)
+		(at 510.5400 222.2500 0)
 		(fields_autoplaced yes)
 		(effects (font (size 1.27 1.27)) (justify left bottom))
 		(uuid "56f152c0-9981-4939-a70c-4200ba6823aa" )
 	)
 
 	(label "GND"
-		(at 510.0000 225.0800 0)
+		(at 510.5400 224.7900 0)
 		(fields_autoplaced yes)
 		(effects (font (size 1.27 1.27)) (justify left bottom))
 		(uuid "6bd3ca64-750c-41a2-9ba9-24749c163be6" )
 	)
 
 	(label "LS_GATE_B"
-		(at 510.0000 227.6200 0)
+		(at 510.5400 227.3300 0)
 		(fields_autoplaced yes)
 		(effects (font (size 1.27 1.27)) (justify left bottom))
 		(uuid "f0939827-f563-4018-9061-649c1658dc05" )
 	)
 
 	(label "PHASE_B"
-		(at 535.4000 220.0000 0)
+		(at 535.9400 219.7100 0)
 		(fields_autoplaced yes)
 		(effects (font (size 1.27 1.27)) (justify left bottom))
 		(uuid "0efd335d-e3e5-40a5-8614-73310e13cd99" )
 	)
 
 	(label "PHASE_B"
-		(at 535.4000 222.5400 0)
+		(at 535.9400 222.2500 0)
 		(fields_autoplaced yes)
 		(effects (font (size 1.27 1.27)) (justify left bottom))
 		(uuid "f6754d40-5cf4-4af0-8e40-f98df397840f" )
 	)
 
 	(label "PHASE_B"
-		(at 535.4000 225.0800 0)
+		(at 535.9400 224.7900 0)
 		(fields_autoplaced yes)
 		(effects (font (size 1.27 1.27)) (justify left bottom))
 		(uuid "379bb9f3-dbaa-4a4c-9a1a-ce933ec5bc2b" )
 	)
 
 	(label "PHASE_B"
-		(at 535.4000 227.6200 0)
+		(at 535.9400 227.3300 0)
 		(fields_autoplaced yes)
 		(effects (font (size 1.27 1.27)) (justify left bottom))
 		(uuid "307d369e-0350-4398-a178-9162bd4268d7" )
@@ -16572,7 +16572,7 @@
 
 (symbol
 		(lib_id "SIJA72ADP-T1-GE3:SIJA72ADP-T1-GE3")
-		(at 550.0000 180.0000 0)
+		(at 549.9100 180.3400 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -16685,56 +16685,56 @@
 		)
 	)
 	(label "PHASE_C"
-		(at 550.0000 180.0000 0)
+		(at 549.9100 180.3400 0)
 		(fields_autoplaced yes)
 		(effects (font (size 1.27 1.27)) (justify left bottom))
 		(uuid "789c331b-e813-4a89-9e82-2ab1b5e37c8c" )
 	)
 
 	(label "PHASE_C"
-		(at 550.0000 182.5400 0)
+		(at 549.9100 182.8800 0)
 		(fields_autoplaced yes)
 		(effects (font (size 1.27 1.27)) (justify left bottom))
 		(uuid "58b8426f-270f-47d6-8ac0-bad0a11f0853" )
 	)
 
 	(label "PHASE_C"
-		(at 550.0000 185.0800 0)
+		(at 549.9100 185.4200 0)
 		(fields_autoplaced yes)
 		(effects (font (size 1.27 1.27)) (justify left bottom))
 		(uuid "600697ee-187a-453f-b757-1ef6e0f0259f" )
 	)
 
 	(label "HS_GATE_C"
-		(at 550.0000 187.6200 0)
+		(at 549.9100 187.9600 0)
 		(fields_autoplaced yes)
 		(effects (font (size 1.27 1.27)) (justify left bottom))
 		(uuid "bc63e82d-0176-416c-8a40-63797f54bc6d" )
 	)
 
 	(label "VDC"
-		(at 575.4000 180.0000 0)
+		(at 575.3100 180.3400 0)
 		(fields_autoplaced yes)
 		(effects (font (size 1.27 1.27)) (justify left bottom))
 		(uuid "c6cc5d69-1b8a-450e-ae19-de85311525c2" )
 	)
 
 	(label "VDC"
-		(at 575.4000 182.5400 0)
+		(at 575.3100 182.8800 0)
 		(fields_autoplaced yes)
 		(effects (font (size 1.27 1.27)) (justify left bottom))
 		(uuid "592d28d3-5f4d-4d99-b274-15991991e01c" )
 	)
 
 	(label "VDC"
-		(at 575.4000 185.0800 0)
+		(at 575.3100 185.4200 0)
 		(fields_autoplaced yes)
 		(effects (font (size 1.27 1.27)) (justify left bottom))
 		(uuid "e028fdcf-fa1a-4ef4-986b-907ad2e2ea2d" )
 	)
 
 	(label "VDC"
-		(at 575.4000 187.6200 0)
+		(at 575.3100 187.9600 0)
 		(fields_autoplaced yes)
 		(effects (font (size 1.27 1.27)) (justify left bottom))
 		(uuid "5a55ee8f-34d4-49cc-9db8-7ec0726b1811" )
@@ -16742,7 +16742,7 @@
 
 (symbol
 		(lib_id "SIJA72ADP-T1-GE3:SIJA72ADP-T1-GE3")
-		(at 550.0000 220.0000 0)
+		(at 549.9100 219.7100 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -16855,56 +16855,56 @@
 		)
 	)
 	(label "GND"
-		(at 550.0000 220.0000 0)
+		(at 549.9100 219.7100 0)
 		(fields_autoplaced yes)
 		(effects (font (size 1.27 1.27)) (justify left bottom))
 		(uuid "78dc97a2-f45d-4259-a475-663ca2dd8978" )
 	)
 
 	(label "GND"
-		(at 550.0000 222.5400 0)
+		(at 549.9100 222.2500 0)
 		(fields_autoplaced yes)
 		(effects (font (size 1.27 1.27)) (justify left bottom))
 		(uuid "79af0b5b-6246-4db4-86cb-2edcf498bb0a" )
 	)
 
 	(label "GND"
-		(at 550.0000 225.0800 0)
+		(at 549.9100 224.7900 0)
 		(fields_autoplaced yes)
 		(effects (font (size 1.27 1.27)) (justify left bottom))
 		(uuid "1564842f-c895-4a29-bb78-23d64bec6032" )
 	)
 
 	(label "LS_GATE_C"
-		(at 550.0000 227.6200 0)
+		(at 549.9100 227.3300 0)
 		(fields_autoplaced yes)
 		(effects (font (size 1.27 1.27)) (justify left bottom))
 		(uuid "2661a5bb-734c-4948-b06d-a0e85a54112e" )
 	)
 
 	(label "PHASE_C"
-		(at 575.4000 220.0000 0)
+		(at 575.3100 219.7100 0)
 		(fields_autoplaced yes)
 		(effects (font (size 1.27 1.27)) (justify left bottom))
 		(uuid "c091b61e-11a0-40c5-890f-eae7f2eff000" )
 	)
 
 	(label "PHASE_C"
-		(at 575.4000 222.5400 0)
+		(at 575.3100 222.2500 0)
 		(fields_autoplaced yes)
 		(effects (font (size 1.27 1.27)) (justify left bottom))
 		(uuid "a238c1de-42c7-43d1-8cad-53e9bfe721f8" )
 	)
 
 	(label "PHASE_C"
-		(at 575.4000 225.0800 0)
+		(at 575.3100 224.7900 0)
 		(fields_autoplaced yes)
 		(effects (font (size 1.27 1.27)) (justify left bottom))
 		(uuid "b4ccca79-083d-4c63-acf4-8ae5148faf1d" )
 	)
 
 	(label "PHASE_C"
-		(at 575.4000 227.6200 0)
+		(at 575.3100 227.3300 0)
 		(fields_autoplaced yes)
 		(effects (font (size 1.27 1.27)) (justify left bottom))
 		(uuid "6ae54f63-4a9c-43f2-8f44-c4dfc0393b44" )
@@ -16912,7 +16912,7 @@
 
 (symbol
 		(lib_id "Diode:BAS40-04")
-		(at 350.0000 140.0000 0)
+		(at 350.5200 139.7000 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -17010,21 +17010,21 @@
 		)
 	)
 	(label "GND"
-		(at 342.3800 137.4600 0)
+		(at 342.9000 137.1600 0)
 		(fields_autoplaced yes)
 		(effects (font (size 1.27 1.27)) (justify left bottom))
 		(uuid "98327874-b211-4e64-9839-ac99f206b544" )
 	)
 
 	(label "VDD"
-		(at 357.6200 137.4600 0)
+		(at 358.1400 137.1600 0)
 		(fields_autoplaced yes)
 		(effects (font (size 1.27 1.27)) (justify left bottom))
 		(uuid "42092525-aa99-497f-9c07-c4413f4827c6" )
 	)
 
 	(label "PHASE_A"
-		(at 350.0000 142.5400 0)
+		(at 350.5200 142.2400 0)
 		(fields_autoplaced yes)
 		(effects (font (size 1.27 1.27)) (justify left bottom))
 		(uuid "2510cddd-939c-4a0e-8871-b9851af37497" )
@@ -17032,7 +17032,7 @@
 
 (symbol
 		(lib_id "Diode:BAS40-04")
-		(at 380.0000 140.0000 0)
+		(at 379.7300 139.7000 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -17130,21 +17130,21 @@
 		)
 	)
 	(label "GND"
-		(at 372.3800 137.4600 0)
+		(at 372.1100 137.1600 0)
 		(fields_autoplaced yes)
 		(effects (font (size 1.27 1.27)) (justify left bottom))
 		(uuid "68e5236e-8426-403c-a51e-778c1402546e" )
 	)
 
 	(label "VDD"
-		(at 387.6200 137.4600 0)
+		(at 387.3500 137.1600 0)
 		(fields_autoplaced yes)
 		(effects (font (size 1.27 1.27)) (justify left bottom))
 		(uuid "e2e8f48a-0776-494f-adef-ba742ac258fb" )
 	)
 
 	(label "PHASE_B"
-		(at 380.0000 142.5400 0)
+		(at 379.7300 142.2400 0)
 		(fields_autoplaced yes)
 		(effects (font (size 1.27 1.27)) (justify left bottom))
 		(uuid "7b804f13-053f-451e-b68d-8b955ca528b1" )
@@ -17152,7 +17152,7 @@
 
 (symbol
 		(lib_id "Diode:BAS40-04")
-		(at 410.0000 140.0000 0)
+		(at 410.2100 139.7000 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -17250,21 +17250,21 @@
 		)
 	)
 	(label "GND"
-		(at 402.3800 137.4600 0)
+		(at 402.5900 137.1600 0)
 		(fields_autoplaced yes)
 		(effects (font (size 1.27 1.27)) (justify left bottom))
 		(uuid "b34a06df-3b02-40ce-84b0-db09f65a977e" )
 	)
 
 	(label "VDD"
-		(at 417.6200 137.4600 0)
+		(at 417.8300 137.1600 0)
 		(fields_autoplaced yes)
 		(effects (font (size 1.27 1.27)) (justify left bottom))
 		(uuid "a1b61718-122c-4d38-b5a3-df5f1185eeaf" )
 	)
 
 	(label "PHASE_C"
-		(at 410.0000 142.5400 0)
+		(at 410.2100 142.2400 0)
 		(fields_autoplaced yes)
 		(effects (font (size 1.27 1.27)) (justify left bottom))
 		(uuid "d7a22e60-9e8b-4fe9-a8f7-111fc33477a6" )
@@ -17272,7 +17272,7 @@
 
 (symbol
 		(lib_id "Diode:BAS40-04")
-		(at 440.0000 140.0000 0)
+		(at 440.6900 139.7000 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -17370,21 +17370,21 @@
 		)
 	)
 	(label "GND"
-		(at 432.3800 137.4600 0)
+		(at 433.0700 137.1600 0)
 		(fields_autoplaced yes)
 		(effects (font (size 1.27 1.27)) (justify left bottom))
 		(uuid "d1c027ed-45aa-48fc-ae1f-d204b7c6f8c5" )
 	)
 
 	(label "VDD"
-		(at 447.6200 137.4600 0)
+		(at 448.3100 137.1600 0)
 		(fields_autoplaced yes)
 		(effects (font (size 1.27 1.27)) (justify left bottom))
 		(uuid "1a0e9a9d-603a-430d-bbbd-e7adeb3fb3fe" )
 	)
 
 	(label "V_BUS"
-		(at 440.0000 142.5400 0)
+		(at 440.6900 142.2400 0)
 		(fields_autoplaced yes)
 		(effects (font (size 1.27 1.27)) (justify left bottom))
 		(uuid "912e535d-4d54-4283-8e88-903f2d1fddb7" )

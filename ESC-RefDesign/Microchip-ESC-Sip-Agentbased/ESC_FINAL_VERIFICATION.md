@@ -43,20 +43,23 @@ No reconstructed sheet is claimed complete. The source PDF has four schematic sh
 - Corrected J2 against the authoritative user-guide pin table; the current netlist verifies `J2.1=AD_PWM_IN1`, `J2.2=VDD`, `J2.3=GND`, `J2.4=AD_PWM_IN2`, and `J2.5=UART_PWM`.
 - Integrated downloaded PESD2CANFD27V-UX, SIJA72ADP-T1-GE3, and PMEG6020ELRX native KiCad assets. D22, Q1–Q6, and D24 are present with source-derived connectivity; D15–D17 are also represented using the verified PMEG4010CEH family symbol.
 - Integrated BAS40-04 D9–D12 using the exact installed symbol and SOT-23 footprint. Source sheet-3 mappings are verified: D9–D11 pin 1=GND, pin 2=VDD, pin 3=PHASE_A/B/C; D12 pin 1=GND, pin 2=VDD, pin 3=V_BUS.
+- Assigned generic standard vertical 2.54 mm through-hole footprints to J2–J5 and the standard 0603 LED footprint to LD1. Source pin mappings and MPN values are preserved; geometry and provisional-equivalence evidence are recorded in `ESC_FOOTPRINT_AUDIT.csv`.
+- Corrected all 18 off-grid endpoint warnings by snapping affected symbol origins and named-label endpoints to the KiCad 50-mil electrical grid. Project-context ERC now reports 37 findings with no pin-not-connected or dangling-label findings.
 - Remaining isolated-label findings are individually classified in `ESC_ISOLATED_LABEL_AUDIT.csv`; no ERC suppression or waiver was added.
 
 ### Not verified
 
 - Exact placement/footprints for blocked model-specific non-U9 components
 - Symbol pin maps for missing model-specific library entries
-- Exact Samtec TSW footprints and Würth LED asset
-- Final ERC cleanliness (the current project-context 55 findings remain investigated but unresolved)
+- Exact manufacturer Samtec/Würth CAD bodies are not required; generic footprint substitutions are documented
+- Final ERC cleanliness (the current project-context 37 findings remain investigated but unresolved)
+- PCB association/parity is limited: the existing board contains only legacy footprint U1, while the reconstructed target contains U9 and 132 references. PCB DRC reports 7 board violations, 0 unconnected items, and 1 extra-footprint parity warning.
 - Complete inter-sheet connectivity through the blocked model-specific circuitry
 - Visual comparison of a reconstructed KiCad schematic
 - Exact source-equivalent completion of blocked model-specific circuitry
 
-The empty-target ERC result is explicitly not a circuit validation result. The current project-context partial-target ERC result has 55 findings after complete semiconductor integration and is not yet clean because integrated-U9 power semantics and remaining circuitry are under investigation. A standalone CLI run adds 17 library-resolution warnings solely because `ESC-Reconstructed.kicad_sch` has no same-basename `.kicad_pro`; those warnings disappear in a same-basename project context. No findings are suppressed.
+The empty-target ERC result is explicitly not a circuit validation result. The current project-context partial-target ERC result has 37 findings after generic footprint integration and grid correction. The former 18 endpoint-off-grid findings are resolved; U9 power semantics and remaining circuitry remain under investigation. No findings are suppressed.
 
 ### Blocking discrepancy
 
-The supplied U9 library set, BAS40-04 instances, and three downloaded semiconductor assets are now integrated. Exact Samtec footprints and the Würth LED asset remain unresolved; fabricating them would violate the project requirements.
+The supplied U9 library set, BAS40-04 instances, three downloaded semiconductor assets, generic J2–J5 footprints, and generic LD1 footprint are integrated. Exact manufacturer CAD bodies are intentionally not required by the current reconstruction objective. PCB DRC reports 7 violations and 0 unconnected items on the sparse existing board; it is not fabrication-ready.

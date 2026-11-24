@@ -92,6 +92,11 @@
 - Reviewed U9 multi-unit feasibility: the supplied symbol has one top-level unit/body and one embedded `unit 1` instance. No authoritative partition into U9A/U9B/U9C exists; modifying or duplicating it would violate the one-physical-U9 and no-symbol-definition-modification constraints.
 - Re-ran valid checkpoint exports after discarding a failed coordinate-alignment experiment. Netlist remains 132 references and project-context ERC remains 55 unsuppressed findings; the alignment experiment was not retained.
 - Investigated the custom-library warning by running ERC in a temporary same-basename project context with the project-managed `Libraries/` symlinked. The 9 symbol-library and 8 footprint-library warnings disappear, proving they were CLI invocation-context artifacts; the electrical findings remain unchanged.
+- Source BOM geometry review approved generic substitutions: J2/J3/J4/J5 are single-row vertical 2.54 mm through-hole headers with 1.0 mm drills and 1.7 mm pads; LD1 is a two-pad 0603/1608 SMD LED footprint. Exact source MPN values remain retained in the schematic.
+- Snapped J1, J5, LD1, D9–D12, D15–D17, D22, D24, and Q1–Q6 symbol origins and their named-label endpoints to KiCad's 50-mil electrical grid without changing net assignments. All 18 endpoint-off-grid findings were resolved; no pin-not-connected or dangling-label findings were introduced.
+- Regenerated project-context ERC, netlist, PDF, and BOM. ERC decreased from 55 to 37 findings: 18 endpoint warnings resolved, with 21 isolated-label warnings, 11 U9 power-input findings, 4 intentional U9 power-output conflicts, and 1 undriven WAKE input remaining. `ESC_ERC_REVIEW.csv` records the technical disposition of every remaining finding/item.
+- Ran PCB DRC on the existing board: 7 violations and 0 unconnected items. The board contains only one existing footprint and is not sufficiently populated for fabrication-readiness validation; this limitation is retained.
+- PCB DRC with schematic parity reports the same 7 board violations plus one extra-footprint parity warning for legacy board reference U1; the board is not the reconstructed target and cannot be called fabrication-ready.
 
 ## Native automation
 
