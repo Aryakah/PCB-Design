@@ -37,6 +37,7 @@ No reconstructed sheet is claimed complete. The source PDF has four schematic sh
 - Added parseable J3/J4 with source-derived UART/CAN header connectivity; netlist now contains 115 references and ERC reports 43 findings.
 - Added parseable J5 and LD1 with source-derived +3.3V_EXT/GND and LED/GND connectivity; netlist now contains 117 references and ERC reports 44 investigated, unsuppressed findings.
 - Final partial-target export check: KiCad successfully regenerated the schematic PDF, netlist, and ERC report; one physical U9 and all J1–J5/LD1 references are present. Remaining absent references are explicitly blocked model-specific power semiconductors or functional U9A/U9B/U9C representations.
+- Installed-library/project-parent asset search found no exact Samtec TSW header or Wurth 150060YS75000 assets. BOM export also succeeds; no exact component was fabricated.
 - Remaining isolated-label findings are individually classified in `ESC_ISOLATED_LABEL_AUDIT.csv`; no ERC suppression or waiver was added.
 
 ### Not verified

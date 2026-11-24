@@ -8,7 +8,7 @@
 - Current sheet: Sheet 4 — standard passive network in progress; sheets 1–3 source mappings retained
 - Last completed task: Added parseable source-faithful J1, J3, J4, J5, and LD1 using existing installed symbols, source-derived header/LED nets, and verified standard footprints; the valid target now contains 117 references
 - Current task: Verify sheet-4 connector/test-point-independent CAN network and authoritative PESD2CANFD27V-UX mapping
-- Exact next task: Complete the remaining source/net/component comparison, classify the two endpoint-off-grid warnings from embedded symbol geometry, and perform final PDF/netlist/ERC verification
+- Exact next task: Preserve the completed source/net/component comparison, record the external-asset search result, and maintain the final exported PDF/netlist/ERC artifacts while independent blockers remain documented
 - Completed sheets: 0 of 4
 - Remaining sheets: Sheets 1, 2, 3, 4
 - Completed validation checks:
@@ -26,6 +26,7 @@
   - U9 symbol-to-footprint pad-number audit completed for all 67 pins and all three supplied footprint variants
   - KiCad parsed the clean target successfully
   - Empty-target ERC and PDF export completed (not evidence of circuit correctness)
+  - Final reconstructed target PDF, netlist, BOM, and ERC exports regenerated after J1–J5 and LD1 representation
 - Remaining validation checks:
   - Exact symbol/pin/footprint audit for model-specific semiconductors and connectors
   - Schematic placement and connectivity
@@ -35,6 +36,7 @@
 - Current blockers:
   - Supplied U9 symbol is a single-unit symbol with all 67 physical pins; it does not support separate U9A/U9B/U9C functional units.
   - Model-specific MOSFET/diode-array/connector pin ordering and exact footprints still require source/documentation verification before placement. Installed Diode.kicad_sym contains exact BAS40-04 and PMEG4010CEH candidates; PESD2CANFD27V-UX, SIJA72ADP-T1-GE3, and PMEG6020ELRX are absent. A direct embedded-symbol experiment for generic connector variants was rejected by KiCad parsing and was discarded; the last valid checkpoint remains intact.
+  - Whole-project and installed-library search found no exact TSW-102/103/104/105 Samtec assets or Wurth 150060YS75000 asset; generic existing symbols are used only where pin counts and source connectivity are independently established.
 - Current combined partial target has 44 ERC findings: 24 isolated named-net labels, 11 undriven power-input findings, 4 power-output conflict findings, 3 endpoint-off-grid warnings, 1 undriven input warning, and the model-library warning; none are suppressed.
 - Cross-sheet net comparison is recorded in `ESC_NET_CROSSCHECK.csv`. The U9 rail correction removed the GND/AVSS, VDD/AVDD, and V_BUS/PHASE_A alias collisions; CAN rails now map to source-equivalent +5V/GND nodes.
 - Diode audit: `ESC_DIODE_PIN_AUDIT.csv` records exact installed BAS40-04 and PMEG4010CEH candidate pin counts and the absent D22/D24 assets.
