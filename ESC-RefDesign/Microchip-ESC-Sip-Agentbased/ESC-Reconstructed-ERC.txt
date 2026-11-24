@@ -1,4 +1,4 @@
-ERC report (2026-11-24T15:01:53, Encoding UTF8)
+ERC report (2026-11-24T17:17:08, Encoding UTF8)
 Report includes: Errors, Warnings
 
 ***** Sheet /
@@ -60,9 +60,6 @@ Report includes: Errors, Warnings
 [isolated_pin_label]: Label connected to only one pin
     ; warning
     @(110.49 mm, 229.87 mm): Label 'TP13'
-[lib_symbol_issues]: The current configuration does not include the symbol library 'dsPIC33CDVC256MP506'
-    ; warning
-    @(139.70 mm, 149.86 mm): Symbol U9 [DSPIC33CDVC256MP506-E_M9]
 [isolated_pin_label]: Label connected to only one pin
     ; warning
     @(139.70 mm, 167.64 mm): Label 'CAP2'
@@ -135,12 +132,6 @@ Report includes: Errors, Warnings
 [endpoint_off_grid]: Symbol pin or wire end off connection grid
     ; warning
     @(372.38 mm, 137.46 mm): Symbol D10 Pin 1 [Passive, Line]
-[footprint_link_issues]: The current configuration does not include the footprint library 'External_Components'
-    ; warning
-    @(400.00 mm, 160.00 mm): Symbol D24 [PMEG6020ELRX]
-[lib_symbol_issues]: The current configuration does not include the symbol library 'PMEG6020ELRX'
-    ; warning
-    @(400.00 mm, 160.00 mm): Symbol D24 [PMEG6020ELRX]
 [endpoint_off_grid]: Symbol pin or wire end off connection grid
     ; warning
     @(402.38 mm, 137.46 mm): Symbol D11 Pin 1 [Passive, Line]
@@ -156,12 +147,6 @@ Report includes: Errors, Warnings
 [endpoint_off_grid]: Symbol pin or wire end off connection grid
     ; warning
     @(430.00 mm, 100.00 mm): Symbol D22 Pin 1 [K1, Passive, Line]
-[footprint_link_issues]: The current configuration does not include the footprint library 'External_Components'
-    ; warning
-    @(430.00 mm, 100.00 mm): Symbol D22 [PESD2CANFD27V-UX]
-[lib_symbol_issues]: The current configuration does not include the symbol library 'PESD2CANFD27V-UX'
-    ; warning
-    @(430.00 mm, 100.00 mm): Symbol D22 [PESD2CANFD27V-UX]
 [endpoint_off_grid]: Symbol pin or wire end off connection grid
     ; warning
     @(432.38 mm, 137.46 mm): Symbol D12 Pin 1 [Passive, Line]
@@ -171,59 +156,23 @@ Report includes: Errors, Warnings
 [endpoint_off_grid]: Symbol pin or wire end off connection grid
     ; warning
     @(470.00 mm, 180.00 mm): Symbol Q1 Pin 1 [S_1, Passive, Line]
-[footprint_link_issues]: The current configuration does not include the footprint library 'External_Components'
-    ; warning
-    @(470.00 mm, 180.00 mm): Symbol Q1 [SIJA72ADP-T1-GE3]
-[lib_symbol_issues]: The current configuration does not include the symbol library 'SIJA72ADP-T1-GE3'
-    ; warning
-    @(470.00 mm, 180.00 mm): Symbol Q1 [SIJA72ADP-T1-GE3]
 [endpoint_off_grid]: Symbol pin or wire end off connection grid
     ; warning
     @(470.00 mm, 220.00 mm): Symbol Q2 Pin 1 [S_1, Passive, Line]
-[footprint_link_issues]: The current configuration does not include the footprint library 'External_Components'
-    ; warning
-    @(470.00 mm, 220.00 mm): Symbol Q2 [SIJA72ADP-T1-GE3]
-[lib_symbol_issues]: The current configuration does not include the symbol library 'SIJA72ADP-T1-GE3'
-    ; warning
-    @(470.00 mm, 220.00 mm): Symbol Q2 [SIJA72ADP-T1-GE3]
 [endpoint_off_grid]: Symbol pin or wire end off connection grid
     ; warning
     @(510.00 mm, 180.00 mm): Symbol Q3 Pin 1 [S_1, Passive, Line]
-[footprint_link_issues]: The current configuration does not include the footprint library 'External_Components'
-    ; warning
-    @(510.00 mm, 180.00 mm): Symbol Q3 [SIJA72ADP-T1-GE3]
-[lib_symbol_issues]: The current configuration does not include the symbol library 'SIJA72ADP-T1-GE3'
-    ; warning
-    @(510.00 mm, 180.00 mm): Symbol Q3 [SIJA72ADP-T1-GE3]
 [endpoint_off_grid]: Symbol pin or wire end off connection grid
     ; warning
     @(510.00 mm, 220.00 mm): Symbol Q4 Pin 1 [S_1, Passive, Line]
-[footprint_link_issues]: The current configuration does not include the footprint library 'External_Components'
-    ; warning
-    @(510.00 mm, 220.00 mm): Symbol Q4 [SIJA72ADP-T1-GE3]
-[lib_symbol_issues]: The current configuration does not include the symbol library 'SIJA72ADP-T1-GE3'
-    ; warning
-    @(510.00 mm, 220.00 mm): Symbol Q4 [SIJA72ADP-T1-GE3]
 [endpoint_off_grid]: Symbol pin or wire end off connection grid
     ; warning
     @(550.00 mm, 180.00 mm): Symbol Q5 Pin 1 [S_1, Passive, Line]
-[footprint_link_issues]: The current configuration does not include the footprint library 'External_Components'
-    ; warning
-    @(550.00 mm, 180.00 mm): Symbol Q5 [SIJA72ADP-T1-GE3]
-[lib_symbol_issues]: The current configuration does not include the symbol library 'SIJA72ADP-T1-GE3'
-    ; warning
-    @(550.00 mm, 180.00 mm): Symbol Q5 [SIJA72ADP-T1-GE3]
 [endpoint_off_grid]: Symbol pin or wire end off connection grid
     ; warning
     @(550.00 mm, 220.00 mm): Symbol Q6 Pin 1 [S_1, Passive, Line]
-[footprint_link_issues]: The current configuration does not include the footprint library 'External_Components'
-    ; warning
-    @(550.00 mm, 220.00 mm): Symbol Q6 [SIJA72ADP-T1-GE3]
-[lib_symbol_issues]: The current configuration does not include the symbol library 'SIJA72ADP-T1-GE3'
-    ; warning
-    @(550.00 mm, 220.00 mm): Symbol Q6 [SIJA72ADP-T1-GE3]
 
- ** ERC messages: 72  Errors 16  Warnings 56
+ ** ERC messages: 55  Errors 16  Warnings 39
 
  ** Ignored checks:
     - Global label only appears once in the schematic

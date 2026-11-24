@@ -50,12 +50,12 @@ No reconstructed sheet is claimed complete. The source PDF has four schematic sh
 - Exact placement/footprints for blocked model-specific non-U9 components
 - Symbol pin maps for missing model-specific library entries
 - Exact Samtec TSW footprints and Würth LED asset
-- Final ERC cleanliness (the current 72 findings remain investigated but unresolved)
+- Final ERC cleanliness (the current project-context 55 findings remain investigated but unresolved)
 - Complete inter-sheet connectivity through the blocked model-specific circuitry
 - Visual comparison of a reconstructed KiCad schematic
 - Exact source-equivalent completion of blocked model-specific circuitry
 
-The empty-target ERC result is explicitly not a circuit validation result. The current combined partial-target ERC result has 72 findings after complete semiconductor integration and is not yet clean because integrated-U9 power semantics, library-resolution warnings, and remaining circuitry are under investigation. No findings are suppressed.
+The empty-target ERC result is explicitly not a circuit validation result. The current project-context partial-target ERC result has 55 findings after complete semiconductor integration and is not yet clean because integrated-U9 power semantics and remaining circuitry are under investigation. A standalone CLI run adds 17 library-resolution warnings solely because `ESC-Reconstructed.kicad_sch` has no same-basename `.kicad_pro`; those warnings disappear in a same-basename project context. No findings are suppressed.
 
 ### Blocking discrepancy
 
