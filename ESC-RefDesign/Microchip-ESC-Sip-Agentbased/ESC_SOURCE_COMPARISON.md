@@ -22,6 +22,7 @@ Source authority: `Drone-ESC.pdf`, schematic pages 14–17.
 - D15–D17: K=VBOOT and A=VBA/VBB/VBC respectively.
 - U9 pin 19 AVDD is supplied from VDD and pin 20 AVSS returns to GND, as shown on source sheet 1.
 - C51 is the source CAP1–CAP2 capacitor; TP17 is on the LED/R187 node; WAKE and TP12/13/14/19 are source-marked no-connect/N/C points.
+- C48 is on VBOOT and C49 is on VREG; D24 is on VBOOT–GND.
 - The netlist contains 132 references and exactly one physical U9. No standalone MCP8021 or ATA6563 references exist.
 
 ## Exceptions and limitations

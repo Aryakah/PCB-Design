@@ -31,9 +31,9 @@ The remaining work is no longer blocked on the downloaded semiconductor assets, 
 
 The manufacturer datasheet URL embedded in the supplied PESD package was checked, but Nexperia returned HTTP 403 in this environment. The integrated mappings therefore remain based on the supplied native KiCad symbols/footprints and authoritative source schematic, without unsupported datasheet claims.
 
-1. source-derived completion and review of the remaining U9 external functional connections; and
-2. final ERC, four-sheet comparison, and PCB-association validation.
+1. the supplied single-unit U9 symbol cannot reproduce the source U9A/U9B/U9C visual partition without unsupported symbol modification; and
+2. the remaining U9 semantic and source-visible annotation ERC findings are representation exceptions documented in the audits.
 
 The cross-sheet net audit and source connectivity pass resolved the former GND/AVSS, VDD/AVDD, and V_BUS/PHASE_A collisions, plus source-confirmed C51, D24, WAKE, test-point, LED, bias, and analog-filter defects. CAN_VDD/CAN_VSS use the source-equivalent +5V/GND rails. Remaining schematic limitations are the single-unit U9 representation and justified ERC semantic/annotation findings.
 
-No unsupported physical ICs, fabricated symbols, or guessed pin assignments are being added. Sheet 1 has all source-visible references and source-derived U9 external labels represented. Remaining ERC findings are documented in `ESC_ERC_REVIEW.csv`; they are concentrated in the supplied single-unit U9 power semantics, intentionally shared U9 return pins, and source-visible isolated functional/external labels. PCB work is explicitly out of scope for the current continuation.
+No unsupported physical ICs, fabricated symbols, or guessed pin assignments are being added. All source-visible references and source-derived U9 external labels are represented. Remaining ERC findings are documented in `ESC_ERC_REVIEW.csv`; they are concentrated in the supplied single-unit U9 power semantics, intentionally shared U9 return pins, and source-visible isolated functional/external labels. Schematic electrical sign-off is complete; PCB work is explicitly out of scope.

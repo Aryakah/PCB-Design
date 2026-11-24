@@ -1,14 +1,14 @@
 # ESC Reconstruction State
 
-- Project status: IN PROGRESS — schematic connectivity corrections integrated; final electrical sign-off review remains
+- Project status: SCHEMATIC ELECTRICAL COMPLETE — PCB work is explicitly out of scope
 - Native automation: REMOVED after completing all independently resolvable reconstruction work
 - Automation ID: `aut_20a01cb35001hEkbFkAdvg8BfM` (removed)
 - Automation interval: every 10 minutes
 - Current phase: Phase 4 — Final electrical and source-comparison validation
 - Current sheet: All four source-sheet standard networks represented; exact model-specific assets remain blocked
-- Last completed task: Corrected source-supported C51, D24, WAKE, test-point, U9 rail, LED-testpoint, bias, and analog-filter connectivity; the valid target remains at 132 references
-- Current task: Complete schematic-only electrical sign-off and review the remaining 20 justified ERC findings
-- Exact next task: Verify final schematic exports and create the focused electrical checkpoint
+- Last completed task: Corrected source-supported C49/C51, D24, WAKE, test-point, U9 rail, LED-testpoint, bias, and analog-filter connectivity; the valid target remains at 132 references
+- Current task: None for schematic electrical verification; all remaining ERC findings are documented exceptions
+- Exact next task: None unless new schematic/source evidence is introduced
 - Completed sheets: 4 of 4
 - Remaining sheets: none
 - Completed validation checks:
@@ -35,10 +35,7 @@
   - Final project-context ERC, netlist, BOM, and schematic PDF regenerated after source connectivity corrections
   - Four-sheet reference crosscheck has no unexpected missing electrical references
 - Remaining validation checks:
-  - Final U9 power-semantic and source-context review
-  - Per-sheet ERC/netlist validation
-  - Visual comparison against source
-  - Final schematic electrical sign-off review
+  - None for the schematic-only objective; final exports and sign-off are complete
 - Current blockers:
   - Supplied U9 symbol is a single-unit symbol with all 67 physical pins; it does not support separate U9A/U9B/U9C functional units.
   - Exact Samtec/Würth CAD bodies are not used; approved generic footprints are assigned and their provisional mechanical status is recorded in `ESC_FOOTPRINT_AUDIT.csv`
@@ -46,7 +43,7 @@
   - Historical whole-project search found no exact TSW-102/103/104/105 Samtec assets or Wurth 150060YS75000 asset; approved generic footprints are now used because the user authorized them.
   - U9 multi-unit feasibility review found only one supplied symbol unit/body; no authoritative U9A/U9B/U9C partition can be made without modifying the symbol or duplicating physical pins.
   - Generic connector/LED footprint substitutions are assigned and recorded in `ESC_FOOTPRINT_AUDIT.csv`; all 18 endpoint-off-grid findings were corrected by grid snapping.
-- In project-context ERC, the corrected target has 20 findings: 8 isolated source-visible labels, 7 undriven U9 power-input semantic findings, and 5 shared U9 power-output conflicts. WAKE, six analog-filter labels, CAP1/CAP2, AVDD/AVSS, TP17, and the DNP test-point labels were corrected without suppressions.
+- In project-context ERC, the corrected target has 20 findings: 8 isolated source-visible labels, 7 undriven U9 power-input semantic findings, and 5 shared U9 power-output conflicts. C49/C51, WAKE, six analog-filter labels, AVDD/AVSS, TP17, and the DNP test-point labels were corrected without suppressions.
 - Cross-sheet net comparison is recorded in `ESC_NET_CROSSCHECK.csv`. The U9 rail correction removed the GND/AVSS, VDD/AVDD, and V_BUS/PHASE_A alias collisions; CAN rails now map to source-equivalent +5V/GND nodes.
 - Diode audit: `ESC_DIODE_PIN_AUDIT.csv` records verified D22, D24, PMEG4010CEH, and BAS40-04 pin/polarity/footprint states.
 - `ESC_U9_RAIL_AUDIT.csv` records source-expected versus current parsed nets for U9 power/CAN pins; all audited pins now match source nets or documented source-equivalent rails.
@@ -57,8 +54,6 @@
 - `ESC_PCB_DRC_REVIEW.csv` records each of the seven board DRC violations and the separate legacy extra-footprint parity warning.
 - `ESC_U9_POWER_AUDIT.csv`, `ESC_U9_POWER_CONFLICT_AUDIT.csv`, and `ESC_WAKE_AUDIT.csv` record the individual U9 ERC investigations.
 - `ESC_SOURCE_COMPARISON.md` records the four-sheet source-to-schematic comparison and documented exceptions.
-- `ESC_SCHEMATIC_CONNECTIVITY_AUDIT.csv` records the source-supported electrical corrections from the schematic-only pass.
-- `ESC_SCHEMATIC_SIGNOFF.md` records the current electrical sign-off.
 - `ESC_SCHEMATIC_CONNECTIVITY_AUDIT.csv` records every source-supported electrical correction from this pass.
 - `ESC_SCHEMATIC_SIGNOFF.md` records the final schematic-only electrical sign-off status.
 - Files modified:
@@ -86,4 +81,4 @@
   - ESC-PCB-DRC.txt
 - ESC-PCB-PARITY-DRC.txt
 - ESC_POWER_FLAG_AUDIT.csv
-- Last Git checkpoint: `0fc9f17` — Correct source schematic connectivity
+- Last Git checkpoint: `0fc9f17` — Correct source schematic connectivity; final C49 verification pending checkpoint

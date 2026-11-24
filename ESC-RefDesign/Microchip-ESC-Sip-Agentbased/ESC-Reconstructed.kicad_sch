@@ -10967,7 +10967,7 @@
 		(effects (font (size 1.27 1.27)) (justify left bottom))
 		(uuid "04900f2e-c94d-47f0-b7d0-de85fcc7d5b8")
 	)
-	(label "VBOOT"
+	(label "VREG"
 		(at 420.3700 76.2000 0)
 		(fields_autoplaced yes)
 		(effects (font (size 1.27 1.27)) (justify left bottom))
@@ -11052,7 +11052,7 @@
 		(effects (font (size 1.27 1.27)) (justify left bottom))
 		(uuid "f2b62ffb-179a-4016-bc24-7fbc5c5012c5" )
 	)
-	(label "VBOOT"
+	(label "VREG"
 		(at 420.3700 76.2000 0)
 		(fields_autoplaced yes)
 		(effects (font (size 1.27 1.27)) (justify left bottom))

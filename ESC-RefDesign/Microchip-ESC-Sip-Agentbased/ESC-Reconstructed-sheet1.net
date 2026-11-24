@@ -1,8 +1,8 @@
 (export
 	(version "E")
 	(design
-		(source "/tmp/opencode/verify-context/ESC-Reconstructed.kicad_sch")
-		(date "2026-11-24T18:34:41")
+		(source "/tmp/opencode/final-electrical-context/ESC-Reconstructed.kicad_sch")
+		(date "2026-11-24T22:08:31")
 		(tool "Eeschema 10.0.6-10.0.6~ubuntu24.04.1")
 		(sheet
 			(number "1")
@@ -10524,11 +10524,6 @@
 				(pintype "passive")
 			)
 			(node
-				(ref "C49")
-				(pin "1")
-				(pintype "passive")
-			)
-			(node
 				(ref "D15")
 				(pin "1")
 				(pinfunction "K_1")
@@ -10848,6 +10843,11 @@
 			(code "64")
 			(name "/VREG")
 			(class "Default")
+			(node
+				(ref "C49")
+				(pin "1")
+				(pintype "passive")
+			)
 			(node
 				(ref "R54")
 				(pin "1")

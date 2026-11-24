@@ -22,6 +22,7 @@ No ERC exclusions, No-ERC markers, or arbitrary power flags were added.
 ## Corrected source connections
 
 - C51 corrected to U9 CAP1–CAP2.
+- C49 corrected to VREG; C48 remains on VBOOT.
 - D24 corrected to VBOOT–GND.
 - WAKE marked no-connect.
 - TP12/TP13/TP14/TP19 DNP points marked no-connect, matching source U9 N/C connections.

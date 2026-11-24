@@ -102,6 +102,8 @@
 - Completed `ESC_PCB_DRC_REVIEW.csv`: all seven existing board violations and the separate legacy U1 schematic-parity warning are individually classified; no unsupported PCB edits were made.
 - Schematic-only source comparison identified and corrected C51 CAP1/CAP2, D24 VBOOT/GND, WAKE no-connect, DNP test-point state, TP17 LED connection, U9 AVDD/VDD and AVSS/GND rails, three VDD bias branches, and six analog filter midpoint labels. Project-context ERC decreased from 34 to 20; netlist remains 132 references.
 - Regenerated schematic ERC, netlist, BOM, and PDF in a same-basename project context. No PCB commands or PCB files were used in this continuation.
+- Independent netlist/source recheck found C49 still mislabeled VBOOT; corrected both duplicate C49 labels to VREG. ERC remains 20, while the VBOOT/VREG capacitor-domain connectivity is now source-correct.
+- Final schematic-only verification is complete: all four source sheets were compared, all intended corrected connections were rechecked in the generated netlist, all 20 ERC findings were individually documented, and the final schematic artifacts were regenerated. PCB work was not performed.
 
 ## Native automation
 
@@ -110,7 +112,7 @@
 
 ## Current stopping point
 
-Sheets 1–4 have source-derived networks represented in the valid target. Generic connector/LED footprints, semiconductor mappings, U9 power flags, grid corrections, and source-supported electrical corrections are validated. Remaining work is limited to final review of the 20 justified U9/annotation ERC findings and schematic sign-off.
+Sheets 1–4 have source-derived networks represented in the valid target. Generic connector/LED footprints, semiconductor mappings, U9 power flags, grid corrections, and source-supported electrical corrections are validated. Schematic electrical sign-off is complete; the remaining 20 U9/annotation ERC findings are documented representation exceptions.
 
 ## Stopping point
 
