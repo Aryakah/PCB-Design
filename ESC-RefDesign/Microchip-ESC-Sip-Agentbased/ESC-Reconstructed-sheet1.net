@@ -2,7 +2,7 @@
 	(version "E")
 	(design
 		(source "/home/molla/Desktop/Main/Kicad/PCB-Design/ESC-RefDesign/Microchip-ESC-Sip-Agentbased/ESC-Reconstructed.kicad_sch")
-		(date "2026-11-24T06:25:58")
+		(date "2026-11-24T15:01:53")
 		(tool "Eeschema 10.0.6-10.0.6~ubuntu24.04.1")
 		(sheet
 			(number "1")
@@ -2593,6 +2593,653 @@
 			)
 		)
 		(comp
+			(ref "D9")
+			(value "BAS40-04")
+			(footprint "Package_TO_SOT_SMD:SOT-23")
+			(fields
+				(field
+					(name "Sim.Library") "all_devices.lib")
+				(field
+					(name "Sim.Name") "PESD2CANFD27V-UX")
+				(field
+					(name "Sim.Pins") "2=1 1=2")
+				(field
+					(name "Footprint") "Package_TO_SOT_SMD:SOT-23")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "Diode")
+				(part "BAS40-04")
+				(description "40V 0.2A Dual Small Signal Schottky Diodes")
+			)
+			(property
+				(name "Sim.Library")
+				(value "all_devices.lib")
+			)
+			(property
+				(name "Sim.Name")
+				(value "PESD2CANFD27V-UX")
+			)
+			(property
+				(name "Sim.Pins")
+				(value "2=1 1=2")
+			)
+			(property
+				(name "Sheetname")
+				(value "Root")
+			)
+			(property
+				(name "Sheetfile")
+				(value "ESC-Reconstructed.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "Schottky, Diode")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "SOT?23*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "c11d1dda-42ea-4257-a502-4d3ea42dc0af")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "3")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "D10")
+			(value "BAS40-04")
+			(footprint "Package_TO_SOT_SMD:SOT-23")
+			(fields
+				(field
+					(name "Sim.Library") "all_devices.lib")
+				(field
+					(name "Sim.Name") "PESD2CANFD27V-UX")
+				(field
+					(name "Sim.Pins") "2=1 1=2")
+				(field
+					(name "Footprint") "Package_TO_SOT_SMD:SOT-23")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "Diode")
+				(part "BAS40-04")
+				(description "40V 0.2A Dual Small Signal Schottky Diodes")
+			)
+			(property
+				(name "Sim.Library")
+				(value "all_devices.lib")
+			)
+			(property
+				(name "Sim.Name")
+				(value "PESD2CANFD27V-UX")
+			)
+			(property
+				(name "Sim.Pins")
+				(value "2=1 1=2")
+			)
+			(property
+				(name "Sheetname")
+				(value "Root")
+			)
+			(property
+				(name "Sheetfile")
+				(value "ESC-Reconstructed.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "Schottky, Diode")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "SOT?23*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "3ed0afdf-2204-47f1-923a-fc04467b4e9a")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "3")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "D11")
+			(value "BAS40-04")
+			(footprint "Package_TO_SOT_SMD:SOT-23")
+			(fields
+				(field
+					(name "Sim.Library") "all_devices.lib")
+				(field
+					(name "Sim.Name") "PESD2CANFD27V-UX")
+				(field
+					(name "Sim.Pins") "2=1 1=2")
+				(field
+					(name "Footprint") "Package_TO_SOT_SMD:SOT-23")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "Diode")
+				(part "BAS40-04")
+				(description "40V 0.2A Dual Small Signal Schottky Diodes")
+			)
+			(property
+				(name "Sim.Library")
+				(value "all_devices.lib")
+			)
+			(property
+				(name "Sim.Name")
+				(value "PESD2CANFD27V-UX")
+			)
+			(property
+				(name "Sim.Pins")
+				(value "2=1 1=2")
+			)
+			(property
+				(name "Sheetname")
+				(value "Root")
+			)
+			(property
+				(name "Sheetfile")
+				(value "ESC-Reconstructed.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "Schottky, Diode")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "SOT?23*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "644d4b03-0d33-4aec-afc3-010c4ace4d19")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "3")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "D12")
+			(value "BAS40-04")
+			(footprint "Package_TO_SOT_SMD:SOT-23")
+			(fields
+				(field
+					(name "Sim.Library") "all_devices.lib")
+				(field
+					(name "Sim.Name") "PESD2CANFD27V-UX")
+				(field
+					(name "Sim.Pins") "2=1 1=2")
+				(field
+					(name "Footprint") "Package_TO_SOT_SMD:SOT-23")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "Diode")
+				(part "BAS40-04")
+				(description "40V 0.2A Dual Small Signal Schottky Diodes")
+			)
+			(property
+				(name "Sim.Library")
+				(value "all_devices.lib")
+			)
+			(property
+				(name "Sim.Name")
+				(value "PESD2CANFD27V-UX")
+			)
+			(property
+				(name "Sim.Pins")
+				(value "2=1 1=2")
+			)
+			(property
+				(name "Sheetname")
+				(value "Root")
+			)
+			(property
+				(name "Sheetfile")
+				(value "ESC-Reconstructed.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "Schottky, Diode")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "SOT?23*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "9db00cfe-3b87-49fc-8166-2ab7f37ebe04")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "3")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "D15")
+			(value "PMEG4010CEH.115")
+			(footprint "Diode_SMD:D_SOD-123F")
+			(fields
+				(field
+					(name "Sim.Library") "all_devices.lib")
+				(field
+					(name "Sim.Name") "PMEG4010CEH.115")
+				(field
+					(name "Sim.Pins") "2=1 1=2")
+				(field
+					(name "Footprint") "Diode_SMD:D_SOD-123F")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "Diode")
+				(part "PMEG40T10ER")
+				(description "40V, 1A low Vf Trench MEGA Schottky barrier rectifier, SOD-123W")
+			)
+			(property
+				(name "Sim.Library")
+				(value "all_devices.lib")
+			)
+			(property
+				(name "Sim.Name")
+				(value "PMEG4010CEH.115")
+			)
+			(property
+				(name "Sim.Pins")
+				(value "2=1 1=2")
+			)
+			(property
+				(name "Sheetname")
+				(value "Root")
+			)
+			(property
+				(name "Sheetfile")
+				(value "ESC-Reconstructed.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "forward voltage diode")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "Nexperia*CFP3*SOD?123W*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "46adf38e-bd31-4257-9941-8643ca7f1eef")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "D16")
+			(value "PMEG4010CEH.115")
+			(footprint "Diode_SMD:D_SOD-123F")
+			(fields
+				(field
+					(name "Sim.Library") "all_devices.lib")
+				(field
+					(name "Sim.Name") "PMEG4010CEH.115")
+				(field
+					(name "Sim.Pins") "2=1 1=2")
+				(field
+					(name "Footprint") "Diode_SMD:D_SOD-123F")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "Diode")
+				(part "PMEG40T10ER")
+				(description "40V, 1A low Vf Trench MEGA Schottky barrier rectifier, SOD-123W")
+			)
+			(property
+				(name "Sim.Library")
+				(value "all_devices.lib")
+			)
+			(property
+				(name "Sim.Name")
+				(value "PMEG4010CEH.115")
+			)
+			(property
+				(name "Sim.Pins")
+				(value "2=1 1=2")
+			)
+			(property
+				(name "Sheetname")
+				(value "Root")
+			)
+			(property
+				(name "Sheetfile")
+				(value "ESC-Reconstructed.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "forward voltage diode")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "Nexperia*CFP3*SOD?123W*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "2bb1dfba-66a7-4b53-a1db-dff9e83794b7")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "D17")
+			(value "PMEG4010CEH.115")
+			(footprint "Diode_SMD:D_SOD-123F")
+			(fields
+				(field
+					(name "Sim.Library") "all_devices.lib")
+				(field
+					(name "Sim.Name") "PMEG4010CEH.115")
+				(field
+					(name "Sim.Pins") "2=1 1=2")
+				(field
+					(name "Footprint") "Diode_SMD:D_SOD-123F")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "Diode")
+				(part "PMEG40T10ER")
+				(description "40V, 1A low Vf Trench MEGA Schottky barrier rectifier, SOD-123W")
+			)
+			(property
+				(name "Sim.Library")
+				(value "all_devices.lib")
+			)
+			(property
+				(name "Sim.Name")
+				(value "PMEG4010CEH.115")
+			)
+			(property
+				(name "Sim.Pins")
+				(value "2=1 1=2")
+			)
+			(property
+				(name "Sheetname")
+				(value "Root")
+			)
+			(property
+				(name "Sheetfile")
+				(value "ESC-Reconstructed.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "forward voltage diode")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "Nexperia*CFP3*SOD?123W*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "6c37ed16-08d7-4ef0-a2cc-cf8c5cc06207")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "D22")
+			(value "PESD2CANFD27V-UX")
+			(footprint "External_Components:SOT65P210X110-3N")
+			(fields
+				(field
+					(name "Sim.Library") "all_devices.lib")
+				(field
+					(name "Sim.Name") "PESD2CANFD27V-UX")
+				(field
+					(name "Sim.Pins") "2=1 1=2")
+				(field
+					(name "Footprint") "External_Components:SOT65P210X110-3N")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "PESD2CANFD27V-UX")
+				(part "PESD2CANFD27V-UX")
+				(description "PESD2CANFD27V-U - ESD protection for In-vehicle networks")
+			)
+			(property
+				(name "Sim.Library")
+				(value "all_devices.lib")
+			)
+			(property
+				(name "Sim.Name")
+				(value "PESD2CANFD27V-UX")
+			)
+			(property
+				(name "Sim.Pins")
+				(value "2=1 1=2")
+			)
+			(property
+				(name "Sheetname")
+				(value "Root")
+			)
+			(property
+				(name "Sheetfile")
+				(value "ESC-Reconstructed.kicad_sch")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "bdf5b42b-f49d-4079-ba4f-688b8d9446ad")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+						(pin
+							(num "3")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "D24")
+			(value "PMEG6020ELRX")
+			(footprint "External_Components:SODFL3517X110N")
+			(fields
+				(field
+					(name "Sim.Library") "all_devices.lib")
+				(field
+					(name "Sim.Name") "PMEG6020ELRX")
+				(field
+					(name "Sim.Pins") "2=1 1=2")
+				(field
+					(name "Footprint") "External_Components:SODFL3517X110N")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "PMEG6020ELRX")
+				(part "PMEG6020ELRX")
+				(description "Schottky Diodes & Rectifiers 60 V, 2 A low leakage current Schottky barrier rectifier")
+			)
+			(property
+				(name "Sim.Library")
+				(value "all_devices.lib")
+			)
+			(property
+				(name "Sim.Name")
+				(value "PMEG6020ELRX")
+			)
+			(property
+				(name "Sim.Pins")
+				(value "2=1 1=2")
+			)
+			(property
+				(name "Sheetname")
+				(value "Root")
+			)
+			(property
+				(name "Sheetfile")
+				(value "ESC-Reconstructed.kicad_sch")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "a220701b-1260-4cc4-a459-7a6f2cfa1140")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
 			(ref "J1")
 			(value "XT30U-M")
 			(footprint "Connector_AMASS:AMASS_XT30U-M_1x02_P5.0mm_Vertical")
@@ -3013,6 +3660,498 @@
 						)
 						(pin
 							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "Q1")
+			(value "SIJA72ADP-T1-GE3")
+			(footprint "External_Components:SIJA72ADPT1GE3")
+			(fields
+				(field
+					(name "Sim.Library") "all_devices.lib")
+				(field
+					(name "Sim.Name") "SIJA72ADP-T1-GE3")
+				(field
+					(name "Sim.Pins") "2=1 1=2")
+				(field
+					(name "Footprint") "External_Components:SIJA72ADPT1GE3")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "SIJA72ADP-T1-GE3")
+				(part "SIJA72ADP-T1-GE3")
+				(description "VISHAY - SIJA72ADP-T1-GE3 - Power MOSFET, N Channel, 40 V, 96 A, 0.00285 ohm, PowerPAK SO, Surface Mount")
+			)
+			(property
+				(name "Sim.Library")
+				(value "all_devices.lib")
+			)
+			(property
+				(name "Sim.Name")
+				(value "SIJA72ADP-T1-GE3")
+			)
+			(property
+				(name "Sim.Pins")
+				(value "2=1 1=2")
+			)
+			(property
+				(name "Sheetname")
+				(value "Root")
+			)
+			(property
+				(name "Sheetfile")
+				(value "ESC-Reconstructed.kicad_sch")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "58302186-269d-4fbb-ba09-ea76b7697dee")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+						(pin
+							(num "3")
+						)
+						(pin
+							(num "4")
+						)
+						(pin
+							(num "5")
+						)
+						(pin
+							(num "6")
+						)
+						(pin
+							(num "7")
+						)
+						(pin
+							(num "8")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "Q2")
+			(value "SIJA72ADP-T1-GE3")
+			(footprint "External_Components:SIJA72ADPT1GE3")
+			(fields
+				(field
+					(name "Sim.Library") "all_devices.lib")
+				(field
+					(name "Sim.Name") "SIJA72ADP-T1-GE3")
+				(field
+					(name "Sim.Pins") "2=1 1=2")
+				(field
+					(name "Footprint") "External_Components:SIJA72ADPT1GE3")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "SIJA72ADP-T1-GE3")
+				(part "SIJA72ADP-T1-GE3")
+				(description "VISHAY - SIJA72ADP-T1-GE3 - Power MOSFET, N Channel, 40 V, 96 A, 0.00285 ohm, PowerPAK SO, Surface Mount")
+			)
+			(property
+				(name "Sim.Library")
+				(value "all_devices.lib")
+			)
+			(property
+				(name "Sim.Name")
+				(value "SIJA72ADP-T1-GE3")
+			)
+			(property
+				(name "Sim.Pins")
+				(value "2=1 1=2")
+			)
+			(property
+				(name "Sheetname")
+				(value "Root")
+			)
+			(property
+				(name "Sheetfile")
+				(value "ESC-Reconstructed.kicad_sch")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "f2927ecd-c8f1-466b-b863-a2eca297964c")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+						(pin
+							(num "3")
+						)
+						(pin
+							(num "4")
+						)
+						(pin
+							(num "5")
+						)
+						(pin
+							(num "6")
+						)
+						(pin
+							(num "7")
+						)
+						(pin
+							(num "8")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "Q3")
+			(value "SIJA72ADP-T1-GE3")
+			(footprint "External_Components:SIJA72ADPT1GE3")
+			(fields
+				(field
+					(name "Sim.Library") "all_devices.lib")
+				(field
+					(name "Sim.Name") "SIJA72ADP-T1-GE3")
+				(field
+					(name "Sim.Pins") "2=1 1=2")
+				(field
+					(name "Footprint") "External_Components:SIJA72ADPT1GE3")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "SIJA72ADP-T1-GE3")
+				(part "SIJA72ADP-T1-GE3")
+				(description "VISHAY - SIJA72ADP-T1-GE3 - Power MOSFET, N Channel, 40 V, 96 A, 0.00285 ohm, PowerPAK SO, Surface Mount")
+			)
+			(property
+				(name "Sim.Library")
+				(value "all_devices.lib")
+			)
+			(property
+				(name "Sim.Name")
+				(value "SIJA72ADP-T1-GE3")
+			)
+			(property
+				(name "Sim.Pins")
+				(value "2=1 1=2")
+			)
+			(property
+				(name "Sheetname")
+				(value "Root")
+			)
+			(property
+				(name "Sheetfile")
+				(value "ESC-Reconstructed.kicad_sch")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "a84368e9-f916-4f9a-9e0f-9515e521ae39")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+						(pin
+							(num "3")
+						)
+						(pin
+							(num "4")
+						)
+						(pin
+							(num "5")
+						)
+						(pin
+							(num "6")
+						)
+						(pin
+							(num "7")
+						)
+						(pin
+							(num "8")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "Q4")
+			(value "SIJA72ADP-T1-GE3")
+			(footprint "External_Components:SIJA72ADPT1GE3")
+			(fields
+				(field
+					(name "Sim.Library") "all_devices.lib")
+				(field
+					(name "Sim.Name") "SIJA72ADP-T1-GE3")
+				(field
+					(name "Sim.Pins") "2=1 1=2")
+				(field
+					(name "Footprint") "External_Components:SIJA72ADPT1GE3")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "SIJA72ADP-T1-GE3")
+				(part "SIJA72ADP-T1-GE3")
+				(description "VISHAY - SIJA72ADP-T1-GE3 - Power MOSFET, N Channel, 40 V, 96 A, 0.00285 ohm, PowerPAK SO, Surface Mount")
+			)
+			(property
+				(name "Sim.Library")
+				(value "all_devices.lib")
+			)
+			(property
+				(name "Sim.Name")
+				(value "SIJA72ADP-T1-GE3")
+			)
+			(property
+				(name "Sim.Pins")
+				(value "2=1 1=2")
+			)
+			(property
+				(name "Sheetname")
+				(value "Root")
+			)
+			(property
+				(name "Sheetfile")
+				(value "ESC-Reconstructed.kicad_sch")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "46a69238-16b4-43c2-8f20-f6f46d43f22c")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+						(pin
+							(num "3")
+						)
+						(pin
+							(num "4")
+						)
+						(pin
+							(num "5")
+						)
+						(pin
+							(num "6")
+						)
+						(pin
+							(num "7")
+						)
+						(pin
+							(num "8")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "Q5")
+			(value "SIJA72ADP-T1-GE3")
+			(footprint "External_Components:SIJA72ADPT1GE3")
+			(fields
+				(field
+					(name "Sim.Library") "all_devices.lib")
+				(field
+					(name "Sim.Name") "SIJA72ADP-T1-GE3")
+				(field
+					(name "Sim.Pins") "2=1 1=2")
+				(field
+					(name "Footprint") "External_Components:SIJA72ADPT1GE3")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "SIJA72ADP-T1-GE3")
+				(part "SIJA72ADP-T1-GE3")
+				(description "VISHAY - SIJA72ADP-T1-GE3 - Power MOSFET, N Channel, 40 V, 96 A, 0.00285 ohm, PowerPAK SO, Surface Mount")
+			)
+			(property
+				(name "Sim.Library")
+				(value "all_devices.lib")
+			)
+			(property
+				(name "Sim.Name")
+				(value "SIJA72ADP-T1-GE3")
+			)
+			(property
+				(name "Sim.Pins")
+				(value "2=1 1=2")
+			)
+			(property
+				(name "Sheetname")
+				(value "Root")
+			)
+			(property
+				(name "Sheetfile")
+				(value "ESC-Reconstructed.kicad_sch")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "80a2cc9f-b9c0-4797-995e-f29a11479c7a")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+						(pin
+							(num "3")
+						)
+						(pin
+							(num "4")
+						)
+						(pin
+							(num "5")
+						)
+						(pin
+							(num "6")
+						)
+						(pin
+							(num "7")
+						)
+						(pin
+							(num "8")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "Q6")
+			(value "SIJA72ADP-T1-GE3")
+			(footprint "External_Components:SIJA72ADPT1GE3")
+			(fields
+				(field
+					(name "Sim.Library") "all_devices.lib")
+				(field
+					(name "Sim.Name") "SIJA72ADP-T1-GE3")
+				(field
+					(name "Sim.Pins") "2=1 1=2")
+				(field
+					(name "Footprint") "External_Components:SIJA72ADPT1GE3")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "SIJA72ADP-T1-GE3")
+				(part "SIJA72ADP-T1-GE3")
+				(description "VISHAY - SIJA72ADP-T1-GE3 - Power MOSFET, N Channel, 40 V, 96 A, 0.00285 ohm, PowerPAK SO, Surface Mount")
+			)
+			(property
+				(name "Sim.Library")
+				(value "all_devices.lib")
+			)
+			(property
+				(name "Sim.Name")
+				(value "SIJA72ADP-T1-GE3")
+			)
+			(property
+				(name "Sim.Pins")
+				(value "2=1 1=2")
+			)
+			(property
+				(name "Sheetname")
+				(value "Root")
+			)
+			(property
+				(name "Sheetfile")
+				(value "ESC-Reconstructed.kicad_sch")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "38417a3c-77d9-432b-8330-444195025dd0")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+						(pin
+							(num "3")
+						)
+						(pin
+							(num "4")
+						)
+						(pin
+							(num "5")
+						)
+						(pin
+							(num "6")
+						)
+						(pin
+							(num "7")
+						)
+						(pin
+							(num "8")
 						)
 					)
 				)
@@ -6934,6 +8073,244 @@
 			)
 		)
 		(libpart
+			(lib "Diode")
+			(part "BAS40-04")
+			(description "40V 0.2A Dual Small Signal Schottky Diodes")
+			(docs "http://www.vishay.com/docs/85701/bas40v.pdf")
+			(footprints
+				(fp "SOT?23*")
+			)
+			(fields
+				(field
+					(name "Reference") "D")
+				(field
+					(name "Value") "BAS40-04")
+				(field
+					(name "Footprint") "Package_TO_SOT_SMD:SOT-23")
+				(field
+					(name "Datasheet") "http://www.vishay.com/docs/85701/bas40v.pdf")
+				(field
+					(name "Description") "40V 0.2A Dual Small Signal Schottky Diodes")
+			)
+			(pins
+				(pin
+					(num "1")
+					(name "")
+					(type "passive")
+				)
+				(pin
+					(num "2")
+					(name "")
+					(type "passive")
+				)
+				(pin
+					(num "3")
+					(name "")
+					(type "passive")
+				)
+			)
+		)
+		(libpart
+			(lib "Diode")
+			(part "PMEG40T10ER")
+			(description "40V, 1A low Vf Trench MEGA Schottky barrier rectifier, SOD-123W")
+			(docs "https://assets.nexperia.com/documents/data-sheet/PMEG40T10ER.pdf")
+			(footprints
+				(fp "Nexperia*CFP3*SOD?123W*")
+			)
+			(fields
+				(field
+					(name "Reference") "D")
+				(field
+					(name "Value") "PMEG40T10ER")
+				(field
+					(name "Footprint") "Diode_SMD:Nexperia_CFP3_SOD-123W")
+				(field
+					(name "Datasheet") "https://assets.nexperia.com/documents/data-sheet/PMEG40T10ER.pdf")
+				(field
+					(name "Description") "40V, 1A low Vf Trench MEGA Schottky barrier rectifier, SOD-123W")
+			)
+			(pins
+				(pin
+					(num "1")
+					(name "K")
+					(type "passive")
+				)
+				(pin
+					(num "2")
+					(name "A")
+					(type "passive")
+				)
+			)
+		)
+		(libpart
+			(lib "PESD2CANFD27V-UX")
+			(part "PESD2CANFD27V-UX")
+			(description "PESD2CANFD27V-U - ESD protection for In-vehicle networks")
+			(docs "https://assets.nexperia.com/documents/data-sheet/PESD2CANFD27V-U.pdf")
+			(fields
+				(field
+					(name "Reference") "D")
+				(field
+					(name "Value") "PESD2CANFD27V-UX")
+				(field
+					(name "Footprint") "SOT65P210X110-3N")
+				(field
+					(name "Datasheet") "https://assets.nexperia.com/documents/data-sheet/PESD2CANFD27V-U.pdf")
+				(field
+					(name "Description") "PESD2CANFD27V-U - ESD protection for In-vehicle networks")
+				(field
+					(name "Height") "1.1")
+				(field
+					(name "Manufacturer_Name") "Nexperia")
+				(field
+					(name "Manufacturer_Part_Number") "PESD2CANFD27V-UX")
+				(field
+					(name "Mouser Part Number") "771-PESD2CANFD27V-UX")
+				(field
+					(name "Mouser Price/Stock") "https://www.mouser.co.uk/ProductDetail/Nexperia/PESD2CANFD27V-UX?qs=OlC7AqGiEDkmlyS0XSihfg%3D%3D")
+				(field
+					(name "Arrow Part Number") "PESD2CANFD27V-UX")
+				(field
+					(name "Arrow Price/Stock") "https://www.arrow.com/en/products/pesd2canfd27v-ux/nexperia?utm_currency=USD&region=nac")
+			)
+			(pins
+				(pin
+					(num "1")
+					(name "K1")
+					(type "passive")
+				)
+				(pin
+					(num "2")
+					(name "K2")
+					(type "passive")
+				)
+				(pin
+					(num "3")
+					(name "CC")
+					(type "passive")
+				)
+			)
+		)
+		(libpart
+			(lib "PMEG6020ELRX")
+			(part "PMEG6020ELRX")
+			(description "Schottky Diodes & Rectifiers 60 V, 2 A low leakage current Schottky barrier rectifier")
+			(docs "https://assets.nexperia.com/documents/data-sheet/PMEG6020ELR.pdf")
+			(fields
+				(field
+					(name "Reference") "D")
+				(field
+					(name "Value") "PMEG6020ELRX")
+				(field
+					(name "Footprint") "SODFL3517X110N")
+				(field
+					(name "Datasheet") "https://assets.nexperia.com/documents/data-sheet/PMEG6020ELR.pdf")
+				(field
+					(name "Description") "Schottky Diodes & Rectifiers 60 V, 2 A low leakage current Schottky barrier rectifier")
+				(field
+					(name "Height") "1.1")
+				(field
+					(name "Manufacturer_Name") "Nexperia")
+				(field
+					(name "Manufacturer_Part_Number") "PMEG6020ELRX")
+				(field
+					(name "Mouser Part Number") "771-PMEG6020ELRX")
+				(field
+					(name "Mouser Price/Stock") "https://www.mouser.co.uk/ProductDetail/Nexperia/PMEG6020ELRX?qs=Yna0arPQ0CRpJPqfEnTI0w%3D%3D")
+				(field
+					(name "Arrow Part Number") "PMEG6020ELRX")
+				(field
+					(name "Arrow Price/Stock") "https://www.arrow.com/en/products/pmeg6020elrx/nexperia?utm_currency=USD&region=nac")
+			)
+			(pins
+				(pin
+					(num "1")
+					(name "K")
+					(type "passive")
+				)
+				(pin
+					(num "2")
+					(name "A")
+					(type "passive")
+				)
+			)
+		)
+		(libpart
+			(lib "SIJA72ADP-T1-GE3")
+			(part "SIJA72ADP-T1-GE3")
+			(description "VISHAY - SIJA72ADP-T1-GE3 - Power MOSFET, N Channel, 40 V, 96 A, 0.00285 ohm, PowerPAK SO, Surface Mount")
+			(docs "https://componentsearchengine.com/Datasheets/2/SIJA72ADP-T1-GE3.pdf")
+			(fields
+				(field
+					(name "Reference") "Q")
+				(field
+					(name "Value") "SIJA72ADP-T1-GE3")
+				(field
+					(name "Footprint") "SIJA72ADPT1GE3")
+				(field
+					(name "Datasheet") "https://componentsearchengine.com/Datasheets/2/SIJA72ADP-T1-GE3.pdf")
+				(field
+					(name "Description") "VISHAY - SIJA72ADP-T1-GE3 - Power MOSFET, N Channel, 40 V, 96 A, 0.00285 ohm, PowerPAK SO, Surface Mount")
+				(field
+					(name "Height") "1.267")
+				(field
+					(name "Manufacturer_Name") "Vishay")
+				(field
+					(name "Manufacturer_Part_Number") "SIJA72ADP-T1-GE3")
+				(field
+					(name "Mouser Part Number") "78-SIJA72ADP-T1-GE3")
+				(field
+					(name "Mouser Price/Stock") "https://www.mouser.co.uk/ProductDetail/Vishay-Semiconductors/SIJA72ADP-T1-GE3?qs=lc2O%252BfHJPVbkD9hVwXivpw%3D%3D")
+				(field
+					(name "Arrow Part Number") "SIJA72ADP-T1-GE3")
+				(field
+					(name "Arrow Price/Stock") "https://www.arrow.com/en/products/sija72adp-t1-ge3/vishay")
+			)
+			(pins
+				(pin
+					(num "1")
+					(name "S_1")
+					(type "passive")
+				)
+				(pin
+					(num "2")
+					(name "S_2")
+					(type "passive")
+				)
+				(pin
+					(num "3")
+					(name "S_3")
+					(type "passive")
+				)
+				(pin
+					(num "4")
+					(name "G")
+					(type "passive")
+				)
+				(pin
+					(num "5")
+					(name "D_1")
+					(type "passive")
+				)
+				(pin
+					(num "6")
+					(name "D_2")
+					(type "passive")
+				)
+				(pin
+					(num "7")
+					(name "D_3")
+					(type "passive")
+				)
+				(pin
+					(num "8")
+					(name "D_4")
+					(type "passive")
+				)
+			)
+		)
+		(libpart
 			(lib "dsPIC33CDVC256MP506")
 			(part "DSPIC33CDVC256MP506-E_M9")
 			(docs "DSPIC33CDVC256MP506-E/M9")
@@ -7307,6 +8684,10 @@
 			(logical "Device")
 			(uri "${KICAD10_SYMBOL_DIR}/Device.kicad_sym")
 		)
+		(library
+			(logical "Diode")
+			(uri "${KICAD10_SYMBOL_DIR}/Diode.kicad_sym")
+		)
 	)
 	(nets
 		(net
@@ -7491,6 +8872,12 @@
 			(name "/CANH")
 			(class "Default")
 			(node
+				(ref "D22")
+				(pin "1")
+				(pinfunction "K1_1")
+				(pintype "passive")
+			)
+			(node
 				(ref "J4")
 				(pin "4")
 				(pinfunction "Pin_4_4")
@@ -7522,6 +8909,12 @@
 			(code "11")
 			(name "/CANL")
 			(class "Default")
+			(node
+				(ref "D22")
+				(pin "2")
+				(pinfunction "K2_2")
+				(pintype "passive")
+			)
 			(node
 				(ref "J4")
 				(pin "2")
@@ -7793,6 +9186,38 @@
 				(pintype "passive")
 			)
 			(node
+				(ref "D10")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "D11")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "D12")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "D22")
+				(pin "3")
+				(pinfunction "CC_3")
+				(pintype "passive")
+			)
+			(node
+				(ref "D24")
+				(pin "2")
+				(pinfunction "A_2")
+				(pintype "passive")
+			)
+			(node
+				(ref "D9")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
 				(ref "J1")
 				(pin "2")
 				(pinfunction "Pin_2_2")
@@ -7832,6 +9257,60 @@
 				(ref "LD1")
 				(pin "1")
 				(pinfunction "K_1")
+				(pintype "passive")
+			)
+			(node
+				(ref "Q2")
+				(pin "1")
+				(pinfunction "S_1_1")
+				(pintype "passive")
+			)
+			(node
+				(ref "Q2")
+				(pin "2")
+				(pinfunction "S_2_2")
+				(pintype "passive")
+			)
+			(node
+				(ref "Q2")
+				(pin "3")
+				(pinfunction "S_3_3")
+				(pintype "passive")
+			)
+			(node
+				(ref "Q4")
+				(pin "1")
+				(pinfunction "S_1_1")
+				(pintype "passive")
+			)
+			(node
+				(ref "Q4")
+				(pin "2")
+				(pinfunction "S_2_2")
+				(pintype "passive")
+			)
+			(node
+				(ref "Q4")
+				(pin "3")
+				(pinfunction "S_3_3")
+				(pintype "passive")
+			)
+			(node
+				(ref "Q6")
+				(pin "1")
+				(pinfunction "S_1_1")
+				(pintype "passive")
+			)
+			(node
+				(ref "Q6")
+				(pin "2")
+				(pinfunction "S_2_2")
+				(pintype "passive")
+			)
+			(node
+				(ref "Q6")
+				(pin "3")
+				(pinfunction "S_3_3")
 				(pintype "passive")
 			)
 			(node
@@ -7989,6 +9468,12 @@
 				(pintype "passive")
 			)
 			(node
+				(ref "Q1")
+				(pin "4")
+				(pinfunction "G_4")
+				(pintype "passive")
+			)
+			(node
 				(ref "R154")
 				(pin "1")
 				(pintype "passive")
@@ -8009,6 +9494,12 @@
 				(pintype "passive")
 			)
 			(node
+				(ref "Q3")
+				(pin "4")
+				(pinfunction "G_4")
+				(pintype "passive")
+			)
+			(node
 				(ref "R156")
 				(pin "1")
 				(pintype "passive")
@@ -8026,6 +9517,12 @@
 			(node
 				(ref "C107")
 				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "Q5")
+				(pin "4")
+				(pinfunction "G_4")
 				(pintype "passive")
 			)
 			(node
@@ -8236,6 +9733,12 @@
 				(pintype "passive")
 			)
 			(node
+				(ref "Q2")
+				(pin "4")
+				(pinfunction "G_4")
+				(pintype "passive")
+			)
+			(node
 				(ref "R158")
 				(pin "1")
 				(pintype "passive")
@@ -8256,6 +9759,12 @@
 				(pintype "passive")
 			)
 			(node
+				(ref "Q4")
+				(pin "4")
+				(pinfunction "G_4")
+				(pintype "passive")
+			)
+			(node
 				(ref "R157")
 				(pin "1")
 				(pintype "passive")
@@ -8273,6 +9782,12 @@
 			(node
 				(ref "C109")
 				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "Q6")
+				(pin "4")
+				(pinfunction "G_4")
 				(pintype "passive")
 			)
 			(node
@@ -8443,6 +9958,53 @@
 				(pintype "passive")
 			)
 			(node
+				(ref "D9")
+				(pin "3")
+				(pintype "passive")
+			)
+			(node
+				(ref "Q1")
+				(pin "1")
+				(pinfunction "S_1_1")
+				(pintype "passive")
+			)
+			(node
+				(ref "Q1")
+				(pin "2")
+				(pinfunction "S_2_2")
+				(pintype "passive")
+			)
+			(node
+				(ref "Q1")
+				(pin "3")
+				(pinfunction "S_3_3")
+				(pintype "passive")
+			)
+			(node
+				(ref "Q2")
+				(pin "5")
+				(pinfunction "D_1_5")
+				(pintype "passive")
+			)
+			(node
+				(ref "Q2")
+				(pin "6")
+				(pinfunction "D_2_6")
+				(pintype "passive")
+			)
+			(node
+				(ref "Q2")
+				(pin "7")
+				(pinfunction "D_3_7")
+				(pintype "passive")
+			)
+			(node
+				(ref "Q2")
+				(pin "8")
+				(pinfunction "D_4_8")
+				(pintype "passive")
+			)
+			(node
 				(ref "R110")
 				(pin "2")
 				(pintype "passive")
@@ -8484,6 +10046,53 @@
 				(pintype "passive")
 			)
 			(node
+				(ref "D10")
+				(pin "3")
+				(pintype "passive")
+			)
+			(node
+				(ref "Q3")
+				(pin "1")
+				(pinfunction "S_1_1")
+				(pintype "passive")
+			)
+			(node
+				(ref "Q3")
+				(pin "2")
+				(pinfunction "S_2_2")
+				(pintype "passive")
+			)
+			(node
+				(ref "Q3")
+				(pin "3")
+				(pinfunction "S_3_3")
+				(pintype "passive")
+			)
+			(node
+				(ref "Q4")
+				(pin "5")
+				(pinfunction "D_1_5")
+				(pintype "passive")
+			)
+			(node
+				(ref "Q4")
+				(pin "6")
+				(pinfunction "D_2_6")
+				(pintype "passive")
+			)
+			(node
+				(ref "Q4")
+				(pin "7")
+				(pinfunction "D_3_7")
+				(pintype "passive")
+			)
+			(node
+				(ref "Q4")
+				(pin "8")
+				(pinfunction "D_4_8")
+				(pintype "passive")
+			)
+			(node
 				(ref "R112")
 				(pin "2")
 				(pintype "passive")
@@ -8517,6 +10126,53 @@
 			(node
 				(ref "C113")
 				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "D11")
+				(pin "3")
+				(pintype "passive")
+			)
+			(node
+				(ref "Q5")
+				(pin "1")
+				(pinfunction "S_1_1")
+				(pintype "passive")
+			)
+			(node
+				(ref "Q5")
+				(pin "2")
+				(pinfunction "S_2_2")
+				(pintype "passive")
+			)
+			(node
+				(ref "Q5")
+				(pin "3")
+				(pinfunction "S_3_3")
+				(pintype "passive")
+			)
+			(node
+				(ref "Q6")
+				(pin "5")
+				(pinfunction "D_1_5")
+				(pintype "passive")
+			)
+			(node
+				(ref "Q6")
+				(pin "6")
+				(pinfunction "D_2_6")
+				(pintype "passive")
+			)
+			(node
+				(ref "Q6")
+				(pin "7")
+				(pinfunction "D_3_7")
+				(pintype "passive")
+			)
+			(node
+				(ref "Q6")
+				(pin "8")
+				(pinfunction "D_4_8")
 				(pintype "passive")
 			)
 			(node
@@ -8786,6 +10442,12 @@
 			(name "/VBA")
 			(class "Default")
 			(node
+				(ref "D15")
+				(pin "2")
+				(pinfunction "A_2")
+				(pintype "passive")
+			)
+			(node
 				(ref "U9")
 				(pin "58")
 				(pinfunction "VBA_58")
@@ -8797,6 +10459,12 @@
 			(name "/VBB")
 			(class "Default")
 			(node
+				(ref "D16")
+				(pin "2")
+				(pinfunction "A_2")
+				(pintype "passive")
+			)
+			(node
 				(ref "U9")
 				(pin "61")
 				(pinfunction "VBB_61")
@@ -8807,6 +10475,12 @@
 			(code "64")
 			(name "/VBC")
 			(class "Default")
+			(node
+				(ref "D17")
+				(pin "2")
+				(pinfunction "A_2")
+				(pintype "passive")
+			)
 			(node
 				(ref "U9")
 				(pin "64")
@@ -8846,6 +10520,24 @@
 			(node
 				(ref "C51")
 				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "D15")
+				(pin "1")
+				(pinfunction "K_1")
+				(pintype "passive")
+			)
+			(node
+				(ref "D16")
+				(pin "1")
+				(pinfunction "K_1")
+				(pintype "passive")
+			)
+			(node
+				(ref "D17")
+				(pin "1")
+				(pinfunction "K_1")
 				(pintype "passive")
 			)
 			(node
@@ -8904,6 +10596,78 @@
 				(ref "J1")
 				(pin "1")
 				(pinfunction "Pin_1_1")
+				(pintype "passive")
+			)
+			(node
+				(ref "Q1")
+				(pin "5")
+				(pinfunction "D_1_5")
+				(pintype "passive")
+			)
+			(node
+				(ref "Q1")
+				(pin "6")
+				(pinfunction "D_2_6")
+				(pintype "passive")
+			)
+			(node
+				(ref "Q1")
+				(pin "7")
+				(pinfunction "D_3_7")
+				(pintype "passive")
+			)
+			(node
+				(ref "Q1")
+				(pin "8")
+				(pinfunction "D_4_8")
+				(pintype "passive")
+			)
+			(node
+				(ref "Q3")
+				(pin "5")
+				(pinfunction "D_1_5")
+				(pintype "passive")
+			)
+			(node
+				(ref "Q3")
+				(pin "6")
+				(pinfunction "D_2_6")
+				(pintype "passive")
+			)
+			(node
+				(ref "Q3")
+				(pin "7")
+				(pinfunction "D_3_7")
+				(pintype "passive")
+			)
+			(node
+				(ref "Q3")
+				(pin "8")
+				(pinfunction "D_4_8")
+				(pintype "passive")
+			)
+			(node
+				(ref "Q5")
+				(pin "5")
+				(pinfunction "D_1_5")
+				(pintype "passive")
+			)
+			(node
+				(ref "Q5")
+				(pin "6")
+				(pinfunction "D_2_6")
+				(pintype "passive")
+			)
+			(node
+				(ref "Q5")
+				(pin "7")
+				(pinfunction "D_3_7")
+				(pintype "passive")
+			)
+			(node
+				(ref "Q5")
+				(pin "8")
+				(pinfunction "D_4_8")
 				(pintype "passive")
 			)
 			(node
@@ -8987,6 +10751,26 @@
 				(pintype "passive")
 			)
 			(node
+				(ref "D10")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "D11")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "D12")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "D9")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
 				(ref "J2")
 				(pin "2")
 				(pinfunction "Pin_2_2")
@@ -9032,6 +10816,12 @@
 			(name "/VREG")
 			(class "Default")
 			(node
+				(ref "D24")
+				(pin "1")
+				(pinfunction "K_1")
+				(pintype "passive")
+			)
+			(node
 				(ref "R54")
 				(pin "1")
 				(pintype "passive")
@@ -9050,6 +10840,11 @@
 			(node
 				(ref "C85")
 				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "D12")
+				(pin "3")
 				(pintype "passive")
 			)
 			(node

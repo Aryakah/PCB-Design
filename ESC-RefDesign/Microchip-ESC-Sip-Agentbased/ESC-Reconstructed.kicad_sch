@@ -3809,6 +3809,838 @@
 	
 	(embedded_fonts no)
 )
+
+(symbol "PESD2CANFD27V-UX:PESD2CANFD27V-UX" (in_bom yes) (on_board yes)
+    (property "Reference" "D" (at 19.05 7.62 0)
+      (effects (font (size 1.27 1.27)) (justify left top))
+    )
+    (property "Value" "PESD2CANFD27V-UX" (at 19.05 5.08 0)
+      (effects (font (size 1.27 1.27)) (justify left top))
+    )
+    (property "Footprint" "SOT65P210X110-3N" (at 19.05 -94.92 0)
+      (effects (font (size 1.27 1.27)) (justify left top) hide)
+    )
+    (property "Datasheet" "https://assets.nexperia.com/documents/data-sheet/PESD2CANFD27V-U.pdf" (at 19.05 -194.92 0)
+      (effects (font (size 1.27 1.27)) (justify left top) hide)
+    )
+    (property "ki_description" "PESD2CANFD27V-U - ESD protection for In-vehicle networks" (at 19.05 -294.92 0)
+      (effects (font (size 1.27 1.27)) (justify left top) hide)
+    )
+    (property "Height" "1.1" (at 19.05 -394.92 0)
+      (effects (font (size 1.27 1.27)) (justify left top) hide)
+    )
+    (property "Manufacturer_Name" "Nexperia" (at 19.05 -494.92 0)
+      (effects (font (size 1.27 1.27)) (justify left top) hide)
+    )
+    (property "Manufacturer_Part_Number" "PESD2CANFD27V-UX" (at 19.05 -594.92 0)
+      (effects (font (size 1.27 1.27)) (justify left top) hide)
+    )
+    (property "Mouser Part Number" "771-PESD2CANFD27V-UX" (at 19.05 -694.92 0)
+      (effects (font (size 1.27 1.27)) (justify left top) hide)
+    )
+    (property "Mouser Price/Stock" "https://www.mouser.co.uk/ProductDetail/Nexperia/PESD2CANFD27V-UX?qs=OlC7AqGiEDkmlyS0XSihfg%3D%3D" (at 19.05 -794.92 0)
+      (effects (font (size 1.27 1.27)) (justify left top) hide)
+    )
+    (property "Arrow Part Number" "PESD2CANFD27V-UX" (at 19.05 -894.92 0)
+      (effects (font (size 1.27 1.27)) (justify left top) hide)
+    )
+    (property "Arrow Price/Stock" "https://www.arrow.com/en/products/pesd2canfd27v-ux/nexperia?utm_currency=USD&region=nac" (at 19.05 -994.92 0)
+      (effects (font (size 1.27 1.27)) (justify left top) hide)
+    )
+    (rectangle
+      (start 5.08 2.54)
+      (end 17.78 -5.08)
+      (stroke (width 0.254) (type default))
+      (fill (type background))
+    )
+    (pin passive line (at 0 0 0) (length 5.08)
+      (name "K1" (effects (font (size 1.27 1.27))))
+      (number "1" (effects (font (size 1.27 1.27))))
+    )
+    (pin passive line (at 0 -2.54 0) (length 5.08)
+      (name "K2" (effects (font (size 1.27 1.27))))
+      (number "2" (effects (font (size 1.27 1.27))))
+    )
+    (pin passive line (at 22.86 0 180) (length 5.08)
+      (name "CC" (effects (font (size 1.27 1.27))))
+      (number "3" (effects (font (size 1.27 1.27))))
+    )
+  )
+
+(symbol "SIJA72ADP-T1-GE3:SIJA72ADP-T1-GE3" (in_bom yes) (on_board yes)
+    (property "Reference" "Q" (at 21.59 7.62 0)
+      (effects (font (size 1.27 1.27)) (justify left top))
+    )
+    (property "Value" "SIJA72ADP-T1-GE3" (at 21.59 5.08 0)
+      (effects (font (size 1.27 1.27)) (justify left top))
+    )
+    (property "Footprint" "SIJA72ADPT1GE3" (at 21.59 -94.92 0)
+      (effects (font (size 1.27 1.27)) (justify left top) hide)
+    )
+    (property "Datasheet" "https://componentsearchengine.com/Datasheets/2/SIJA72ADP-T1-GE3.pdf" (at 21.59 -194.92 0)
+      (effects (font (size 1.27 1.27)) (justify left top) hide)
+    )
+    (property "ki_description" "VISHAY - SIJA72ADP-T1-GE3 - Power MOSFET, N Channel, 40 V, 96 A, 0.00285 ohm, PowerPAK SO, Surface Mount" (at 21.59 -294.92 0)
+      (effects (font (size 1.27 1.27)) (justify left top) hide)
+    )
+    (property "Height" "1.267" (at 21.59 -394.92 0)
+      (effects (font (size 1.27 1.27)) (justify left top) hide)
+    )
+    (property "Manufacturer_Name" "Vishay" (at 21.59 -494.92 0)
+      (effects (font (size 1.27 1.27)) (justify left top) hide)
+    )
+    (property "Manufacturer_Part_Number" "SIJA72ADP-T1-GE3" (at 21.59 -594.92 0)
+      (effects (font (size 1.27 1.27)) (justify left top) hide)
+    )
+    (property "Mouser Part Number" "78-SIJA72ADP-T1-GE3" (at 21.59 -694.92 0)
+      (effects (font (size 1.27 1.27)) (justify left top) hide)
+    )
+    (property "Mouser Price/Stock" "https://www.mouser.co.uk/ProductDetail/Vishay-Semiconductors/SIJA72ADP-T1-GE3?qs=lc2O%252BfHJPVbkD9hVwXivpw%3D%3D" (at 21.59 -794.92 0)
+      (effects (font (size 1.27 1.27)) (justify left top) hide)
+    )
+    (property "Arrow Part Number" "SIJA72ADP-T1-GE3" (at 21.59 -894.92 0)
+      (effects (font (size 1.27 1.27)) (justify left top) hide)
+    )
+    (property "Arrow Price/Stock" "https://www.arrow.com/en/products/sija72adp-t1-ge3/vishay" (at 21.59 -994.92 0)
+      (effects (font (size 1.27 1.27)) (justify left top) hide)
+    )
+    (rectangle
+      (start 5.08 2.54)
+      (end 20.32 -10.16)
+      (stroke (width 0.254) (type default))
+      (fill (type background))
+    )
+    (pin passive line (at 0 0 0) (length 5.08)
+      (name "S_1" (effects (font (size 1.27 1.27))))
+      (number "1" (effects (font (size 1.27 1.27))))
+    )
+    (pin passive line (at 0 -2.54 0) (length 5.08)
+      (name "S_2" (effects (font (size 1.27 1.27))))
+      (number "2" (effects (font (size 1.27 1.27))))
+    )
+    (pin passive line (at 0 -5.08 0) (length 5.08)
+      (name "S_3" (effects (font (size 1.27 1.27))))
+      (number "3" (effects (font (size 1.27 1.27))))
+    )
+    (pin passive line (at 0 -7.62 0) (length 5.08)
+      (name "G" (effects (font (size 1.27 1.27))))
+      (number "4" (effects (font (size 1.27 1.27))))
+    )
+    (pin passive line (at 25.4 0 180) (length 5.08)
+      (name "D_1" (effects (font (size 1.27 1.27))))
+      (number "5" (effects (font (size 1.27 1.27))))
+    )
+    (pin passive line (at 25.4 -2.54 180) (length 5.08)
+      (name "D_2" (effects (font (size 1.27 1.27))))
+      (number "6" (effects (font (size 1.27 1.27))))
+    )
+    (pin passive line (at 25.4 -5.08 180) (length 5.08)
+      (name "D_3" (effects (font (size 1.27 1.27))))
+      (number "7" (effects (font (size 1.27 1.27))))
+    )
+    (pin passive line (at 25.4 -7.62 180) (length 5.08)
+      (name "D_4" (effects (font (size 1.27 1.27))))
+      (number "8" (effects (font (size 1.27 1.27))))
+    )
+  )
+
+(symbol "PMEG6020ELRX:PMEG6020ELRX" (in_bom yes) (on_board yes) (pin_names hide)
+    (property "Reference" "D" (at 12.7 8.89 0)
+      (effects (font (size 1.27 1.27)) (justify left top))
+    )
+    (property "Value" "PMEG6020ELRX" (at 12.7 6.35 0)
+      (effects (font (size 1.27 1.27)) (justify left top))
+    )
+    (property "Footprint" "SODFL3517X110N" (at 12.7 -93.65 0)
+      (effects (font (size 1.27 1.27)) (justify left top) hide)
+    )
+    (property "Datasheet" "https://assets.nexperia.com/documents/data-sheet/PMEG6020ELR.pdf" (at 12.7 -193.65 0)
+      (effects (font (size 1.27 1.27)) (justify left top) hide)
+    )
+    (property "ki_description" "Schottky Diodes & Rectifiers 60 V, 2 A low leakage current Schottky barrier rectifier" (at 12.7 -293.65 0)
+      (effects (font (size 1.27 1.27)) (justify left top) hide)
+    )
+    (property "Height" "1.1" (at 12.7 -393.65 0)
+      (effects (font (size 1.27 1.27)) (justify left top) hide)
+    )
+    (property "Manufacturer_Name" "Nexperia" (at 12.7 -493.65 0)
+      (effects (font (size 1.27 1.27)) (justify left top) hide)
+    )
+    (property "Manufacturer_Part_Number" "PMEG6020ELRX" (at 12.7 -593.65 0)
+      (effects (font (size 1.27 1.27)) (justify left top) hide)
+    )
+    (property "Mouser Part Number" "771-PMEG6020ELRX" (at 12.7 -693.65 0)
+      (effects (font (size 1.27 1.27)) (justify left top) hide)
+    )
+    (property "Mouser Price/Stock" "https://www.mouser.co.uk/ProductDetail/Nexperia/PMEG6020ELRX?qs=Yna0arPQ0CRpJPqfEnTI0w%3D%3D" (at 12.7 -793.65 0)
+      (effects (font (size 1.27 1.27)) (justify left top) hide)
+    )
+    (property "Arrow Part Number" "PMEG6020ELRX" (at 12.7 -893.65 0)
+      (effects (font (size 1.27 1.27)) (justify left top) hide)
+    )
+    (property "Arrow Price/Stock" "https://www.arrow.com/en/products/pmeg6020elrx/nexperia?utm_currency=USD&region=nac" (at 12.7 -993.65 0)
+      (effects (font (size 1.27 1.27)) (justify left top) hide)
+    )
+    (polyline
+      (pts
+        (xy 7.62 2.54)
+        (xy 7.62 -2.54)
+      )
+      (stroke (width 0.254) (type default))
+      (fill (type none))
+    )
+    (polyline
+      (pts
+        (xy 7.62 2.54)
+        (xy 8.636 2.54)
+      )
+      (stroke (width 0.254) (type default))
+      (fill (type none))
+    )
+    (polyline
+      (pts
+        (xy 8.636 1.524)
+        (xy 8.636 2.54)
+      )
+      (stroke (width 0.254) (type default))
+      (fill (type none))
+    )
+    (polyline
+      (pts
+        (xy 7.62 -2.54)
+        (xy 6.604 -2.54)
+      )
+      (stroke (width 0.254) (type default))
+      (fill (type none))
+    )
+    (polyline
+      (pts
+        (xy 6.604 -1.524)
+        (xy 6.604 -2.54)
+      )
+      (stroke (width 0.254) (type default))
+      (fill (type none))
+    )
+    (polyline
+      (pts
+        (xy 5.08 0)
+        (xy 7.62 0)
+      )
+      (stroke (width 0.254) (type default))
+      (fill (type none))
+    )
+    (polyline
+      (pts
+        (xy 12.7 0)
+        (xy 15.24 0)
+      )
+      (stroke (width 0.254) (type default))
+      (fill (type none))
+    )
+    (polyline
+      (pts
+        (xy 7.62 0)
+        (xy 12.7 2.54)
+        (xy 12.7 -2.54)
+        (xy 7.62 0)
+      )
+      (stroke (width 0.254) (type default))
+      (fill (type outline))
+    )
+    (pin passive line (at 2.54 0 0) (length 2.54)
+      (name "K" (effects (font (size 1.27 1.27))))
+      (number "1" (effects (font (size 1.27 1.27))))
+    )
+    (pin passive line (at 17.78 0 180) (length 2.54)
+      (name "A" (effects (font (size 1.27 1.27))))
+      (number "2" (effects (font (size 1.27 1.27))))
+    )
+  )
+
+(symbol "Diode:PMEG4010CEH"
+		(extends "PMEG40T10ER")
+		(property "Reference" "D"
+			(at 0 2.54 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "PMEG4010CEH"
+			(at 0 -2.54 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Diode_SMD:D_SOD-123F"
+			(at 0 -4.445 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://assets.nexperia.com/documents/data-sheet/PMEG4010CEH_PMEG4010CEJ.pdf"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "40V, 1A very low Vf MEGA Schottky barrier rectifier, SOD-123F"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "ki_keywords" "forward voltage diode"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "ki_fp_filters" "D*SOD?123F*"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(embedded_fonts no)
+	)
+
+(symbol "Diode:PMEG40T10ER"
+		(pin_numbers
+			(hide yes)
+		)
+		(pin_names
+			(hide yes)
+		)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(duplicate_pin_numbers_are_jumpers no)
+		(property "Reference" "D"
+			(at 0 2.54 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "PMEG40T10ER"
+			(at 0 -2.54 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Diode_SMD:Nexperia_CFP3_SOD-123W"
+			(at 0 -4.445 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://assets.nexperia.com/documents/data-sheet/PMEG40T10ER.pdf"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "40V, 1A low Vf Trench MEGA Schottky barrier rectifier, SOD-123W"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "ki_keywords" "forward voltage diode"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "ki_fp_filters" "Nexperia*CFP3*SOD?123W*"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(symbol "PMEG40T10ER_0_1"
+			(polyline
+				(pts
+					(xy -1.905 0.635) (xy -1.905 1.27) (xy -1.27 1.27) (xy -1.27 -1.27) (xy -0.635 -1.27) (xy -0.635 -0.635)
+				)
+				(stroke
+					(width 0.2032)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 1.27 1.27) (xy 1.27 -1.27) (xy -1.27 0) (xy 1.27 1.27)
+				)
+				(stroke
+					(width 0.2032)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 1.27 0) (xy -1.27 0)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+		)
+		(symbol "PMEG40T10ER_1_1"
+			(pin passive line
+				(at -3.81 0 0)
+				(length 2.54)
+				(name "K"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "1"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at 3.81 0 180)
+				(length 2.54)
+				(name "A"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "2"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+		)
+		(embedded_fonts no)
+	)
+
+(symbol "Diode:BAS40-04"
+		(pin_names
+			(offset 1.016)
+		)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(duplicate_pin_numbers_are_jumpers no)
+		(property "Reference" "D"
+			(at 0.635 -1.27 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "BAS40-04"
+			(at -6.35 5.715 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Package_TO_SOT_SMD:SOT-23"
+			(at -6.35 7.62 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Datasheet" "http://www.vishay.com/docs/85701/bas40v.pdf"
+			(at -3.048 2.54 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "40V 0.2A Dual Small Signal Schottky Diodes"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "ki_keywords" "Schottky, Diode"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "ki_fp_filters" "SOT?23*"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(symbol "BAS40-04_0_1"
+			(polyline
+				(pts
+					(xy -4.445 3.81) (xy -4.445 1.27) (xy -2.54 2.54) (xy -4.445 3.81)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy -3.81 2.54) (xy -1.27 2.54)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy -3.175 1.27) (xy -3.175 1.524)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy -2.54 3.81) (xy -1.905 3.81)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy -2.54 1.27) (xy -3.175 1.27)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy -2.54 1.27) (xy -2.54 3.81)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy -1.905 3.81) (xy -1.905 3.556)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy -1.905 2.54) (xy 1.905 2.54)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(circle
+				(center 0 2.54)
+				(radius 0.254)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type outline)
+				)
+			)
+			(polyline
+				(pts
+					(xy 1.27 2.54) (xy 3.81 2.54)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 1.905 3.81) (xy 1.905 1.27) (xy 3.81 2.54) (xy 1.905 3.81)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 3.175 1.27) (xy 3.175 1.524)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 3.81 3.81) (xy 4.445 3.81)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 3.81 1.27) (xy 3.175 1.27)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 3.81 1.27) (xy 3.81 3.81)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 4.445 3.81) (xy 4.445 3.556)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+		)
+		(symbol "BAS40-04_1_1"
+			(pin passive line
+				(at -7.62 2.54 0)
+				(length 3.81)
+				(name ""
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "1"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at 7.62 2.54 180)
+				(length 3.81)
+				(name ""
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "2"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at 0 -2.54 90)
+				(length 5.08)
+				(name ""
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "3"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+		)
+		(embedded_fonts no)
+	)
 )
 (symbol
 		(lib_id "dsPIC33CDVC256MP506:DSPIC33CDVC256MP506-E_M9")
@@ -14496,6 +15328,2066 @@
 		(fields_autoplaced yes)
 		(effects (font (size 1.27 1.27)) (justify left bottom))
 		(uuid "6d9fffea-2682-4fef-8b06-975b390bfc69" )
+	)
+
+(symbol
+		(lib_id "PESD2CANFD27V-UX:PESD2CANFD27V-UX")
+		(at 430.0000 100.0000 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "bdf5b42b-f49d-4079-ba4f-688b8d9446ad")
+		(property "Reference" "D22"
+			(at 432.9211 99.0411 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Value" "PESD2CANFD27V-UX"
+			(at 432.9211 101.3398 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" "External_Components:SOT65P210X110-3N"
+			(at 430.0000 100.0000 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 430.0000 100.0000 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" ""
+			(at 430.0000 100.0000 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Sim.Library" "all_devices.lib"
+			(at 430.0000 100.0000 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Sim.Name" "PESD2CANFD27V-UX"
+			(at 430.0000 100.0000 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Sim.Pins" "2=1 1=2"
+			(at 430.0000 100.0000 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "2a25f3b1-ed54-4ca7-a329-d6a497936cbc")
+		)
+		(pin "2"
+			(uuid "b97d3cac-e372-4a62-833f-2e8ecf394eb6")
+		)
+		(pin "3"
+			(uuid "5e968b3c-8e82-4a79-8b41-1d8f21a51190")
+		)
+		(instances
+			(project "Q17ng"
+				(path "/cafff4e3-949d-4238-9c26-62c53b5e7c3a"
+					(reference "D22")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(label "CANH"
+		(at 430.0000 100.0000 0)
+		(fields_autoplaced yes)
+		(effects (font (size 1.27 1.27)) (justify left bottom))
+		(uuid "83e4780e-de6f-4eec-96ca-1bc9061dd891" )
+	)
+
+	(label "CANL"
+		(at 430.0000 102.5400 0)
+		(fields_autoplaced yes)
+		(effects (font (size 1.27 1.27)) (justify left bottom))
+		(uuid "aa0af8ec-c1e9-4c80-a3b5-3eccc8576875" )
+	)
+
+	(label "GND"
+		(at 452.8600 100.0000 0)
+		(fields_autoplaced yes)
+		(effects (font (size 1.27 1.27)) (justify left bottom))
+		(uuid "104c83ed-89c0-4f23-b3a7-29b0e766d87a" )
+	)
+
+(symbol
+		(lib_id "PMEG6020ELRX:PMEG6020ELRX")
+		(at 400.0000 160.0000 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "a220701b-1260-4cc4-a459-7a6f2cfa1140")
+		(property "Reference" "D24"
+			(at 402.9211 159.0411 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Value" "PMEG6020ELRX"
+			(at 402.9211 161.3398 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" "External_Components:SODFL3517X110N"
+			(at 400.0000 160.0000 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 400.0000 160.0000 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" ""
+			(at 400.0000 160.0000 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Sim.Library" "all_devices.lib"
+			(at 400.0000 160.0000 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Sim.Name" "PMEG6020ELRX"
+			(at 400.0000 160.0000 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Sim.Pins" "2=1 1=2"
+			(at 400.0000 160.0000 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "0ee362e5-9bc0-48ed-ad7d-2f42bd68ada2")
+		)
+		(pin "2"
+			(uuid "87c733a6-e8ec-4ed2-aa11-a95fefbc8d9a")
+		)
+		(instances
+			(project "Q17ng"
+				(path "/cafff4e3-949d-4238-9c26-62c53b5e7c3a"
+					(reference "D24")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(label "VREG"
+		(at 402.5400 160.0000 0)
+		(fields_autoplaced yes)
+		(effects (font (size 1.27 1.27)) (justify left bottom))
+		(uuid "d1a18959-f77b-42bc-b057-f1f996fc40ed" )
+	)
+
+	(label "GND"
+		(at 417.7800 160.0000 0)
+		(fields_autoplaced yes)
+		(effects (font (size 1.27 1.27)) (justify left bottom))
+		(uuid "b98dd9a5-7d30-49db-9493-04ac1cccf5f0" )
+	)
+
+(symbol
+		(lib_id "Diode:PMEG40T10ER")
+		(at 410.0000 180.0000 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "46adf38e-bd31-4257-9941-8643ca7f1eef")
+		(property "Reference" "D15"
+			(at 412.9211 179.0411 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Value" "PMEG4010CEH.115"
+			(at 412.9211 181.3398 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" "Diode_SMD:D_SOD-123F"
+			(at 410.0000 180.0000 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 410.0000 180.0000 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" ""
+			(at 410.0000 180.0000 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Sim.Library" "all_devices.lib"
+			(at 410.0000 180.0000 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Sim.Name" "PMEG4010CEH.115"
+			(at 410.0000 180.0000 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Sim.Pins" "2=1 1=2"
+			(at 410.0000 180.0000 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "f65687a3-9986-4de8-89de-101c442e5ae6")
+		)
+		(pin "2"
+			(uuid "4c66aa8b-64ab-4e58-899b-20b8de84fcdc")
+		)
+		(instances
+			(project "Q17ng"
+				(path "/cafff4e3-949d-4238-9c26-62c53b5e7c3a"
+					(reference "D15")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(label "VBOOT"
+		(at 406.1900 180.0000 0)
+		(fields_autoplaced yes)
+		(effects (font (size 1.27 1.27)) (justify left bottom))
+		(uuid "87801c77-d6d4-44a1-abb0-3b78deea9da1" )
+	)
+
+	(label "VBA"
+		(at 413.8100 180.0000 0)
+		(fields_autoplaced yes)
+		(effects (font (size 1.27 1.27)) (justify left bottom))
+		(uuid "77f1588f-4c47-4ce3-bdc4-af5fa1869aa3" )
+	)
+
+(symbol
+		(lib_id "Diode:PMEG40T10ER")
+		(at 430.0000 180.0000 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "2bb1dfba-66a7-4b53-a1db-dff9e83794b7")
+		(property "Reference" "D16"
+			(at 432.9211 179.0411 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Value" "PMEG4010CEH.115"
+			(at 432.9211 181.3398 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" "Diode_SMD:D_SOD-123F"
+			(at 430.0000 180.0000 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 430.0000 180.0000 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" ""
+			(at 430.0000 180.0000 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Sim.Library" "all_devices.lib"
+			(at 430.0000 180.0000 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Sim.Name" "PMEG4010CEH.115"
+			(at 430.0000 180.0000 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Sim.Pins" "2=1 1=2"
+			(at 430.0000 180.0000 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "50b59461-c7ea-4f98-96b6-50dd79128320")
+		)
+		(pin "2"
+			(uuid "28bfbc2b-eae6-4025-9e56-8d1f6e615ffa")
+		)
+		(instances
+			(project "Q17ng"
+				(path "/cafff4e3-949d-4238-9c26-62c53b5e7c3a"
+					(reference "D16")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(label "VBOOT"
+		(at 426.1900 180.0000 0)
+		(fields_autoplaced yes)
+		(effects (font (size 1.27 1.27)) (justify left bottom))
+		(uuid "b8bbff16-7e62-40be-b00d-c9fc21c0530d" )
+	)
+
+	(label "VBB"
+		(at 433.8100 180.0000 0)
+		(fields_autoplaced yes)
+		(effects (font (size 1.27 1.27)) (justify left bottom))
+		(uuid "b054c9cf-cf51-426d-b990-05ba4bce2b6a" )
+	)
+
+(symbol
+		(lib_id "Diode:PMEG40T10ER")
+		(at 450.0000 180.0000 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "6c37ed16-08d7-4ef0-a2cc-cf8c5cc06207")
+		(property "Reference" "D17"
+			(at 452.9211 179.0411 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Value" "PMEG4010CEH.115"
+			(at 452.9211 181.3398 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" "Diode_SMD:D_SOD-123F"
+			(at 450.0000 180.0000 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 450.0000 180.0000 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" ""
+			(at 450.0000 180.0000 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Sim.Library" "all_devices.lib"
+			(at 450.0000 180.0000 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Sim.Name" "PMEG4010CEH.115"
+			(at 450.0000 180.0000 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Sim.Pins" "2=1 1=2"
+			(at 450.0000 180.0000 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "31b0ad12-3769-470e-bef3-217d6c4cee5b")
+		)
+		(pin "2"
+			(uuid "e8e9545d-44c2-44db-9a9d-cd7bad6b3033")
+		)
+		(instances
+			(project "Q17ng"
+				(path "/cafff4e3-949d-4238-9c26-62c53b5e7c3a"
+					(reference "D17")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(label "VBOOT"
+		(at 446.1900 180.0000 0)
+		(fields_autoplaced yes)
+		(effects (font (size 1.27 1.27)) (justify left bottom))
+		(uuid "d6f7d8cc-2592-464c-965b-4dafd1186c0b" )
+	)
+
+	(label "VBC"
+		(at 453.8100 180.0000 0)
+		(fields_autoplaced yes)
+		(effects (font (size 1.27 1.27)) (justify left bottom))
+		(uuid "f92592ed-67f0-4388-8572-37f0a66d36ed" )
+	)
+
+(symbol
+		(lib_id "SIJA72ADP-T1-GE3:SIJA72ADP-T1-GE3")
+		(at 470.0000 180.0000 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "58302186-269d-4fbb-ba09-ea76b7697dee")
+		(property "Reference" "Q1"
+			(at 472.9211 179.0411 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Value" "SIJA72ADP-T1-GE3"
+			(at 472.9211 181.3398 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" "External_Components:SIJA72ADPT1GE3"
+			(at 470.0000 180.0000 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 470.0000 180.0000 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" ""
+			(at 470.0000 180.0000 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Sim.Library" "all_devices.lib"
+			(at 470.0000 180.0000 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Sim.Name" "SIJA72ADP-T1-GE3"
+			(at 470.0000 180.0000 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Sim.Pins" "2=1 1=2"
+			(at 470.0000 180.0000 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "101ec2c8-1a65-4bfd-a064-cc7bca84c63c")
+		)
+		(pin "2"
+			(uuid "f93662ec-7cbb-4db3-b21f-3961cd738b07")
+		)
+		(pin "3"
+			(uuid "a00228ce-2fac-4ae2-bb74-b09344fe8278")
+		)
+		(pin "4"
+			(uuid "8606686b-7fec-4598-8d2d-3390d465848c")
+		)
+		(pin "5"
+			(uuid "48278d0c-4792-47e1-a0e4-3a99a4df05bb")
+		)
+		(pin "6"
+			(uuid "b318fa44-7cc1-45b2-a6de-a517a224ab96")
+		)
+		(pin "7"
+			(uuid "6a81ba89-e50c-4364-8eaf-44e5756219a5")
+		)
+		(pin "8"
+			(uuid "e592ab52-1423-4068-b66a-8bc862b5516c")
+		)
+		(instances
+			(project "Q17ng"
+				(path "/cafff4e3-949d-4238-9c26-62c53b5e7c3a"
+					(reference "Q1")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(label "PHASE_A"
+		(at 470.0000 180.0000 0)
+		(fields_autoplaced yes)
+		(effects (font (size 1.27 1.27)) (justify left bottom))
+		(uuid "4a9ce9f8-5723-4143-8298-34c1b5d31125" )
+	)
+
+	(label "PHASE_A"
+		(at 470.0000 182.5400 0)
+		(fields_autoplaced yes)
+		(effects (font (size 1.27 1.27)) (justify left bottom))
+		(uuid "41d818e5-7c21-4795-bb64-84a3fc0b5455" )
+	)
+
+	(label "PHASE_A"
+		(at 470.0000 185.0800 0)
+		(fields_autoplaced yes)
+		(effects (font (size 1.27 1.27)) (justify left bottom))
+		(uuid "3154ac00-7624-47dc-9f95-c1a6efeb72be" )
+	)
+
+	(label "HS_GATE_A"
+		(at 470.0000 187.6200 0)
+		(fields_autoplaced yes)
+		(effects (font (size 1.27 1.27)) (justify left bottom))
+		(uuid "bc0e612c-0e84-492a-9681-2b1cfd611de9" )
+	)
+
+	(label "VDC"
+		(at 495.4000 180.0000 0)
+		(fields_autoplaced yes)
+		(effects (font (size 1.27 1.27)) (justify left bottom))
+		(uuid "9db0fa21-a6a0-4c94-a833-a7a7911ecdcb" )
+	)
+
+	(label "VDC"
+		(at 495.4000 182.5400 0)
+		(fields_autoplaced yes)
+		(effects (font (size 1.27 1.27)) (justify left bottom))
+		(uuid "1f016848-5da5-411b-be5d-ca342dc87f50" )
+	)
+
+	(label "VDC"
+		(at 495.4000 185.0800 0)
+		(fields_autoplaced yes)
+		(effects (font (size 1.27 1.27)) (justify left bottom))
+		(uuid "cbf4353e-423a-4155-a4cb-3a3eb804a92f" )
+	)
+
+	(label "VDC"
+		(at 495.4000 187.6200 0)
+		(fields_autoplaced yes)
+		(effects (font (size 1.27 1.27)) (justify left bottom))
+		(uuid "ebc7c159-c505-4527-a703-9f462329f7ba" )
+	)
+
+(symbol
+		(lib_id "SIJA72ADP-T1-GE3:SIJA72ADP-T1-GE3")
+		(at 470.0000 220.0000 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "f2927ecd-c8f1-466b-b863-a2eca297964c")
+		(property "Reference" "Q2"
+			(at 472.9211 219.0411 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Value" "SIJA72ADP-T1-GE3"
+			(at 472.9211 221.3398 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" "External_Components:SIJA72ADPT1GE3"
+			(at 470.0000 220.0000 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 470.0000 220.0000 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" ""
+			(at 470.0000 220.0000 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Sim.Library" "all_devices.lib"
+			(at 470.0000 220.0000 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Sim.Name" "SIJA72ADP-T1-GE3"
+			(at 470.0000 220.0000 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Sim.Pins" "2=1 1=2"
+			(at 470.0000 220.0000 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "8e524679-5236-4361-a3b0-e87b7a5fe2c9")
+		)
+		(pin "2"
+			(uuid "e1ec8ee7-f95e-4196-814d-48b78f20c9ba")
+		)
+		(pin "3"
+			(uuid "ca747040-4155-452d-a813-4f60e40773cc")
+		)
+		(pin "4"
+			(uuid "aaf9516a-08bb-433c-ad63-e785c2becd9c")
+		)
+		(pin "5"
+			(uuid "1e961516-731c-484f-aef6-84bcd99f3f6a")
+		)
+		(pin "6"
+			(uuid "51604e4c-af35-4a60-bf4f-9013916fb353")
+		)
+		(pin "7"
+			(uuid "28688e38-d43f-4d42-9254-1c80883e11a0")
+		)
+		(pin "8"
+			(uuid "2c66f667-8910-4511-9e36-eaf2a9a97afc")
+		)
+		(instances
+			(project "Q17ng"
+				(path "/cafff4e3-949d-4238-9c26-62c53b5e7c3a"
+					(reference "Q2")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(label "GND"
+		(at 470.0000 220.0000 0)
+		(fields_autoplaced yes)
+		(effects (font (size 1.27 1.27)) (justify left bottom))
+		(uuid "8de2dd20-0961-4035-bb10-2cdf2741a205" )
+	)
+
+	(label "GND"
+		(at 470.0000 222.5400 0)
+		(fields_autoplaced yes)
+		(effects (font (size 1.27 1.27)) (justify left bottom))
+		(uuid "ac0de97d-d009-4bfb-af4e-8a7c6f0431d9" )
+	)
+
+	(label "GND"
+		(at 470.0000 225.0800 0)
+		(fields_autoplaced yes)
+		(effects (font (size 1.27 1.27)) (justify left bottom))
+		(uuid "916ceb01-61ab-4336-a2b4-f12b68b32e2b" )
+	)
+
+	(label "LS_GATE_A"
+		(at 470.0000 227.6200 0)
+		(fields_autoplaced yes)
+		(effects (font (size 1.27 1.27)) (justify left bottom))
+		(uuid "90b96936-9ec2-4034-b331-65ebae08e9a0" )
+	)
+
+	(label "PHASE_A"
+		(at 495.4000 220.0000 0)
+		(fields_autoplaced yes)
+		(effects (font (size 1.27 1.27)) (justify left bottom))
+		(uuid "982e4952-0c79-4fb0-8251-61a5f673afa3" )
+	)
+
+	(label "PHASE_A"
+		(at 495.4000 222.5400 0)
+		(fields_autoplaced yes)
+		(effects (font (size 1.27 1.27)) (justify left bottom))
+		(uuid "6cd367b1-dbe1-40db-8201-05bcc875c518" )
+	)
+
+	(label "PHASE_A"
+		(at 495.4000 225.0800 0)
+		(fields_autoplaced yes)
+		(effects (font (size 1.27 1.27)) (justify left bottom))
+		(uuid "24cb6ca7-f3c0-4b32-9c34-77f2c80dae36" )
+	)
+
+	(label "PHASE_A"
+		(at 495.4000 227.6200 0)
+		(fields_autoplaced yes)
+		(effects (font (size 1.27 1.27)) (justify left bottom))
+		(uuid "efc8cdc9-56b5-4b45-b0de-15abdfb6abc2" )
+	)
+
+(symbol
+		(lib_id "SIJA72ADP-T1-GE3:SIJA72ADP-T1-GE3")
+		(at 510.0000 180.0000 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "a84368e9-f916-4f9a-9e0f-9515e521ae39")
+		(property "Reference" "Q3"
+			(at 512.9211 179.0411 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Value" "SIJA72ADP-T1-GE3"
+			(at 512.9211 181.3398 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" "External_Components:SIJA72ADPT1GE3"
+			(at 510.0000 180.0000 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 510.0000 180.0000 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" ""
+			(at 510.0000 180.0000 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Sim.Library" "all_devices.lib"
+			(at 510.0000 180.0000 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Sim.Name" "SIJA72ADP-T1-GE3"
+			(at 510.0000 180.0000 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Sim.Pins" "2=1 1=2"
+			(at 510.0000 180.0000 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "17f84bdc-f768-430d-8dba-4477f729aee2")
+		)
+		(pin "2"
+			(uuid "06bdeaa5-3eab-41fc-9e0d-e7de59a5f8ee")
+		)
+		(pin "3"
+			(uuid "988c0559-f731-4399-aeee-dfd750ec58f9")
+		)
+		(pin "4"
+			(uuid "5fa5d759-81bd-4fff-8719-fa40320029b0")
+		)
+		(pin "5"
+			(uuid "5003192e-be73-406f-bca6-1bd18f9f5cd4")
+		)
+		(pin "6"
+			(uuid "48d6d5de-dfda-45fd-897e-0aef903f3bbd")
+		)
+		(pin "7"
+			(uuid "3b156e0a-ca72-4532-92f3-4ad1a21094f2")
+		)
+		(pin "8"
+			(uuid "a45a4292-6154-4482-ac7a-8629d9f6d551")
+		)
+		(instances
+			(project "Q17ng"
+				(path "/cafff4e3-949d-4238-9c26-62c53b5e7c3a"
+					(reference "Q3")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(label "PHASE_B"
+		(at 510.0000 180.0000 0)
+		(fields_autoplaced yes)
+		(effects (font (size 1.27 1.27)) (justify left bottom))
+		(uuid "c622dff2-f3b8-4954-909a-89c4a5fe951a" )
+	)
+
+	(label "PHASE_B"
+		(at 510.0000 182.5400 0)
+		(fields_autoplaced yes)
+		(effects (font (size 1.27 1.27)) (justify left bottom))
+		(uuid "4074b84f-534a-4e53-9367-f1ef738659f1" )
+	)
+
+	(label "PHASE_B"
+		(at 510.0000 185.0800 0)
+		(fields_autoplaced yes)
+		(effects (font (size 1.27 1.27)) (justify left bottom))
+		(uuid "5591d2e3-8b9f-4eef-815c-ced6f080f03d" )
+	)
+
+	(label "HS_GATE_B"
+		(at 510.0000 187.6200 0)
+		(fields_autoplaced yes)
+		(effects (font (size 1.27 1.27)) (justify left bottom))
+		(uuid "5ef3da83-f66c-4a69-923f-1c1b650bb28a" )
+	)
+
+	(label "VDC"
+		(at 535.4000 180.0000 0)
+		(fields_autoplaced yes)
+		(effects (font (size 1.27 1.27)) (justify left bottom))
+		(uuid "e5148c9d-9a81-4b29-86c9-52098e877b45" )
+	)
+
+	(label "VDC"
+		(at 535.4000 182.5400 0)
+		(fields_autoplaced yes)
+		(effects (font (size 1.27 1.27)) (justify left bottom))
+		(uuid "cec635a3-1235-4574-9b14-0a5570be5177" )
+	)
+
+	(label "VDC"
+		(at 535.4000 185.0800 0)
+		(fields_autoplaced yes)
+		(effects (font (size 1.27 1.27)) (justify left bottom))
+		(uuid "819ed0dc-2347-478f-b980-71b588dfc9de" )
+	)
+
+	(label "VDC"
+		(at 535.4000 187.6200 0)
+		(fields_autoplaced yes)
+		(effects (font (size 1.27 1.27)) (justify left bottom))
+		(uuid "df04a7af-72e4-4139-9408-f5d185bde7f1" )
+	)
+
+(symbol
+		(lib_id "SIJA72ADP-T1-GE3:SIJA72ADP-T1-GE3")
+		(at 510.0000 220.0000 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "46a69238-16b4-43c2-8f20-f6f46d43f22c")
+		(property "Reference" "Q4"
+			(at 512.9211 219.0411 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Value" "SIJA72ADP-T1-GE3"
+			(at 512.9211 221.3398 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" "External_Components:SIJA72ADPT1GE3"
+			(at 510.0000 220.0000 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 510.0000 220.0000 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" ""
+			(at 510.0000 220.0000 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Sim.Library" "all_devices.lib"
+			(at 510.0000 220.0000 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Sim.Name" "SIJA72ADP-T1-GE3"
+			(at 510.0000 220.0000 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Sim.Pins" "2=1 1=2"
+			(at 510.0000 220.0000 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "184cc0b5-a047-46fd-b908-8a8f175f3e03")
+		)
+		(pin "2"
+			(uuid "154afe17-fa19-4dc8-ad61-27f845b195d4")
+		)
+		(pin "3"
+			(uuid "2cca6589-b53c-4882-b695-b17c38668b18")
+		)
+		(pin "4"
+			(uuid "bdbcb8a1-ebdd-4fb3-a40a-9a76013784a4")
+		)
+		(pin "5"
+			(uuid "83af8fe7-bcae-488f-b79e-5b7d305e9087")
+		)
+		(pin "6"
+			(uuid "edb5514b-0873-4613-abed-f12c33c04f7f")
+		)
+		(pin "7"
+			(uuid "1a512b65-03e6-433a-90c4-7ad5f6363bd8")
+		)
+		(pin "8"
+			(uuid "fda179b3-0d06-453d-9167-e855edcbdb7f")
+		)
+		(instances
+			(project "Q17ng"
+				(path "/cafff4e3-949d-4238-9c26-62c53b5e7c3a"
+					(reference "Q4")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(label "GND"
+		(at 510.0000 220.0000 0)
+		(fields_autoplaced yes)
+		(effects (font (size 1.27 1.27)) (justify left bottom))
+		(uuid "206e72d1-4420-443c-8567-cfb7d0151f2b" )
+	)
+
+	(label "GND"
+		(at 510.0000 222.5400 0)
+		(fields_autoplaced yes)
+		(effects (font (size 1.27 1.27)) (justify left bottom))
+		(uuid "56f152c0-9981-4939-a70c-4200ba6823aa" )
+	)
+
+	(label "GND"
+		(at 510.0000 225.0800 0)
+		(fields_autoplaced yes)
+		(effects (font (size 1.27 1.27)) (justify left bottom))
+		(uuid "6bd3ca64-750c-41a2-9ba9-24749c163be6" )
+	)
+
+	(label "LS_GATE_B"
+		(at 510.0000 227.6200 0)
+		(fields_autoplaced yes)
+		(effects (font (size 1.27 1.27)) (justify left bottom))
+		(uuid "f0939827-f563-4018-9061-649c1658dc05" )
+	)
+
+	(label "PHASE_B"
+		(at 535.4000 220.0000 0)
+		(fields_autoplaced yes)
+		(effects (font (size 1.27 1.27)) (justify left bottom))
+		(uuid "0efd335d-e3e5-40a5-8614-73310e13cd99" )
+	)
+
+	(label "PHASE_B"
+		(at 535.4000 222.5400 0)
+		(fields_autoplaced yes)
+		(effects (font (size 1.27 1.27)) (justify left bottom))
+		(uuid "f6754d40-5cf4-4af0-8e40-f98df397840f" )
+	)
+
+	(label "PHASE_B"
+		(at 535.4000 225.0800 0)
+		(fields_autoplaced yes)
+		(effects (font (size 1.27 1.27)) (justify left bottom))
+		(uuid "379bb9f3-dbaa-4a4c-9a1a-ce933ec5bc2b" )
+	)
+
+	(label "PHASE_B"
+		(at 535.4000 227.6200 0)
+		(fields_autoplaced yes)
+		(effects (font (size 1.27 1.27)) (justify left bottom))
+		(uuid "307d369e-0350-4398-a178-9162bd4268d7" )
+	)
+
+(symbol
+		(lib_id "SIJA72ADP-T1-GE3:SIJA72ADP-T1-GE3")
+		(at 550.0000 180.0000 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "80a2cc9f-b9c0-4797-995e-f29a11479c7a")
+		(property "Reference" "Q5"
+			(at 552.9211 179.0411 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Value" "SIJA72ADP-T1-GE3"
+			(at 552.9211 181.3398 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" "External_Components:SIJA72ADPT1GE3"
+			(at 550.0000 180.0000 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 550.0000 180.0000 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" ""
+			(at 550.0000 180.0000 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Sim.Library" "all_devices.lib"
+			(at 550.0000 180.0000 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Sim.Name" "SIJA72ADP-T1-GE3"
+			(at 550.0000 180.0000 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Sim.Pins" "2=1 1=2"
+			(at 550.0000 180.0000 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "db87b885-4581-4431-8b85-3e6b66bf3e68")
+		)
+		(pin "2"
+			(uuid "7fc04f42-c399-4de4-af8d-d4698518d8b3")
+		)
+		(pin "3"
+			(uuid "b452fdf6-0280-4ad0-bdab-3a0214cf01e5")
+		)
+		(pin "4"
+			(uuid "e1202646-7b29-4429-8c88-9d8adfbdb2de")
+		)
+		(pin "5"
+			(uuid "11f68bce-2a5b-401d-8cd1-2705be46a754")
+		)
+		(pin "6"
+			(uuid "50f2626d-e2bc-45b2-a67a-47a782cad5c4")
+		)
+		(pin "7"
+			(uuid "c9c18aca-4133-4c80-a899-34f860d6b309")
+		)
+		(pin "8"
+			(uuid "beba4d93-c210-4d1b-890e-a94f7f76330b")
+		)
+		(instances
+			(project "Q17ng"
+				(path "/cafff4e3-949d-4238-9c26-62c53b5e7c3a"
+					(reference "Q5")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(label "PHASE_C"
+		(at 550.0000 180.0000 0)
+		(fields_autoplaced yes)
+		(effects (font (size 1.27 1.27)) (justify left bottom))
+		(uuid "789c331b-e813-4a89-9e82-2ab1b5e37c8c" )
+	)
+
+	(label "PHASE_C"
+		(at 550.0000 182.5400 0)
+		(fields_autoplaced yes)
+		(effects (font (size 1.27 1.27)) (justify left bottom))
+		(uuid "58b8426f-270f-47d6-8ac0-bad0a11f0853" )
+	)
+
+	(label "PHASE_C"
+		(at 550.0000 185.0800 0)
+		(fields_autoplaced yes)
+		(effects (font (size 1.27 1.27)) (justify left bottom))
+		(uuid "600697ee-187a-453f-b757-1ef6e0f0259f" )
+	)
+
+	(label "HS_GATE_C"
+		(at 550.0000 187.6200 0)
+		(fields_autoplaced yes)
+		(effects (font (size 1.27 1.27)) (justify left bottom))
+		(uuid "bc63e82d-0176-416c-8a40-63797f54bc6d" )
+	)
+
+	(label "VDC"
+		(at 575.4000 180.0000 0)
+		(fields_autoplaced yes)
+		(effects (font (size 1.27 1.27)) (justify left bottom))
+		(uuid "c6cc5d69-1b8a-450e-ae19-de85311525c2" )
+	)
+
+	(label "VDC"
+		(at 575.4000 182.5400 0)
+		(fields_autoplaced yes)
+		(effects (font (size 1.27 1.27)) (justify left bottom))
+		(uuid "592d28d3-5f4d-4d99-b274-15991991e01c" )
+	)
+
+	(label "VDC"
+		(at 575.4000 185.0800 0)
+		(fields_autoplaced yes)
+		(effects (font (size 1.27 1.27)) (justify left bottom))
+		(uuid "e028fdcf-fa1a-4ef4-986b-907ad2e2ea2d" )
+	)
+
+	(label "VDC"
+		(at 575.4000 187.6200 0)
+		(fields_autoplaced yes)
+		(effects (font (size 1.27 1.27)) (justify left bottom))
+		(uuid "5a55ee8f-34d4-49cc-9db8-7ec0726b1811" )
+	)
+
+(symbol
+		(lib_id "SIJA72ADP-T1-GE3:SIJA72ADP-T1-GE3")
+		(at 550.0000 220.0000 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "38417a3c-77d9-432b-8330-444195025dd0")
+		(property "Reference" "Q6"
+			(at 552.9211 219.0411 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Value" "SIJA72ADP-T1-GE3"
+			(at 552.9211 221.3398 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" "External_Components:SIJA72ADPT1GE3"
+			(at 550.0000 220.0000 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 550.0000 220.0000 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" ""
+			(at 550.0000 220.0000 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Sim.Library" "all_devices.lib"
+			(at 550.0000 220.0000 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Sim.Name" "SIJA72ADP-T1-GE3"
+			(at 550.0000 220.0000 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Sim.Pins" "2=1 1=2"
+			(at 550.0000 220.0000 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "927cc577-acb4-42c5-948c-dbe400df5e1c")
+		)
+		(pin "2"
+			(uuid "0b7492fe-66a3-4171-a786-7a3bcfe07519")
+		)
+		(pin "3"
+			(uuid "f3a7da88-784b-48dd-98a2-9ef6fa5b44f5")
+		)
+		(pin "4"
+			(uuid "14d4cfa3-7128-43d7-9adf-2d581b0b7aaf")
+		)
+		(pin "5"
+			(uuid "4f1a9d91-7a80-4f7a-9734-d701794cea1c")
+		)
+		(pin "6"
+			(uuid "2468b15b-b8ad-49ce-a10c-83c22f5fa1c3")
+		)
+		(pin "7"
+			(uuid "e55d5d89-e945-4c54-9067-594066f841aa")
+		)
+		(pin "8"
+			(uuid "1169769d-8501-4c70-bd57-4f860b26f44e")
+		)
+		(instances
+			(project "Q17ng"
+				(path "/cafff4e3-949d-4238-9c26-62c53b5e7c3a"
+					(reference "Q6")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(label "GND"
+		(at 550.0000 220.0000 0)
+		(fields_autoplaced yes)
+		(effects (font (size 1.27 1.27)) (justify left bottom))
+		(uuid "78dc97a2-f45d-4259-a475-663ca2dd8978" )
+	)
+
+	(label "GND"
+		(at 550.0000 222.5400 0)
+		(fields_autoplaced yes)
+		(effects (font (size 1.27 1.27)) (justify left bottom))
+		(uuid "79af0b5b-6246-4db4-86cb-2edcf498bb0a" )
+	)
+
+	(label "GND"
+		(at 550.0000 225.0800 0)
+		(fields_autoplaced yes)
+		(effects (font (size 1.27 1.27)) (justify left bottom))
+		(uuid "1564842f-c895-4a29-bb78-23d64bec6032" )
+	)
+
+	(label "LS_GATE_C"
+		(at 550.0000 227.6200 0)
+		(fields_autoplaced yes)
+		(effects (font (size 1.27 1.27)) (justify left bottom))
+		(uuid "2661a5bb-734c-4948-b06d-a0e85a54112e" )
+	)
+
+	(label "PHASE_C"
+		(at 575.4000 220.0000 0)
+		(fields_autoplaced yes)
+		(effects (font (size 1.27 1.27)) (justify left bottom))
+		(uuid "c091b61e-11a0-40c5-890f-eae7f2eff000" )
+	)
+
+	(label "PHASE_C"
+		(at 575.4000 222.5400 0)
+		(fields_autoplaced yes)
+		(effects (font (size 1.27 1.27)) (justify left bottom))
+		(uuid "a238c1de-42c7-43d1-8cad-53e9bfe721f8" )
+	)
+
+	(label "PHASE_C"
+		(at 575.4000 225.0800 0)
+		(fields_autoplaced yes)
+		(effects (font (size 1.27 1.27)) (justify left bottom))
+		(uuid "b4ccca79-083d-4c63-acf4-8ae5148faf1d" )
+	)
+
+	(label "PHASE_C"
+		(at 575.4000 227.6200 0)
+		(fields_autoplaced yes)
+		(effects (font (size 1.27 1.27)) (justify left bottom))
+		(uuid "6ae54f63-4a9c-43f2-8f44-c4dfc0393b44" )
+	)
+
+(symbol
+		(lib_id "Diode:BAS40-04")
+		(at 350.0000 140.0000 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "c11d1dda-42ea-4257-a502-4d3ea42dc0af")
+		(property "Reference" "D9"
+			(at 352.9211 139.0411 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Value" "BAS40-04"
+			(at 352.9211 141.3398 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" "Package_TO_SOT_SMD:SOT-23"
+			(at 350.0000 140.0000 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 350.0000 140.0000 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" ""
+			(at 350.0000 140.0000 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Sim.Library" "all_devices.lib"
+			(at 350.0000 140.0000 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Sim.Name" "PESD2CANFD27V-UX"
+			(at 350.0000 140.0000 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Sim.Pins" "2=1 1=2"
+			(at 350.0000 140.0000 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "1afd3bd7-b0ae-4bf3-a248-5ffab059e7f9")
+		)
+		(pin "2"
+			(uuid "761bf3c3-cd35-4f7c-a652-ffec8931b356")
+		)
+		(pin "3"
+			(uuid "103fce38-7e65-4c18-827e-c17c9970a268")
+		)
+		(instances
+			(project "Q17ng"
+				(path "/cafff4e3-949d-4238-9c26-62c53b5e7c3a"
+					(reference "D9")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(label "GND"
+		(at 342.3800 137.4600 0)
+		(fields_autoplaced yes)
+		(effects (font (size 1.27 1.27)) (justify left bottom))
+		(uuid "98327874-b211-4e64-9839-ac99f206b544" )
+	)
+
+	(label "VDD"
+		(at 357.6200 137.4600 0)
+		(fields_autoplaced yes)
+		(effects (font (size 1.27 1.27)) (justify left bottom))
+		(uuid "42092525-aa99-497f-9c07-c4413f4827c6" )
+	)
+
+	(label "PHASE_A"
+		(at 350.0000 142.5400 0)
+		(fields_autoplaced yes)
+		(effects (font (size 1.27 1.27)) (justify left bottom))
+		(uuid "2510cddd-939c-4a0e-8871-b9851af37497" )
+	)
+
+(symbol
+		(lib_id "Diode:BAS40-04")
+		(at 380.0000 140.0000 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "3ed0afdf-2204-47f1-923a-fc04467b4e9a")
+		(property "Reference" "D10"
+			(at 382.9211 139.0411 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Value" "BAS40-04"
+			(at 382.9211 141.3398 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" "Package_TO_SOT_SMD:SOT-23"
+			(at 380.0000 140.0000 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 380.0000 140.0000 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" ""
+			(at 380.0000 140.0000 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Sim.Library" "all_devices.lib"
+			(at 380.0000 140.0000 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Sim.Name" "PESD2CANFD27V-UX"
+			(at 380.0000 140.0000 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Sim.Pins" "2=1 1=2"
+			(at 380.0000 140.0000 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "8f7b1104-97ca-4d59-b841-745097f811b7")
+		)
+		(pin "2"
+			(uuid "8b9b5a36-5f79-4caf-84ec-d0251be5bb75")
+		)
+		(pin "3"
+			(uuid "355f1f98-19ec-43d9-b9ae-b245f96aad17")
+		)
+		(instances
+			(project "Q17ng"
+				(path "/cafff4e3-949d-4238-9c26-62c53b5e7c3a"
+					(reference "D10")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(label "GND"
+		(at 372.3800 137.4600 0)
+		(fields_autoplaced yes)
+		(effects (font (size 1.27 1.27)) (justify left bottom))
+		(uuid "68e5236e-8426-403c-a51e-778c1402546e" )
+	)
+
+	(label "VDD"
+		(at 387.6200 137.4600 0)
+		(fields_autoplaced yes)
+		(effects (font (size 1.27 1.27)) (justify left bottom))
+		(uuid "e2e8f48a-0776-494f-adef-ba742ac258fb" )
+	)
+
+	(label "PHASE_B"
+		(at 380.0000 142.5400 0)
+		(fields_autoplaced yes)
+		(effects (font (size 1.27 1.27)) (justify left bottom))
+		(uuid "7b804f13-053f-451e-b68d-8b955ca528b1" )
+	)
+
+(symbol
+		(lib_id "Diode:BAS40-04")
+		(at 410.0000 140.0000 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "644d4b03-0d33-4aec-afc3-010c4ace4d19")
+		(property "Reference" "D11"
+			(at 412.9211 139.0411 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Value" "BAS40-04"
+			(at 412.9211 141.3398 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" "Package_TO_SOT_SMD:SOT-23"
+			(at 410.0000 140.0000 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 410.0000 140.0000 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" ""
+			(at 410.0000 140.0000 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Sim.Library" "all_devices.lib"
+			(at 410.0000 140.0000 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Sim.Name" "PESD2CANFD27V-UX"
+			(at 410.0000 140.0000 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Sim.Pins" "2=1 1=2"
+			(at 410.0000 140.0000 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "9e5f3472-3bbd-4ba2-8b90-af293a537dbf")
+		)
+		(pin "2"
+			(uuid "e52c9ef8-9862-4a34-8520-3551f0e06a15")
+		)
+		(pin "3"
+			(uuid "0aab2fb8-e962-4de3-85da-5f3e48e4fde0")
+		)
+		(instances
+			(project "Q17ng"
+				(path "/cafff4e3-949d-4238-9c26-62c53b5e7c3a"
+					(reference "D11")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(label "GND"
+		(at 402.3800 137.4600 0)
+		(fields_autoplaced yes)
+		(effects (font (size 1.27 1.27)) (justify left bottom))
+		(uuid "b34a06df-3b02-40ce-84b0-db09f65a977e" )
+	)
+
+	(label "VDD"
+		(at 417.6200 137.4600 0)
+		(fields_autoplaced yes)
+		(effects (font (size 1.27 1.27)) (justify left bottom))
+		(uuid "a1b61718-122c-4d38-b5a3-df5f1185eeaf" )
+	)
+
+	(label "PHASE_C"
+		(at 410.0000 142.5400 0)
+		(fields_autoplaced yes)
+		(effects (font (size 1.27 1.27)) (justify left bottom))
+		(uuid "d7a22e60-9e8b-4fe9-a8f7-111fc33477a6" )
+	)
+
+(symbol
+		(lib_id "Diode:BAS40-04")
+		(at 440.0000 140.0000 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "9db00cfe-3b87-49fc-8166-2ab7f37ebe04")
+		(property "Reference" "D12"
+			(at 442.9211 139.0411 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Value" "BAS40-04"
+			(at 442.9211 141.3398 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" "Package_TO_SOT_SMD:SOT-23"
+			(at 440.0000 140.0000 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 440.0000 140.0000 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" ""
+			(at 440.0000 140.0000 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Sim.Library" "all_devices.lib"
+			(at 440.0000 140.0000 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Sim.Name" "PESD2CANFD27V-UX"
+			(at 440.0000 140.0000 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Sim.Pins" "2=1 1=2"
+			(at 440.0000 140.0000 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "4ac0a24c-d704-42fb-ba93-62c0a6bbcc1e")
+		)
+		(pin "2"
+			(uuid "75d19055-8fb1-4ab7-b226-ce8cee0de03e")
+		)
+		(pin "3"
+			(uuid "e6906c0e-2874-4cb4-8f42-dee4bd0e1871")
+		)
+		(instances
+			(project "Q17ng"
+				(path "/cafff4e3-949d-4238-9c26-62c53b5e7c3a"
+					(reference "D12")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(label "GND"
+		(at 432.3800 137.4600 0)
+		(fields_autoplaced yes)
+		(effects (font (size 1.27 1.27)) (justify left bottom))
+		(uuid "d1c027ed-45aa-48fc-ae1f-d204b7c6f8c5" )
+	)
+
+	(label "VDD"
+		(at 447.6200 137.4600 0)
+		(fields_autoplaced yes)
+		(effects (font (size 1.27 1.27)) (justify left bottom))
+		(uuid "1a0e9a9d-603a-430d-bbbd-e7adeb3fb3fe" )
+	)
+
+	(label "V_BUS"
+		(at 440.0000 142.5400 0)
+		(fields_autoplaced yes)
+		(effects (font (size 1.27 1.27)) (justify left bottom))
+		(uuid "912e535d-4d54-4283-8e88-903f2d1fddb7" )
 	)
 
 	(sheet_instances

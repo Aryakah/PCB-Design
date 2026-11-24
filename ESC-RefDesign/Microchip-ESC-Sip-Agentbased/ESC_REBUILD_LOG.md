@@ -84,6 +84,10 @@
 - KiCad CLI successfully regenerated ERC, netlist, and PDF after library integration. The ERC count remains 44 and the custom-library warning remains present in CLI output despite the valid project-relative table, so it is documented rather than suppressed.
 - Source user-guide Table 2-5 exposed a J4 mapping error in the prior reconstruction. Corrected the J4 labels and verified the exported netlist now assigns pin 1 +5V, pin 2 CANL, pin 3 GND, and pin 4 CANH. ERC remains 44 with no new violations.
 - Source user-guide Table 2-3 exposed the same class of mapping error for J2. Corrected and verified `J2.1=AD_PWM_IN1`, `J2.2=VDD`, `J2.3=GND`, `J2.4=AD_PWM_IN2`, and `J2.5=UART_PWM`; ERC remains 44.
+- Downloaded native KiCad assets were found for PESD2CANFD27V-UX, SIJA72ADP-T1-GE3, and PMEG6020ELRX. Copied their symbols, footprints, and supplied models into project-managed `Libraries/` directories and updated both library tables to project-relative paths.
+- Integrated D22, D24, and Q1–Q6 using the downloaded symbols and footprints; integrated D15–D17 using the verified installed PMEG4010CEH family symbol. Netlist verifies D22.1/2/3 = CANH/CANL/GND, D24.1/2 = VREG/GND, D15–D17 K/A mappings, and all six MOSFET gate/source/drain nets. Netlist now contains 128 references.
+- ERC decreased the newly added unconnected-pin errors to zero for the integrated semiconductor parts. Current report has 68 findings, including 8 footprint-table warnings and 9 custom-library/mismatch warnings that remain documented rather than suppressed.
+- Integrated the exact installed BAS40-04 symbol and SOT-23 footprint for D9–D12. Source sheet-3 visual inspection verified pin mappings for the three phase-sense branches and V_BUS branch. Netlist now contains 132 references; ERC reports 72 findings with no new semiconductor pin-not-connected errors.
 
 ## Native automation
 

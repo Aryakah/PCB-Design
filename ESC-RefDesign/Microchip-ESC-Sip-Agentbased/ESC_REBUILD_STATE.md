@@ -1,14 +1,14 @@
 # ESC Reconstruction State
 
-- Project status: BLOCKED — external exact assets/documentation required
+- Project status: IN PROGRESS — downloaded semiconductor assets integrated; remaining exact assets still open
 - Native automation: REMOVED after completing all independently resolvable reconstruction work
 - Automation ID: `aut_20a01cb35001hEkbFkAdvg8BfM` (removed)
 - Automation interval: every 10 minutes
 - Current phase: Phase 4 — Final validation blocked on external exact assets
 - Current sheet: All four source-sheet standard networks represented; exact model-specific assets remain blocked
-- Last completed task: Corrected J2 and J4 to the authoritative source pin tables and revalidated the integrated-library 117-reference target
-- Current task: Revalidate U9 against the integrated supplied library and distinguish remaining external exact-asset blockers
-- Exact next task: Resolve the remaining external exact symbols/footprints and authoritative pin documentation listed in `ESC_BLOCKERS.md`; then rerun ERC/source comparison. The supplied U9 library is integrated, but KiCad CLI still reports the custom-library warning.
+- Last completed task: Integrated BAS40-04 D9–D12 with source-verified pin mappings; the valid target now contains 132 references
+- Current task: Validate the complete semiconductor integration and reconcile the remaining ERC findings
+- Exact next task: Continue with exact Samtec TSW footprint search and LD1 asset verification; then investigate remaining ERC findings
 - Completed sheets: 0 of 4
 - Remaining sheets: Sheets 1, 2, 3, 4
 - Completed validation checks:
@@ -29,6 +29,8 @@
   - Final reconstructed target PDF, netlist, BOM, and ERC exports regenerated after J1–J5 and LD1 representation
   - Supplied Microchip library tree integrated under `Libraries/`; symbol and all three 67-pad footprints rechecked
   - Project-relative `sym-lib-table` and `fp-lib-table` validated by successful KiCad PDF/netlist/ERC loading
+  - Downloaded native symbols, footprints, and supplied 3D models integrated for PESD2CANFD27V-UX, SIJA72ADP-T1-GE3, and PMEG6020ELRX
+  - D22, D24, Q1–Q6, and D15–D17 netlist mappings verified against source sheets and installed symbol pin definitions
 - Remaining validation checks:
   - Exact symbol/pin/footprint audit for model-specific semiconductors and connectors
   - Schematic placement and connectivity
@@ -37,11 +39,12 @@
   - Final PDF export
 - Current blockers:
   - Supplied U9 symbol is a single-unit symbol with all 67 physical pins; it does not support separate U9A/U9B/U9C functional units.
-  - Model-specific MOSFET/diode-array/connector pin ordering and exact footprints still require source/documentation verification before placement. Installed Diode.kicad_sym contains exact BAS40-04 and PMEG4010CEH candidates; PESD2CANFD27V-UX, SIJA72ADP-T1-GE3, and PMEG6020ELRX are absent. A direct embedded-symbol experiment for generic connector variants was rejected by KiCad parsing and was discarded; the last valid checkpoint remains intact.
+  - Exact Samtec TSW footprints and Würth LED asset remain unavailable; generic source-connected representations are retained
+  - A direct embedded-symbol experiment for generic connector variants was rejected by KiCad parsing and was discarded; the last valid checkpoint remains intact.
   - Whole-project and installed-library search found no exact TSW-102/103/104/105 Samtec assets or Wurth 150060YS75000 asset; generic existing symbols are used only where pin counts and source connectivity are independently established.
-- Current combined partial target has 44 ERC findings: 24 isolated named-net labels, 11 undriven power-input findings, 4 power-output conflict findings, 3 endpoint-off-grid warnings, 1 undriven input warning, and the model-library warning; none are suppressed.
+- Current combined partial target has 72 ERC findings after complete semiconductor integration: 21 isolated named-net labels, 11 undriven power-input findings, 4 power-output conflicts, 18 endpoint-off-grid warnings, 8 footprint-library warnings, 1 undriven input warning, and 9 symbol-library warnings; none are suppressed.
 - Cross-sheet net comparison is recorded in `ESC_NET_CROSSCHECK.csv`. The U9 rail correction removed the GND/AVSS, VDD/AVDD, and V_BUS/PHASE_A alias collisions; CAN rails now map to source-equivalent +5V/GND nodes.
-- Diode audit: `ESC_DIODE_PIN_AUDIT.csv` records exact installed BAS40-04 and PMEG4010CEH candidate pin counts and the absent D22/D24 assets.
+- Diode audit: `ESC_DIODE_PIN_AUDIT.csv` records verified D22, D24, PMEG4010CEH, and BAS40-04 pin/polarity/footprint states.
 - `ESC_U9_RAIL_AUDIT.csv` records source-expected versus current parsed nets for U9 power/CAN pins; all audited pins now match source nets or documented source-equivalent rails.
 - `ESC_ISOLATED_LABEL_AUDIT.csv` classifies all 24 remaining isolated-label findings; none are suppressed.
 - Files modified:
@@ -63,4 +66,4 @@
 - ESC-Reconstructed-sheet1.pdf
   - ESC-Reconstructed-sheet1.net
 - ESC_U9_PIN_AUDIT.csv
-- Last Git checkpoint: `a3a4fd0` — Reconcile current verification status
+- Last Git checkpoint: pending verified semiconductor integration checkpoint

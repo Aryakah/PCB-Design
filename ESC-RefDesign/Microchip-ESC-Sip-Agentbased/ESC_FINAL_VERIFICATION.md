@@ -1,6 +1,6 @@
 # ESC Final Verification
 
-## Status: BLOCKED / NOT COMPLETE
+## Status: IN PROGRESS / NOT COMPLETE
 
 No reconstructed sheet is claimed complete. The source PDF has four schematic sheets, all four have been visually inspected, and the source inventory and integration analysis are documented.
 
@@ -41,20 +41,22 @@ No reconstructed sheet is claimed complete. The source PDF has four schematic sh
 - Supplied Microchip assets are integrated under `Libraries/` with project-relative table paths. Structural verification confirms 67 U9 symbol pins and 67 pads in each supplied footprint. KiCad CLI exports succeed, but its custom-library warning remains and is not suppressed.
 - Corrected J4 against the authoritative user-guide pin table; the current netlist verifies `J4.1=+5V`, `J4.2=CANL`, `J4.3=GND`, and `J4.4=CANH`.
 - Corrected J2 against the authoritative user-guide pin table; the current netlist verifies `J2.1=AD_PWM_IN1`, `J2.2=VDD`, `J2.3=GND`, `J2.4=AD_PWM_IN2`, and `J2.5=UART_PWM`.
+- Integrated downloaded PESD2CANFD27V-UX, SIJA72ADP-T1-GE3, and PMEG6020ELRX native KiCad assets. D22, Q1–Q6, and D24 are present with source-derived connectivity; D15–D17 are also represented using the verified PMEG4010CEH family symbol.
+- Integrated BAS40-04 D9–D12 using the exact installed symbol and SOT-23 footprint. Source sheet-3 mappings are verified: D9–D11 pin 1=GND, pin 2=VDD, pin 3=PHASE_A/B/C; D12 pin 1=GND, pin 2=VDD, pin 3=V_BUS.
 - Remaining isolated-label findings are individually classified in `ESC_ISOLATED_LABEL_AUDIT.csv`; no ERC suppression or waiver was added.
 
 ### Not verified
 
 - Exact placement/footprints for blocked model-specific non-U9 components
 - Symbol pin maps for missing model-specific library entries
-- Exact model-specific non-U9 symbols, pin maps, and footprints
-- Final ERC cleanliness (the current 44 findings remain investigated but unresolved)
+- Exact Samtec TSW footprints and Würth LED asset
+- Final ERC cleanliness (the current 72 findings remain investigated but unresolved)
 - Complete inter-sheet connectivity through the blocked model-specific circuitry
 - Visual comparison of a reconstructed KiCad schematic
 - Exact source-equivalent completion of blocked model-specific circuitry
 
-The empty-target ERC result is explicitly not a circuit validation result. The current combined partial-target ERC result has 44 findings and is not yet clean because the integrated-U9 power semantics and blocked circuitry remain under investigation. No findings are suppressed.
+The empty-target ERC result is explicitly not a circuit validation result. The current combined partial-target ERC result has 72 findings after complete semiconductor integration and is not yet clean because integrated-U9 power semantics, library-resolution warnings, and remaining circuitry are under investigation. No findings are suppressed.
 
 ### Blocking discrepancy
 
-The supplied U9 library set is now integrated, but exact non-U9 model symbols/footprints and authoritative pin documentation remain unavailable. Proceeding with those parts would require invented or unsupported symbols and pin assignments, which violates the project requirements.
+The supplied U9 library set and the three downloaded semiconductor assets are now integrated. Exact BAS40-04 instances, Samtec footprints, and the Würth LED asset remain unresolved; fabricating them would violate the project requirements.

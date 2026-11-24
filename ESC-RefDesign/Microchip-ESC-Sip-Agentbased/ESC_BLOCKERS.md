@@ -12,10 +12,10 @@ The following still require exact pin/footprint verification before placement:
 
 - MCP8021 gate-driver functional unit
 - ATA6563 CAN FD transceiver functional unit
-- PESD2CANFD27V-UX TVS array — no exact local symbol or supplied asset
-- SIJA72ADP-T1-GE3 MOSFET — no exact local symbol or supplied asset; supplied U9 assets are present and structurally verified
-- BAS40-04 dual diode — installed symbol/polarity and source BOM SOT-23-3 footprint verified; instance embedding remains blocked by the target's parseable-library format
-- PMEG4010CEH.115 and PMEG6020ELRX diodes — PMEG4010CEH symbol/polarity and source BOM SOD-123F footprint verified; PMEG6020ELRX source BOM identifies SOD-123W but exact symbol asset is absent
+- PESD2CANFD27V-UX TVS array — downloaded native symbol/footprint/model integrated and electrically connected as D22
+- SIJA72ADP-T1-GE3 MOSFET — downloaded native symbol/footprint integrated for Q1–Q6 with source gate/power mappings
+- BAS40-04 dual diode — installed exact symbol/polarity and source BOM SOT-23-3 footprint verified; D9–D12 are integrated with source pin mappings
+- PMEG4010CEH.115 and PMEG6020ELRX diodes — PMEG4010CEH family and source SOD-123F mapping are verified for D15–D17; downloaded PMEG6020ELRX native symbol/footprint/model is integrated as D24
 - Specified headers — J1 XT30U-M is represented with the installed parseable 1x2 connector symbol and exact footprint; J2, J3, J4, and J5 use parseable existing generic symbols with source-derived connectivity, but the exact Samtec manufacturer footprints remain unavailable for J2–J5. J5 is represented as a source-faithful 1x2 header with +3.3V_EXT/GND.
 - LD1 exact Wurth 150060YS75000 asset remains unavailable, but the installed standard `Device:LED` symbol and verified `LED_SMD:LED_0603_1608Metric` footprint now represent the source pin count, polarity, value, and package without fabricating a symbol.
 
@@ -25,7 +25,7 @@ The supplied U9 definition can represent one physical U9 and has been placed onc
 
 ## External action required before completion
 
-The remaining work cannot be completed faithfully from the current workspace. Supply the authoritative KiCad symbols/footprints and pin documentation for the exact missing non-U9 assets above (or the original project library package), then rerun the final ERC, netlist, PDF, and source-comparison checks. The supplied U9 package is now integrated. The recurring continuation automation has been removed to avoid repeating the same blocked searches.
+The remaining work is no longer blocked on the downloaded semiconductor assets or BAS40-04. Exact Samtec TSW footprints, Würth LED asset verification, and final U9/ERC/source checks remain. Do not fabricate any still-missing assets.
 
 1. authoritative model pin/footprint documentation checks for the remaining external semiconductors/connectors; and
 2. source-derived completion of the remaining U9 external functional connections.

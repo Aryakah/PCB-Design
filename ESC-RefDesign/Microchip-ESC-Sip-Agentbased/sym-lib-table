@@ -8,4 +8,7 @@
 	(lib (name "power") (type "KiCad") (uri "/usr/share/kicad/symbols/power.kicad_sym") (options "") (descr "KiCad standard power symbols"))
 	(lib (name "Transistor_FET") (type "KiCad") (uri "/usr/share/kicad/symbols/Transistor_FET.kicad_sym") (options "") (descr "KiCad standard FET symbols"))
 	(lib (name "dsPIC33CDVC256MP506") (type "KiCad") (uri "${KIPRJMOD}/Libraries/Symbols/2026-11-23_18-24-12.kicad_sym") (options "") (descr ""))
+	(lib (name "PESD2CANFD27V-UX") (type "KiCad") (uri "${KIPRJMOD}/Libraries/Symbols/PESD2CANFD27V-UX.kicad_sym") (options "") (descr "Downloaded verified symbol"))
+	(lib (name "SIJA72ADP-T1-GE3") (type "KiCad") (uri "${KIPRJMOD}/Libraries/Symbols/SIJA72ADP-T1-GE3.kicad_sym") (options "") (descr "Downloaded verified symbol"))
+	(lib (name "PMEG6020ELRX") (type "KiCad") (uri "${KIPRJMOD}/Libraries/Symbols/PMEG6020ELRX.kicad_sym") (options "") (descr "Downloaded verified symbol"))
 )
