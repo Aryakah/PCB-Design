@@ -16,7 +16,7 @@ The following still require exact pin/footprint verification before placement:
 - SIJA72ADP-T1-GE3 MOSFET — no exact local symbol or supplied asset
 - BAS40-04 dual diode — installed symbol/polarity and source BOM SOT-23-3 footprint verified; instance embedding remains blocked by the target's parseable-library format
 - PMEG4010CEH.115 and PMEG6020ELRX diodes — PMEG4010CEH symbol/polarity and source BOM SOD-123F footprint verified; PMEG6020ELRX source BOM identifies SOD-123W but exact symbol asset is absent
-- XT30U-M connector and the specified headers
+- XT30U-M connector and specified headers — source BOM confirms J1 XT30U-M 5 mm 1x2 male through-hole; J2 TSW-105-26-S-S, J3 TSW-103-08-G-S, J4 TSW-104-07-G-S, and J5 TSW-102-08-G-S. Exact local footprints/symbol embedding remain unavailable for the unplaced variants.
 - LD1 exact Wurth 150060YS75000 LED asset/parseable embedded symbol; source footprint is SMD 0603
 
 ## Consequence and continued work
