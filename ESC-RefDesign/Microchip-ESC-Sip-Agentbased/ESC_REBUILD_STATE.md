@@ -8,7 +8,7 @@
 - Current sheet: Sheet 4 — standard passive network in progress; sheets 1–3 source mappings retained
 - Last completed task: Added missing standard capacitors C1 and C15 with source-derived IA/VDC/GND nets and generated `ESC_REFERENCE_CROSSCHECK.csv`; the valid target now contains 112 references
 - Current task: Verify sheet-4 connector/test-point-independent CAN network and authoritative PESD2CANFD27V-UX mapping
-- Exact next task: Investigate the remaining isolated labels and six unconnected passive pins, beginning with TP19/TP13 and the source-visible C75/C76/C78 nodes; then continue exact connector/model-asset audits without suppressing findings
+- Exact next task: Audit the remaining isolated labels against source semantics, retaining TP19/TP13/TP17 reference labels where their DNP test-point representation would otherwise create unconnected-pin errors; then continue the exact LD1/connector asset audit
 - Completed sheets: 0 of 4
 - Remaining sheets: Sheets 1, 2, 3, 4
 - Completed validation checks:

@@ -67,6 +67,8 @@
 - Corrected source-node collisions caused by overlapping C100/C85 and duplicate U9 rail labels: moved C85 to a non-overlapping position with V_BUS/GND labels, corrected C100 to PHASE_B, removed duplicate conflicting U9 labels, and regenerated exports. `ESC_U9_RAIL_AUDIT.csv` now shows all audited pins matching source nets or source-equivalent +5V/GND rails. ERC remains 54 findings, but the former three multiple-net-name collisions are gone.
 - Corrected U9 pin 26 from the isolated `VSS` label to the source-equivalent `GND` rail. ERC now reports 53 unsuppressed findings; the former VSS ground-rule violation is resolved without suppression. The next ERC targets are isolated labels and unconnected C75/C76/C78 passive pins.
 - Added the source-derived VA/GND, VB/GND, and VC/GND labels to C75, C76, and C78. All six passive-pin violations are resolved; regenerated exports now report 47 unsuppressed ERC findings.
+- Audited TP19/TP13/TP17 isolated labels: they are source-visible DNP test-point reference labels in the current flat representation. Removing them merely converts three warnings into three unconnected-pin errors, so no change was retained; the findings remain explicitly investigated rather than suppressed.
+- Source BOM extraction also confirms LD1 is Wurth 150060YS75000, yellow 2 V LED, SMD 0603. The exact installed generic LED symbol remains unavailable in a target-parseable embedded format, so LD1 placement remains blocked without fabrication.
 
 ## Native automation
 

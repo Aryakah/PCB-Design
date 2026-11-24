@@ -17,6 +17,7 @@ The following still require exact pin/footprint verification before placement:
 - BAS40-04 dual diode — installed symbol/polarity and source BOM SOT-23-3 footprint verified; instance embedding remains blocked by the target's parseable-library format
 - PMEG4010CEH.115 and PMEG6020ELRX diodes — PMEG4010CEH symbol/polarity and source BOM SOD-123F footprint verified; PMEG6020ELRX source BOM identifies SOD-123W but exact symbol asset is absent
 - XT30U-M connector and the specified headers
+- LD1 exact Wurth 150060YS75000 LED asset/parseable embedded symbol; source footprint is SMD 0603
 
 ## Consequence and continued work
 
