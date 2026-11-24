@@ -6263,7 +6263,7 @@
 		(effects (font (size 1.27 1.27)) (justify left bottom))
 		(uuid "d55cf95d-c101-4a65-8688-c0a39435c8b0")
 	)
-	(label "VSS"
+	(label "GND"
 		(at 139.7000 213.3600 0)
 		(fields_autoplaced yes)
 		(effects (font (size 1.27 1.27)) (justify left bottom))

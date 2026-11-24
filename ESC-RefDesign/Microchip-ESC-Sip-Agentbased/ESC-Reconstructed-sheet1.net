@@ -2,7 +2,7 @@
 	(version "E")
 	(design
 		(source "/home/molla/Desktop/Main/Kicad/PCB-Design/ESC-RefDesign/Microchip-ESC-Sip-Agentbased/ESC-Reconstructed.kicad_sch")
-		(date "2026-11-24T01:22:16")
+		(date "2026-11-24T01:24:08")
 		(tool "Eeschema 10.0.6-10.0.6~ubuntu24.04.1")
 		(sheet
 			(number "1")
@@ -7387,6 +7387,12 @@
 			)
 			(node
 				(ref "U9")
+				(pin "26")
+				(pinfunction "VSS_26")
+				(pintype "power_out")
+			)
+			(node
+				(ref "U9")
 				(pin "40")
 				(pinfunction "VSS_40")
 				(pintype "power_out")
@@ -8476,17 +8482,6 @@
 		)
 		(net
 			(code "70")
-			(name "/VSS")
-			(class "Default")
-			(node
-				(ref "U9")
-				(pin "26")
-				(pinfunction "VSS_26")
-				(pintype "power_out")
-			)
-		)
-		(net
-			(code "71")
 			(name "/V_A")
 			(class "Default")
 			(node
@@ -8496,7 +8491,7 @@
 			)
 		)
 		(net
-			(code "72")
+			(code "71")
 			(name "/V_B")
 			(class "Default")
 			(node
@@ -8506,7 +8501,7 @@
 			)
 		)
 		(net
-			(code "73")
+			(code "72")
 			(name "/V_BUS")
 			(class "Default")
 			(node
@@ -8537,7 +8532,7 @@
 			)
 		)
 		(net
-			(code "74")
+			(code "73")
 			(name "/V_C")
 			(class "Default")
 			(node
@@ -8547,7 +8542,7 @@
 			)
 		)
 		(net
-			(code "75")
+			(code "74")
 			(name "/WAKE")
 			(class "Default")
 			(node
@@ -8558,7 +8553,7 @@
 			)
 		)
 		(net
-			(code "76")
+			(code "75")
 			(name "/dsPIC_DEBUG_RX")
 			(class "Default")
 			(node
@@ -8569,7 +8564,7 @@
 			)
 		)
 		(net
-			(code "77")
+			(code "76")
 			(name "/dsPIC_DEBUG_TX")
 			(class "Default")
 			(node
@@ -8580,7 +8575,7 @@
 			)
 		)
 		(net
-			(code "78")
+			(code "77")
 			(name "Net-(C46-Pad1)")
 			(class "Default")
 			(node
@@ -8600,7 +8595,7 @@
 			)
 		)
 		(net
-			(code "79")
+			(code "78")
 			(name "Net-(C55-Pad1)")
 			(class "Default")
 			(node
@@ -8620,7 +8615,7 @@
 			)
 		)
 		(net
-			(code "80")
+			(code "79")
 			(name "Net-(C65-Pad1)")
 			(class "Default")
 			(node
@@ -8640,7 +8635,7 @@
 			)
 		)
 		(net
-			(code "81")
+			(code "80")
 			(name "Net-(R22-Pad2)")
 			(class "Default")
 			(node
@@ -8655,7 +8650,7 @@
 			)
 		)
 		(net
-			(code "82")
+			(code "81")
 			(name "Net-(R58-Pad2)")
 			(class "Default")
 			(node
@@ -8670,7 +8665,7 @@
 			)
 		)
 		(net
-			(code "83")
+			(code "82")
 			(name "Net-(R59-Pad2)")
 			(class "Default")
 			(node
@@ -8685,7 +8680,7 @@
 			)
 		)
 		(net
-			(code "84")
+			(code "83")
 			(name "Net-(R68-Pad2)")
 			(class "Default")
 			(node
@@ -8700,7 +8695,7 @@
 			)
 		)
 		(net
-			(code "85")
+			(code "84")
 			(name "Net-(R74-Pad2)")
 			(class "Default")
 			(node
@@ -8715,7 +8710,7 @@
 			)
 		)
 		(net
-			(code "86")
+			(code "85")
 			(name "Net-(R75-Pad2)")
 			(class "Default")
 			(node
@@ -8730,7 +8725,7 @@
 			)
 		)
 		(net
-			(code "87")
+			(code "86")
 			(name "Net-(R84-Pad2)")
 			(class "Default")
 			(node
@@ -8745,7 +8740,7 @@
 			)
 		)
 		(net
-			(code "88")
+			(code "87")
 			(name "Net-(R91-Pad2)")
 			(class "Default")
 			(node
@@ -8760,7 +8755,7 @@
 			)
 		)
 		(net
-			(code "89")
+			(code "88")
 			(name "Net-(R92-Pad2)")
 			(class "Default")
 			(node
@@ -8775,7 +8770,7 @@
 			)
 		)
 		(net
-			(code "90")
+			(code "89")
 			(name "unconnected-(C75-Pad1)")
 			(class "Default")
 			(node
@@ -8785,7 +8780,7 @@
 			)
 		)
 		(net
-			(code "91")
+			(code "90")
 			(name "unconnected-(C75-Pad2)")
 			(class "Default")
 			(node
@@ -8795,7 +8790,7 @@
 			)
 		)
 		(net
-			(code "92")
+			(code "91")
 			(name "unconnected-(C76-Pad1)")
 			(class "Default")
 			(node
@@ -8805,7 +8800,7 @@
 			)
 		)
 		(net
-			(code "93")
+			(code "92")
 			(name "unconnected-(C76-Pad2)")
 			(class "Default")
 			(node
@@ -8815,7 +8810,7 @@
 			)
 		)
 		(net
-			(code "94")
+			(code "93")
 			(name "unconnected-(C78-Pad1)")
 			(class "Default")
 			(node
@@ -8825,7 +8820,7 @@
 			)
 		)
 		(net
-			(code "95")
+			(code "94")
 			(name "unconnected-(C78-Pad2)")
 			(class "Default")
 			(node
@@ -8835,7 +8830,7 @@
 			)
 		)
 		(net
-			(code "96")
+			(code "95")
 			(name "unconnected-(U9-N{slash}C-Pad10)")
 			(class "Default")
 			(node
@@ -8846,7 +8841,7 @@
 			)
 		)
 		(net
-			(code "97")
+			(code "96")
 			(name "unconnected-(U9-N{slash}C-Pad11)")
 			(class "Default")
 			(node
@@ -8857,7 +8852,7 @@
 			)
 		)
 		(net
-			(code "98")
+			(code "97")
 			(name "unconnected-(U9-N{slash}C-Pad53)")
 			(class "Default")
 			(node
@@ -8868,7 +8863,7 @@
 			)
 		)
 		(net
-			(code "99")
+			(code "98")
 			(name "unconnected-(U9-N{slash}C-Pad54)")
 			(class "Default")
 			(node
@@ -8879,7 +8874,7 @@
 			)
 		)
 		(net
-			(code "100")
+			(code "99")
 			(name "unconnected-(U9-N{slash}C-Pad67)")
 			(class "Default")
 			(node

@@ -1,4 +1,4 @@
-ERC report (2026-11-24T01:22:16, Encoding UTF8)
+ERC report (2026-11-24T01:24:08, Encoding UTF8)
 Report includes: Errors, Warnings
 
 ***** Sheet /
@@ -27,6 +27,10 @@ Report includes: Errors, Warnings
 [power_pin_not_driven]: Input Power pin not driven by any Output Power pins
     ; error
     @(139.70 mm, 210.82 mm): Symbol U9 Pin 25 [VDD, Power input, Line]
+[pin_to_pin]: Pins of type Power output and Power output are connected
+    ; error
+    @(139.70 mm, 213.36 mm): Symbol U9 Pin 26 [VSS, Power output, Line]
+    @(358.14 mm, 218.44 mm): Symbol U9 Pin 40 [VSS, Power output, Line]
 [pin_not_connected]: Pin not connected
     ; error
     @(320.04 mm, 115.57 mm): Symbol C75 Pin 1 [Passive, Line]
@@ -104,12 +108,6 @@ Report includes: Errors, Warnings
 [isolated_pin_label]: Label connected to only one pin
     ; warning
     @(139.70 mm, 208.28 mm): Label 'TEMP'
-[ground_pin_not_ground]: Pin VSS not connected to ground net
-    ; warning
-    @(139.70 mm, 213.36 mm): Symbol U9 Pin 26 [VSS, Power output, Line]
-[isolated_pin_label]: Label connected to only one pin
-    ; warning
-    @(139.70 mm, 213.36 mm): Label 'VSS'
 [isolated_pin_label]: Label connected to only one pin
     ; warning
     @(139.70 mm, 218.44 mm): Label 'AUX1'
@@ -168,7 +166,7 @@ Report includes: Errors, Warnings
     ; warning
     @(396.24 mm, 190.50 mm): Label '+3.3V_EXT'
 
- ** ERC messages: 54  Errors 21  Warnings 33
+ ** ERC messages: 53  Errors 22  Warnings 31
 
  ** Ignored checks:
     - Global label only appears once in the schematic
