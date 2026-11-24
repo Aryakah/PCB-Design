@@ -13779,25 +13779,25 @@
 		(effects (font (size 1.27 1.27)) (justify left bottom))
 		(uuid "1f38c5af-9ce5-4878-9444-221d652865d3" )
 	)
-	(label "AD_PWM_IN2"
+	(label "VDD"
 		(at 284.4800 317.5000 0)
 		(fields_autoplaced yes)
 		(effects (font (size 1.27 1.27)) (justify left bottom))
 		(uuid "85a128a2-9cbe-4562-b441-2dfcacf1ae5b" )
 	)
-	(label "UART_PWM"
+	(label "GND"
 		(at 284.4800 320.0400 0)
 		(fields_autoplaced yes)
 		(effects (font (size 1.27 1.27)) (justify left bottom))
 		(uuid "43ddb0fe-1190-4568-babf-ea3d74f9cea9" )
 	)
-	(label "VDD"
+	(label "AD_PWM_IN2"
 		(at 284.4800 322.5800 0)
 		(fields_autoplaced yes)
 		(effects (font (size 1.27 1.27)) (justify left bottom))
 		(uuid "cdc7cadc-5330-41a6-a394-9776429ebd32" )
 	)
-	(label "GND"
+	(label "UART_PWM"
 		(at 284.4800 325.1200 0)
 		(fields_autoplaced yes)
 		(effects (font (size 1.27 1.27)) (justify left bottom))

@@ -40,6 +40,7 @@ No reconstructed sheet is claimed complete. The source PDF has four schematic sh
 - Installed-library/project-parent asset search found no exact Samtec TSW header or Wurth 150060YS75000 assets. BOM export also succeeds; no exact component was fabricated.
 - Supplied Microchip assets are integrated under `Libraries/` with project-relative table paths. Structural verification confirms 67 U9 symbol pins and 67 pads in each supplied footprint. KiCad CLI exports succeed, but its custom-library warning remains and is not suppressed.
 - Corrected J4 against the authoritative user-guide pin table; the current netlist verifies `J4.1=+5V`, `J4.2=CANL`, `J4.3=GND`, and `J4.4=CANH`.
+- Corrected J2 against the authoritative user-guide pin table; the current netlist verifies `J2.1=AD_PWM_IN1`, `J2.2=VDD`, `J2.3=GND`, `J2.4=AD_PWM_IN2`, and `J2.5=UART_PWM`.
 - Remaining isolated-label findings are individually classified in `ESC_ISOLATED_LABEL_AUDIT.csv`; no ERC suppression or waiver was added.
 
 ### Not verified
