@@ -34,6 +34,7 @@ No reconstructed sheet is claimed complete. The source PDF has four schematic sh
 - Added missing source-derived labels for C75/C76/C78; current ERC count is 47 unsuppressed findings.
 - Corrected phase-sense intermediate labels to VA/VB/VC; current ERC count is 44 unsuppressed findings.
 - Added parseable J1 with exact XT30U-M footprint and source VDC/GND pin connectivity; netlist now contains 113 references and ERC reports 45 findings.
+- Added parseable J3/J4 with source-derived UART/CAN header connectivity; netlist now contains 115 references and ERC reports 43 findings.
 - Remaining isolated-label findings are individually classified in `ESC_ISOLATED_LABEL_AUDIT.csv`; no ERC suppression or waiver was added.
 
 ### Not verified
