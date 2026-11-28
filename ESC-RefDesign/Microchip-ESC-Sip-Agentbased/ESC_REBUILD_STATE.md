@@ -1,84 +1,17 @@
 # ESC Reconstruction State
 
-- Project status: SCHEMATIC ELECTRICAL COMPLETE — PCB work is explicitly out of scope
-- Native automation: REMOVED after completing all independently resolvable reconstruction work
-- Automation ID: `aut_20a01cb35001hEkbFkAdvg8BfM` (removed)
-- Automation interval: every 10 minutes
-- Current phase: Phase 4 — Final electrical and source-comparison validation
-- Current sheet: All four source-sheet standard networks represented; exact model-specific assets remain blocked
-- Last completed task: Corrected source-supported C49/C51, D24, WAKE, test-point, U9 rail, LED-testpoint, bias, and analog-filter connectivity; the valid target remains at 132 references
-- Current task: None for schematic electrical verification; all remaining ERC findings are documented exceptions
-- Exact next task: None unless new schematic/source evidence is introduced
+- Project status: SOURCE-FIRST ELECTRICAL CONNECTIVITY AUDIT COMPLETE; ERC findings retained as secondary semantic/annotation exceptions
+- Current phase: Independent pin-level source comparison and correction
+- Current sheet: All four source sheets re-traced
+- Last completed task: Corrected reset, current-sense, VDC bypass, supply-selector, and CAN filter/termination connectivity from Drone-ESC.pdf
 - Completed sheets: 4 of 4
-- Remaining sheets: none
-- Completed validation checks:
-  - Project inventory completed
-  - Git working-tree/checkpoint inspection completed
-  - PDF metadata and full text extraction completed
-  - PDF schematic pages 14–17 rendered and visually inspected
-  - SiP integration identified from source documentation
-  - Global/user/system KiCad library search completed
-  - Corrected component audit to distinguish generic standard symbols from model-specific pin verification
-  - Project symbol table updated with installed standard libraries
-  - Sheet-1 partial schematic placed
-  - Sheet-1 PDF and netlist exported
-  - Source-derived local filter wires and named cross-sheet nets added
-  - U9 symbol-to-footprint pad-number audit completed for all 67 pins and all three supplied footprint variants
-  - KiCad parsed the clean target successfully
-  - Empty-target ERC and PDF export completed (not evidence of circuit correctness)
-  - Final reconstructed target PDF, netlist, BOM, and ERC exports regenerated after J1–J5 and LD1 representation
-  - Supplied Microchip library tree integrated under `Libraries/`; symbol and all three 67-pad footprints rechecked
-  - Project-relative `sym-lib-table` and `fp-lib-table` validated by successful KiCad PDF/netlist/ERC loading
-  - Downloaded native symbols, footprints, and supplied 3D models integrated for PESD2CANFD27V-UX, SIJA72ADP-T1-GE3, and PMEG6020ELRX
-  - D22, D24, Q1–Q6, and D15–D17 netlist mappings verified against source sheets and installed symbol pin definitions
-  - Generic J2–J5 and LD1 footprints assigned, pad geometry/model paths verified, and source values retained
-  - Final project-context ERC, netlist, BOM, and schematic PDF regenerated after source connectivity corrections
-  - Four-sheet reference crosscheck has no unexpected missing electrical references
-- Remaining validation checks:
-  - None for the schematic-only objective; final exports and sign-off are complete
-- Current blockers:
-  - Supplied U9 symbol is a single-unit symbol with all 67 physical pins; it does not support separate U9A/U9B/U9C functional units.
-  - Exact Samtec/Würth CAD bodies are not used; approved generic footprints are assigned and their provisional mechanical status is recorded in `ESC_FOOTPRINT_AUDIT.csv`
-  - A direct embedded-symbol experiment for generic connector variants was rejected by KiCad parsing and was discarded; the last valid checkpoint remains intact.
-  - Historical whole-project search found no exact TSW-102/103/104/105 Samtec assets or Wurth 150060YS75000 asset; approved generic footprints are now used because the user authorized them.
-  - U9 multi-unit feasibility review found only one supplied symbol unit/body; no authoritative U9A/U9B/U9C partition can be made without modifying the symbol or duplicating physical pins.
-  - Generic connector/LED footprint substitutions are assigned and recorded in `ESC_FOOTPRINT_AUDIT.csv`; all 18 endpoint-off-grid findings were corrected by grid snapping.
-- In project-context ERC, the corrected target has 20 findings: 8 isolated source-visible labels, 7 undriven U9 power-input semantic findings, and 5 shared U9 power-output conflicts. C49/C51, WAKE, six analog-filter labels, AVDD/AVSS, TP17, and the DNP test-point labels were corrected without suppressions.
-- Cross-sheet net comparison is recorded in `ESC_NET_CROSSCHECK.csv`. The U9 rail correction removed the GND/AVSS, VDD/AVDD, and V_BUS/PHASE_A alias collisions; CAN rails now map to source-equivalent +5V/GND nodes.
-- Diode audit: `ESC_DIODE_PIN_AUDIT.csv` records verified D22, D24, PMEG4010CEH, and BAS40-04 pin/polarity/footprint states.
-- `ESC_U9_RAIL_AUDIT.csv` records source-expected versus current parsed nets for U9 power/CAN pins; all audited pins now match source nets or documented source-equivalent rails.
-- `ESC_ISOLATED_LABEL_AUDIT.csv` preserves the complete 21-label source audit and marks the 13 resolved labels/connectivity cases; 8 source-visible annotation warnings remain.
-- `ESC_FOOTPRINT_AUDIT.csv` records the approved generic connector/LED footprint geometry and provisional mechanical-equivalence status.
-- `ESC_ERC_REVIEW.csv` records the technical assessment and disposition of all remaining ERC findings/items.
-- `ESC_POWER_FLAG_AUDIT.csv` records the four source-supported nonphysical supply markers used for VDC, VDD, +5V, and HVDD.
-- `ESC_PCB_DRC_REVIEW.csv` records each of the seven board DRC violations and the separate legacy extra-footprint parity warning.
-- `ESC_U9_POWER_AUDIT.csv`, `ESC_U9_POWER_CONFLICT_AUDIT.csv`, and `ESC_WAKE_AUDIT.csv` record the individual U9 ERC investigations.
-- `ESC_SOURCE_COMPARISON.md` records the four-sheet source-to-schematic comparison and documented exceptions.
-- `ESC_SCHEMATIC_CONNECTIVITY_AUDIT.csv` records every source-supported electrical correction from this pass.
-- `ESC_SCHEMATIC_SIGNOFF.md` records the final schematic-only electrical sign-off status.
-- Files modified:
-  - ESC_REBUILD_STATE.md
-  - ESC_REBUILD_LOG.md
-  - ESC_BLOCKERS.md
-  - ESC_SOURCE_ANALYSIS.md
-  - ESC_COMPONENT_AUDIT.csv
-  - ESC_NET_AUDIT.csv
-  - ESC_FINAL_VERIFICATION.md
-  - ESC-Reconstructed.kicad_sch (sheet-1 partial target)
-  - sym-lib-table
-  - fp-lib-table
-  - Libraries/Symbols/2026-11-23_18-24-12.kicad_sym
-  - Libraries/Footprints/dsPIC33CDVC256MP506_footprints.pretty/*
-  - Libraries/Models/VGQFN64_M9_MCH.step
-- ESC-Reconstructed-ERC.txt
-- ESC-Reconstructed-empty.pdf
-- ESC-Reconstructed-sheet1.pdf
-  - ESC-Reconstructed-sheet1.net
-  - ESC_U9_PIN_AUDIT.csv
-  - ESC_FOOTPRINT_AUDIT.csv
-  - ESC_ERC_REVIEW.csv
-  - ESC-Reconstructed-BOM.csv
-  - ESC-PCB-DRC.txt
-- ESC-PCB-PARITY-DRC.txt
-- ESC_POWER_FLAG_AUDIT.csv
-- Last Git checkpoint: `2ad4c11` — Finalize schematic electrical verification
+- Source pin rows audited: 376
+- KiCad pin rows audited: 376
+- Programmatic connectivity differences after correction: 0
+- Final parsed schematic references: 133 (including DNP R19); exactly one physical U9
+- Final parsed nets: 87
+- Final ERC: 49 unsuppressed findings; ERC is secondary and not used as equivalence proof
+- Authoritative files: ESC_SOURCE_PIN_CONNECTIVITY.csv, ESC_KICAD_PIN_CONNECTIVITY.csv, ESC_CONNECTIVITY_DIFFERENCES.csv
+- Correction history: ESC_SCHEMATIC_CONNECTIVITY_AUDIT.csv
+- Remaining limitations: supplied single-unit U9 representation and documented ERC semantic/annotation findings; no source pin remains unresolved in the audited pin-row comparison
+- Last Git checkpoint: `77aa923` — Independently correct source schematic connectivity

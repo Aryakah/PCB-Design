@@ -1,40 +1,32 @@
-# ESC Schematic Electrical Sign-off
+# ESC Schematic Connectivity Sign-off
 
-Source: `Drone-ESC.pdf`, schematic pages 14–17.
+## Status
 
-## Verified target
+**SOURCE-FIRST CONNECTIVITY PASS COMPLETE — ERC IS SECONDARY**
 
-- 132 physical component references.
-- Exactly one physical U9.
-- No standalone MCP8021 or ATA6563 references.
-- Four source sheets compared.
-- Final netlist: `ESC-Reconstructed-sheet1.net`.
+The reconstructed schematic was independently re-traced against Drone-ESC.pdf pages 14–17. The pass corrected the reset network and additional source-confirmed Sheet 1–4 errors. It did not modify symbol definitions, footprints, pin electrical types, or library files.
 
-## Final project-context ERC
+## Audited artifacts
 
-**20 findings**:
+- `ESC_SOURCE_PIN_CONNECTIVITY.csv`: 376 source pin rows.
+- `ESC_KICAD_PIN_CONNECTIVITY.csv`: 376 regenerated KiCad pin rows.
+- `ESC_CONNECTIVITY_DIFFERENCES.csv`: 376 programmatic comparisons; all match after correction.
+- `ESC_SCHEMATIC_CONNECTIVITY_AUDIT.csv`: source evidence and correction history.
 
-- 12 errors: 7 U9 integrated power-input semantic findings and 5 shared U9 power-output conflicts.
-- 8 warnings: source-visible single-pin functional/external annotations.
+## Corrections in this pass
 
-No ERC exclusions, No-ERC markers, or arbitrary power flags were added.
+- R181/R183/C118 reset RC midpoint and MCLR terminal.
+- C1, C46, C55, C65 current-sense filter connections.
+- C100/C102/C103 VDC bypass connections.
+- R54/R19 supply-selection connections.
+- C69/C71/C121/R99/R100/C70 CAN filter and termination connections.
+- C2 CAN_RXD filter connection.
 
-## Corrected source connections
+## Structural checks
 
-- C51 corrected to U9 CAP1–CAP2.
-- C49 corrected to VREG; C48 remains on VBOOT.
-- D24 corrected to VBOOT–GND.
-- WAKE marked no-connect.
-- TP12/TP13/TP14/TP19 DNP points marked no-connect, matching source U9 N/C connections.
-- TP17 connected to the LED/R187 net.
-- U9 pin 19 AVDD corrected to VDD; pin 20 AVSS corrected to GND.
-- Six OA1/2/3 differential-filter midpoint labels connected.
-- Three lower differential-filter bias branches corrected to VDD.
+- Exactly one physical U9 remains.
+- No standalone MCP8021 or ATA6563 was added.
+- R19 is DNP as shown on the source schematic and is excluded from the populated BOM.
+- No No-ERC markers or arbitrary power flags were added during this pass.
 
-Detailed evidence is in `ESC_SCHEMATIC_CONNECTIVITY_AUDIT.csv`.
-
-## Remaining findings
-
-The remaining power-input findings concern integrated SiP semantic pins whose supplied single-unit symbol has no independent power-output representation. The shared output conflicts are physical U9 return pins on HVSS/GND/CAN_VSS domains. The remaining isolated labels are source-visible external or functional annotations without a second supported endpoint in the flat U9 representation.
-
-Individual dispositions are recorded in `ESC_ERC_REVIEW.csv`, `ESC_U9_POWER_AUDIT.csv`, `ESC_U9_POWER_CONFLICT_AUDIT.csv`, `ESC_WAKE_AUDIT.csv`, and `ESC_ISOLATED_LABEL_AUDIT.csv`.
+ERC remains a secondary check: the final report contains 49 semantic/annotation findings, which are retained and documented rather than suppressed.

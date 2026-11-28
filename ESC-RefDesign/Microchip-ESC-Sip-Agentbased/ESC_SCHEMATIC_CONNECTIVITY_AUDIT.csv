@@ -10,3 +10,21 @@ U9.19,AVDD,VDD,Source sheet 1 shows VDD feeding U9 pin 19 AVDD,Corrected; target
 U9.20,AVSS,GND,Source sheet 1 shows U9 pin 20 AVSS returned to GND,Corrected; target label changed to GND
 R60/R93/R76.2,IBUS/IB/IA,VDD,Source sheets show the three lower differential-filter bias resistors fed from VDD,Corrected; source bias labels restored to VDD
 Analog differential nodes,isolated OA labels,named source nets,Source sheet 1 connects OA1/2/3 IN± to the six filter midpoints,Corrected; six labels added to matching resistor midpoints
+R181.2,MCLR,MCLR_RC,PDF p14: R181 lower terminal joins R183 pin 2/C118 pin 1,Corrected; netlist R181.2-R183.2-C118.1
+R183.1,MCLR,MCLR,PDF p14: R183 right terminal goes to MCLR/U9.12,Corrected; netlist R183.1/U9.12
+C1.1,IA,IBUS_FILT,PDF p14: C1 upper terminal joins IBUS_FILT/U9.17,Corrected; netlist C1.1/U9.17
+C46.2,GND,R58/R59 midpoint,PDF p14: C46 spans the IBUS differential filter midpoint,Corrected; netlist C46.2/R58.2/R59.1
+C55.2,GND,R74/R75 midpoint,PDF p14: C55 spans the IA differential filter midpoint,Corrected; netlist C55.2/R74.2/R75.1
+C65.2,GND,R91/R92 midpoint,PDF p14: C65 spans the IB differential filter midpoint,Corrected; netlist C65.2/R91.2/R92.1
+C100.1,PHASE_B,VDC,PDF p15: C100 is VDC-to-GND bulk bypass,Corrected; netlist C100.1/VDC
+C102.1,PHASE_B,VDC,PDF p15: C102 is VDC-to-GND bulk bypass,Corrected; netlist C102.1/VDC
+C103.1,PHASE_C,VDC,PDF p15: C103 is VDC-to-GND bulk bypass,Corrected; netlist C103.1/VDC
+R54.2,+3.3V_EXT,VDD,PDF p16: populated 0R R54 connects VREG to VDD; R19 is DNP selector,Corrected; netlist R54.2/VDD
+R19.1/2,missing,VREG/+3.3V_EXT,PDF p16: schematic DNP selector R19 retained,Added DNP R19; netlist R19.1/VREG and R19.2/+3.3V_EXT
+C69.1,+5V,CANH,PDF p17: C69 is CANH-to-GND filter capacitor,Corrected; netlist C69.1/CANH
+C71.1,+5V,CANL,PDF p17: C71 is CANL-to-GND filter capacitor,Corrected; netlist C71.1/CANL
+C121.1/2,+5V/GND,CANH/CANL,PDF p17: C121 bridges CANH and CANL,Corrected; netlist C121.1/CANH and C121.2/CANL
+R99.1/2,CANH/CANH,CAN_TERM/CANL,PDF p17: R99 connects CANL to common termination/filter node,Corrected; netlist R99.1/CAN_TERM and R99.2/CANL
+R100.1/2,CANL/CANL,CAN_TERM/CANH,PDF p17: R100 connects CANH to common termination/filter node,Corrected; netlist R100.1/CAN_TERM and R100.2/CANH
+C70.1,+5V,CAN_TERM,PDF p17: C70 connects common R99/R100 node to GND,Corrected; netlist C70.1/CAN_TERM
+C2.1,+5V,CAN_RXD,PDF p17: C2 is CAN_RXD-to-GND capacitor,Corrected; netlist C2.1/CAN_RXD

@@ -117,3 +117,16 @@ Sheets 1–4 have source-derived networks represented in the valid target. Gener
 ## Stopping point
 
 Implementation is blocked at exact library verification. The next action is to locate the missing supplied library assets or authoritative project library package, then repeat the audit before placement.
+
+## 2026-11-28 — Independent source connectivity reconstruction
+
+- Reset the verification assumption and preserved a pre-audit schematic backup at `/tmp/opencode/ESC-Reconstructed.pre-connectivity-audit.kicad_sch`.
+- Re-rendered and independently traced Drone-ESC.pdf schematic pages 14–17 at 300 dpi.
+- Corrected the source-confirmed reset topology: R181.2 and R183.2 are the RC midpoint with C118.1; only R183.1 goes to MCLR/U9.12.
+- Corrected source-confirmed Sheet-1 filters: C1.1 to IBUS_FILT; C46.2/C55.2/C65.2 to their respective differential resistor midpoints rather than GND.
+- Corrected source-confirmed Sheet-2 VDC bypass topology: C100.1/C102.1/C103.1 to VDC rather than PHASE_B/PHASE_C.
+- Corrected source-confirmed Sheet-3 supply selection: R54.2 to VDD; restored schematic DNP selector R19 between +3.3V_EXT and VREG.
+- Corrected source-confirmed Sheet-4 CAN network: C69/C71 to CANH/CANL, C121 across CANH/CANL, R99/R100 to CAN termination node and CANL/CANH respectively, C70 to the termination node, and C2.1 to CAN_RXD.
+- Generated complete pin-row databases: 376 audited pin rows across 133 schematic references and 87 parsed nets. Exactly one physical U9 remains; no MCP8021/ATA6563 physical references were added.
+- Generated `ESC_SOURCE_PIN_CONNECTIVITY.csv`, `ESC_KICAD_PIN_CONNECTIVITY.csv`, and `ESC_CONNECTIVITY_DIFFERENCES.csv`. Programmatic comparison reports 376 MATCH rows after the source corrections.
+- Regenerated netlist, PDF, BOM, and ERC. ERC reports 49 findings; all are secondary semantic/annotation findings and remain individually visible (no No-ERC suppression was added).

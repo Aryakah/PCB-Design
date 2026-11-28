@@ -37,3 +37,9 @@ The manufacturer datasheet URL embedded in the supplied PESD package was checked
 The cross-sheet net audit and source connectivity pass resolved the former GND/AVSS, VDD/AVDD, and V_BUS/PHASE_A collisions, plus source-confirmed C51, D24, WAKE, test-point, LED, bias, and analog-filter defects. CAN_VDD/CAN_VSS use the source-equivalent +5V/GND rails. Remaining schematic limitations are the single-unit U9 representation and justified ERC semantic/annotation findings.
 
 No unsupported physical ICs, fabricated symbols, or guessed pin assignments are being added. All source-visible references and source-derived U9 external labels are represented. Remaining ERC findings are documented in `ESC_ERC_REVIEW.csv`; they are concentrated in the supplied single-unit U9 power semantics, intentionally shared U9 return pins, and source-visible isolated functional/external labels. Schematic electrical sign-off is complete; PCB work is explicitly out of scope.
+
+## 2026-11-28 — Independent connectivity pass status
+
+The prior electrical sign-off was invalidated by the user-reported R181/R183 error. A new source-first pass corrected the reset network and additional high-confidence PDF-traced errors across all four sheets. The authoritative pin-row files are now present and the regenerated comparison contains 376 audited pin rows with no remaining programmatic differences in the corrected target.
+
+The remaining ERC findings are not treated as proof of equivalence: they are the supplied single-unit U9 semantic conflicts, isolated source-visible functional labels, power-flag semantics, and the custom-library CLI warning. No symbol definition was changed. R19 is represented as a DNP schematic resistor because it is present on source Sheet 3 but excluded from the populated BOM.

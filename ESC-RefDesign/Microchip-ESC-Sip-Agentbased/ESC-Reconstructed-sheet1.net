@@ -1,8 +1,8 @@
 (export
 	(version "E")
 	(design
-		(source "/tmp/opencode/final-electrical-context/ESC-Reconstructed.kicad_sch")
-		(date "2026-11-24T22:08:31")
+		(source "/home/molla/Desktop/Main/Kicad/PCB-Design/ESC-RefDesign/Microchip-ESC-Sip-Agentbased/ESC-Reconstructed.kicad_sch")
+		(date "2026-11-28T11:41:03")
 		(tool "Eeschema 10.0.6-10.0.6~ubuntu24.04.1")
 		(sheet
 			(number "1")
@@ -75,7 +75,7 @@
 			)
 			(property
 				(name "Sheetname")
-				(value "ESC-Reconstructed")
+				(value "Root")
 			)
 			(property
 				(name "Sheetfile")
@@ -93,7 +93,7 @@
 				(names "/")
 				(tstamps "/")
 			)
-			(tstamps "7ee7d9e1-6119-492f-b78a-1dac1b0855d8")
+			(tstamps "7ee7d9e1-6119-492f-b78a-1dac1b0855d9" "7ee7d9e1-6119-492f-b78a-1dac1b0855d8")
 			(units
 				(unit
 					(name "A")
@@ -129,7 +129,7 @@
 			)
 			(property
 				(name "Sheetname")
-				(value "ESC-Reconstructed")
+				(value "Root")
 			)
 			(property
 				(name "Sheetfile")
@@ -183,7 +183,7 @@
 			)
 			(property
 				(name "Sheetname")
-				(value "ESC-Reconstructed")
+				(value "Root")
 			)
 			(property
 				(name "Sheetfile")
@@ -201,7 +201,7 @@
 				(names "/")
 				(tstamps "/")
 			)
-			(tstamps "0a4c023c-e516-4d18-b920-c681c83c5b9c")
+			(tstamps "0a4c023c-e516-4d18-b920-c681c83c5b9d" "0a4c023c-e516-4d18-b920-c681c83c5b9c")
 			(units
 				(unit
 					(name "A")
@@ -237,7 +237,7 @@
 			)
 			(property
 				(name "Sheetname")
-				(value "ESC-Reconstructed")
+				(value "Root")
 			)
 			(property
 				(name "Sheetfile")
@@ -255,7 +255,7 @@
 				(names "/")
 				(tstamps "/")
 			)
-			(tstamps "1713b625-2172-4569-84e8-5e24ff675021")
+			(tstamps "1ae30f5b-9f9c-4168-b559-d225c26ab85f" "1ae30f5b-9f9c-4168-b559-d225c26ab85e")
 			(units
 				(unit
 					(name "A")
@@ -291,7 +291,7 @@
 			)
 			(property
 				(name "Sheetname")
-				(value "ESC-Reconstructed")
+				(value "Root")
 			)
 			(property
 				(name "Sheetfile")
@@ -309,7 +309,7 @@
 				(names "/")
 				(tstamps "/")
 			)
-			(tstamps "e68402cb-67d5-43d8-abc3-6fd149089f4b")
+			(tstamps "91566f54-589e-4f5a-8a91-d109a3adb727")
 			(units
 				(unit
 					(name "A")
@@ -345,7 +345,7 @@
 			)
 			(property
 				(name "Sheetname")
-				(value "ESC-Reconstructed")
+				(value "Root")
 			)
 			(property
 				(name "Sheetfile")
@@ -363,7 +363,7 @@
 				(names "/")
 				(tstamps "/")
 			)
-			(tstamps "0d9081fe-469b-47e3-b611-0fbaac8159f2")
+			(tstamps "da34d610-aab5-4491-8e00-67f630f963ee")
 			(units
 				(unit
 					(name "A")
@@ -399,7 +399,7 @@
 			)
 			(property
 				(name "Sheetname")
-				(value "ESC-Reconstructed")
+				(value "Root")
 			)
 			(property
 				(name "Sheetfile")
@@ -453,7 +453,7 @@
 			)
 			(property
 				(name "Sheetname")
-				(value "ESC-Reconstructed")
+				(value "Root")
 			)
 			(property
 				(name "Sheetfile")
@@ -471,7 +471,7 @@
 				(names "/")
 				(tstamps "/")
 			)
-			(tstamps "2e92a567-3a25-4ef4-a69a-05ea7bbcc385")
+			(tstamps "2e92a567-3a25-4ef4-a69a-05ea7bbcc386" "2e92a567-3a25-4ef4-a69a-05ea7bbcc385")
 			(units
 				(unit
 					(name "A")
@@ -507,7 +507,7 @@
 			)
 			(property
 				(name "Sheetname")
-				(value "ESC-Reconstructed")
+				(value "Root")
 			)
 			(property
 				(name "Sheetfile")
@@ -561,7 +561,7 @@
 			)
 			(property
 				(name "Sheetname")
-				(value "ESC-Reconstructed")
+				(value "Root")
 			)
 			(property
 				(name "Sheetfile")
@@ -579,7 +579,7 @@
 				(names "/")
 				(tstamps "/")
 			)
-			(tstamps "225553cc-54cf-4a5d-9f4c-4d932b309d59")
+			(tstamps "225553cc-54cf-4a5d-9f4c-4d932b309d5a" "225553cc-54cf-4a5d-9f4c-4d932b309d59")
 			(units
 				(unit
 					(name "A")
@@ -615,7 +615,7 @@
 			)
 			(property
 				(name "Sheetname")
-				(value "ESC-Reconstructed")
+				(value "Root")
 			)
 			(property
 				(name "Sheetfile")
@@ -669,7 +669,7 @@
 			)
 			(property
 				(name "Sheetname")
-				(value "ESC-Reconstructed")
+				(value "Root")
 			)
 			(property
 				(name "Sheetfile")
@@ -723,7 +723,7 @@
 			)
 			(property
 				(name "Sheetname")
-				(value "ESC-Reconstructed")
+				(value "Root")
 			)
 			(property
 				(name "Sheetfile")
@@ -741,7 +741,7 @@
 				(names "/")
 				(tstamps "/")
 			)
-			(tstamps "0ff33fd2-4cfa-4752-8ace-930b5266c63c")
+			(tstamps "0ff33fd2-4cfa-4752-8ace-930b5266c63d" "0ff33fd2-4cfa-4752-8ace-930b5266c63c")
 			(units
 				(unit
 					(name "A")
@@ -777,7 +777,7 @@
 			)
 			(property
 				(name "Sheetname")
-				(value "ESC-Reconstructed")
+				(value "Root")
 			)
 			(property
 				(name "Sheetfile")
@@ -795,7 +795,7 @@
 				(names "/")
 				(tstamps "/")
 			)
-			(tstamps "137fd243-2569-4793-9b48-c8e721088177")
+			(tstamps "137fd243-2569-4793-9b48-c8e721088178" "137fd243-2569-4793-9b48-c8e721088177")
 			(units
 				(unit
 					(name "A")
@@ -831,7 +831,7 @@
 			)
 			(property
 				(name "Sheetname")
-				(value "ESC-Reconstructed")
+				(value "Root")
 			)
 			(property
 				(name "Sheetfile")
@@ -849,7 +849,7 @@
 				(names "/")
 				(tstamps "/")
 			)
-			(tstamps "28b4b82e-f92d-4774-ac9a-7790604759c8")
+			(tstamps "28b4b82e-f92d-4774-ac9a-7790604759c9" "28b4b82e-f92d-4774-ac9a-7790604759c8")
 			(units
 				(unit
 					(name "A")
@@ -885,7 +885,7 @@
 			)
 			(property
 				(name "Sheetname")
-				(value "ESC-Reconstructed")
+				(value "Root")
 			)
 			(property
 				(name "Sheetfile")
@@ -903,7 +903,7 @@
 				(names "/")
 				(tstamps "/")
 			)
-			(tstamps "41cb50a1-650a-44de-bd8a-20b01656ca6f")
+			(tstamps "41cb50a1-650a-44de-bd8a-20b01656ca70" "41cb50a1-650a-44de-bd8a-20b01656ca6f")
 			(units
 				(unit
 					(name "A")
@@ -939,7 +939,7 @@
 			)
 			(property
 				(name "Sheetname")
-				(value "ESC-Reconstructed")
+				(value "Root")
 			)
 			(property
 				(name "Sheetfile")
@@ -993,7 +993,7 @@
 			)
 			(property
 				(name "Sheetname")
-				(value "ESC-Reconstructed")
+				(value "Root")
 			)
 			(property
 				(name "Sheetfile")
@@ -1047,7 +1047,7 @@
 			)
 			(property
 				(name "Sheetname")
-				(value "ESC-Reconstructed")
+				(value "Root")
 			)
 			(property
 				(name "Sheetfile")
@@ -1065,7 +1065,7 @@
 				(names "/")
 				(tstamps "/")
 			)
-			(tstamps "33f81a5d-85be-468b-b154-f3c47192c0e1")
+			(tstamps "33f81a5d-85be-468b-b154-f3c47192c0e2" "33f81a5d-85be-468b-b154-f3c47192c0e1")
 			(units
 				(unit
 					(name "A")
@@ -1101,7 +1101,7 @@
 			)
 			(property
 				(name "Sheetname")
-				(value "ESC-Reconstructed")
+				(value "Root")
 			)
 			(property
 				(name "Sheetfile")
@@ -1155,7 +1155,7 @@
 			)
 			(property
 				(name "Sheetname")
-				(value "ESC-Reconstructed")
+				(value "Root")
 			)
 			(property
 				(name "Sheetfile")
@@ -1209,7 +1209,7 @@
 			)
 			(property
 				(name "Sheetname")
-				(value "ESC-Reconstructed")
+				(value "Root")
 			)
 			(property
 				(name "Sheetfile")
@@ -1263,7 +1263,7 @@
 			)
 			(property
 				(name "Sheetname")
-				(value "ESC-Reconstructed")
+				(value "Root")
 			)
 			(property
 				(name "Sheetfile")
@@ -1317,7 +1317,7 @@
 			)
 			(property
 				(name "Sheetname")
-				(value "ESC-Reconstructed")
+				(value "Root")
 			)
 			(property
 				(name "Sheetfile")
@@ -1371,7 +1371,7 @@
 			)
 			(property
 				(name "Sheetname")
-				(value "ESC-Reconstructed")
+				(value "Root")
 			)
 			(property
 				(name "Sheetfile")
@@ -1389,7 +1389,7 @@
 				(names "/")
 				(tstamps "/")
 			)
-			(tstamps "339fc2ef-b8a7-4a6d-a91e-7ce621a6723b")
+			(tstamps "339fc2ef-b8a7-4a6d-a91e-7ce621a6723c" "339fc2ef-b8a7-4a6d-a91e-7ce621a6723b")
 			(units
 				(unit
 					(name "A")
@@ -1425,7 +1425,7 @@
 			)
 			(property
 				(name "Sheetname")
-				(value "ESC-Reconstructed")
+				(value "Root")
 			)
 			(property
 				(name "Sheetfile")
@@ -1443,7 +1443,7 @@
 				(names "/")
 				(tstamps "/")
 			)
-			(tstamps "27465cb4-93fc-43ea-8cae-656d0c5c198c")
+			(tstamps "27465cb4-93fc-43ea-8cae-656d0c5c198d" "27465cb4-93fc-43ea-8cae-656d0c5c198c")
 			(units
 				(unit
 					(name "A")
@@ -1479,7 +1479,7 @@
 			)
 			(property
 				(name "Sheetname")
-				(value "ESC-Reconstructed")
+				(value "Root")
 			)
 			(property
 				(name "Sheetfile")
@@ -1533,7 +1533,7 @@
 			)
 			(property
 				(name "Sheetname")
-				(value "ESC-Reconstructed")
+				(value "Root")
 			)
 			(property
 				(name "Sheetfile")
@@ -1587,7 +1587,7 @@
 			)
 			(property
 				(name "Sheetname")
-				(value "ESC-Reconstructed")
+				(value "Root")
 			)
 			(property
 				(name "Sheetfile")
@@ -1641,7 +1641,7 @@
 			)
 			(property
 				(name "Sheetname")
-				(value "ESC-Reconstructed")
+				(value "Root")
 			)
 			(property
 				(name "Sheetfile")
@@ -1659,7 +1659,7 @@
 				(names "/")
 				(tstamps "/")
 			)
-			(tstamps "73d754cd-57b0-43cc-a46b-a272dba29044")
+			(tstamps "73d754cd-57b0-43cc-a46b-a272dba29045" "73d754cd-57b0-43cc-a46b-a272dba29044")
 			(units
 				(unit
 					(name "A")
@@ -1695,7 +1695,7 @@
 			)
 			(property
 				(name "Sheetname")
-				(value "ESC-Reconstructed")
+				(value "Root")
 			)
 			(property
 				(name "Sheetfile")
@@ -1713,7 +1713,7 @@
 				(names "/")
 				(tstamps "/")
 			)
-			(tstamps "21bd3f51-4430-4b24-817b-cf9657ed2ca7")
+			(tstamps "21bd3f51-4430-4b24-817b-cf9657ed2ca8" "21bd3f51-4430-4b24-817b-cf9657ed2ca7")
 			(units
 				(unit
 					(name "A")
@@ -1749,7 +1749,7 @@
 			)
 			(property
 				(name "Sheetname")
-				(value "ESC-Reconstructed")
+				(value "Root")
 			)
 			(property
 				(name "Sheetfile")
@@ -1767,7 +1767,7 @@
 				(names "/")
 				(tstamps "/")
 			)
-			(tstamps "0dee7aa5-0848-43fc-982f-f15abd7f32f5")
+			(tstamps "0dee7aa5-0848-43fc-982f-f15abd7f32f6" "0dee7aa5-0848-43fc-982f-f15abd7f32f5")
 			(units
 				(unit
 					(name "A")
@@ -1803,7 +1803,7 @@
 			)
 			(property
 				(name "Sheetname")
-				(value "ESC-Reconstructed")
+				(value "Root")
 			)
 			(property
 				(name "Sheetfile")
@@ -1857,7 +1857,7 @@
 			)
 			(property
 				(name "Sheetname")
-				(value "ESC-Reconstructed")
+				(value "Root")
 			)
 			(property
 				(name "Sheetfile")
@@ -1875,7 +1875,7 @@
 				(names "/")
 				(tstamps "/")
 			)
-			(tstamps "7b6d4911-762b-45e9-ac28-1203e1ea62eb")
+			(tstamps "7b6d4911-762b-45e9-ac28-1203e1ea62ec" "7b6d4911-762b-45e9-ac28-1203e1ea62eb")
 			(units
 				(unit
 					(name "A")
@@ -1911,7 +1911,7 @@
 			)
 			(property
 				(name "Sheetname")
-				(value "ESC-Reconstructed")
+				(value "Root")
 			)
 			(property
 				(name "Sheetfile")
@@ -1929,7 +1929,7 @@
 				(names "/")
 				(tstamps "/")
 			)
-			(tstamps "33f43294-d98e-457e-9d63-543493681e2b")
+			(tstamps "33f43294-d98e-457e-9d63-543493681e2c" "33f43294-d98e-457e-9d63-543493681e2b")
 			(units
 				(unit
 					(name "A")
@@ -1965,7 +1965,7 @@
 			)
 			(property
 				(name "Sheetname")
-				(value "ESC-Reconstructed")
+				(value "Root")
 			)
 			(property
 				(name "Sheetfile")
@@ -2019,7 +2019,7 @@
 			)
 			(property
 				(name "Sheetname")
-				(value "ESC-Reconstructed")
+				(value "Root")
 			)
 			(property
 				(name "Sheetfile")
@@ -2073,7 +2073,7 @@
 			)
 			(property
 				(name "Sheetname")
-				(value "ESC-Reconstructed")
+				(value "Root")
 			)
 			(property
 				(name "Sheetfile")
@@ -2091,7 +2091,7 @@
 				(names "/")
 				(tstamps "/")
 			)
-			(tstamps "19b95ac7-640e-40fd-af6b-b7db08f81cab")
+			(tstamps "19b95ac7-640e-40fd-af6b-b7db08f81cac" "19b95ac7-640e-40fd-af6b-b7db08f81cab")
 			(units
 				(unit
 					(name "A")
@@ -2127,7 +2127,7 @@
 			)
 			(property
 				(name "Sheetname")
-				(value "ESC-Reconstructed")
+				(value "Root")
 			)
 			(property
 				(name "Sheetfile")
@@ -2145,7 +2145,7 @@
 				(names "/")
 				(tstamps "/")
 			)
-			(tstamps "392c87cb-ce21-4c08-9bba-df8fcce8b4fb")
+			(tstamps "392c87cb-ce21-4c08-9bba-df8fcce8b4fc" "392c87cb-ce21-4c08-9bba-df8fcce8b4fb")
 			(units
 				(unit
 					(name "A")
@@ -2181,7 +2181,7 @@
 			)
 			(property
 				(name "Sheetname")
-				(value "ESC-Reconstructed")
+				(value "Root")
 			)
 			(property
 				(name "Sheetfile")
@@ -2199,7 +2199,7 @@
 				(names "/")
 				(tstamps "/")
 			)
-			(tstamps "6487c8e1-01d7-4012-93d4-c9f03e12c678")
+			(tstamps "6487c8e1-01d7-4012-93d4-c9f03e12c679" "6487c8e1-01d7-4012-93d4-c9f03e12c678")
 			(units
 				(unit
 					(name "A")
@@ -2235,7 +2235,7 @@
 			)
 			(property
 				(name "Sheetname")
-				(value "ESC-Reconstructed")
+				(value "Root")
 			)
 			(property
 				(name "Sheetfile")
@@ -2253,7 +2253,7 @@
 				(names "/")
 				(tstamps "/")
 			)
-			(tstamps "e251c46d-a2b8-4782-b619-9d6d66922446")
+			(tstamps "7e2167fc-1750-475b-8300-f09598ec4c1a" "7e2167fc-1750-475b-8300-f09598ec4c19")
 			(units
 				(unit
 					(name "A")
@@ -2289,7 +2289,7 @@
 			)
 			(property
 				(name "Sheetname")
-				(value "ESC-Reconstructed")
+				(value "Root")
 			)
 			(property
 				(name "Sheetfile")
@@ -2307,7 +2307,7 @@
 				(names "/")
 				(tstamps "/")
 			)
-			(tstamps "8d2fc672-33af-4827-a403-8fcbfec64405")
+			(tstamps "26f65e5b-e17e-41eb-bf7e-668379237487" "26f65e5b-e17e-41eb-bf7e-668379237486")
 			(units
 				(unit
 					(name "A")
@@ -2343,7 +2343,7 @@
 			)
 			(property
 				(name "Sheetname")
-				(value "ESC-Reconstructed")
+				(value "Root")
 			)
 			(property
 				(name "Sheetfile")
@@ -2361,7 +2361,7 @@
 				(names "/")
 				(tstamps "/")
 			)
-			(tstamps "f06f5830-e750-4c53-9133-3fdd0caba34e")
+			(tstamps "27b4f69d-37fb-4f66-8cfe-99727515775e" "27b4f69d-37fb-4f66-8cfe-99727515775d")
 			(units
 				(unit
 					(name "A")
@@ -2397,7 +2397,7 @@
 			)
 			(property
 				(name "Sheetname")
-				(value "ESC-Reconstructed")
+				(value "Root")
 			)
 			(property
 				(name "Sheetfile")
@@ -2415,7 +2415,7 @@
 				(names "/")
 				(tstamps "/")
 			)
-			(tstamps "56150037-5430-4d5f-b152-d9165c3909ab")
+			(tstamps "56150037-5430-4d5f-b152-d9165c3909ac" "56150037-5430-4d5f-b152-d9165c3909ab")
 			(units
 				(unit
 					(name "A")
@@ -2451,7 +2451,7 @@
 			)
 			(property
 				(name "Sheetname")
-				(value "ESC-Reconstructed")
+				(value "Root")
 			)
 			(property
 				(name "Sheetfile")
@@ -2469,7 +2469,7 @@
 				(names "/")
 				(tstamps "/")
 			)
-			(tstamps "6beedc17-5b58-4d5f-a32c-bcf83a4caeb5")
+			(tstamps "6beedc17-5b58-4d5f-a32c-bcf83a4caeb6" "6beedc17-5b58-4d5f-a32c-bcf83a4caeb5")
 			(units
 				(unit
 					(name "A")
@@ -2505,7 +2505,7 @@
 			)
 			(property
 				(name "Sheetname")
-				(value "ESC-Reconstructed")
+				(value "Root")
 			)
 			(property
 				(name "Sheetfile")
@@ -2523,7 +2523,7 @@
 				(names "/")
 				(tstamps "/")
 			)
-			(tstamps "4aa6990f-4bdf-40c5-b56c-5d5deea66151")
+			(tstamps "4aa6990f-4bdf-40c5-b56c-5d5deea66152" "4aa6990f-4bdf-40c5-b56c-5d5deea66151")
 			(units
 				(unit
 					(name "A")
@@ -2559,7 +2559,7 @@
 			)
 			(property
 				(name "Sheetname")
-				(value "ESC-Reconstructed")
+				(value "Root")
 			)
 			(property
 				(name "Sheetfile")
@@ -2631,7 +2631,7 @@
 			)
 			(property
 				(name "Sheetname")
-				(value "ESC-Reconstructed")
+				(value "Root")
 			)
 			(property
 				(name "Sheetfile")
@@ -2706,7 +2706,7 @@
 			)
 			(property
 				(name "Sheetname")
-				(value "ESC-Reconstructed")
+				(value "Root")
 			)
 			(property
 				(name "Sheetfile")
@@ -2724,7 +2724,7 @@
 				(names "/")
 				(tstamps "/")
 			)
-			(tstamps "3ed0afdf-2204-47f1-923a-fc04467b4e9a")
+			(tstamps "3ed0afdf-2204-47f1-923a-fc04467b4e9b" "3ed0afdf-2204-47f1-923a-fc04467b4e9a")
 			(units
 				(unit
 					(name "A")
@@ -2781,7 +2781,7 @@
 			)
 			(property
 				(name "Sheetname")
-				(value "ESC-Reconstructed")
+				(value "Root")
 			)
 			(property
 				(name "Sheetfile")
@@ -2799,7 +2799,7 @@
 				(names "/")
 				(tstamps "/")
 			)
-			(tstamps "644d4b03-0d33-4aec-afc3-010c4ace4d19")
+			(tstamps "644d4b03-0d33-4aec-afc3-010c4ace4d1a" "644d4b03-0d33-4aec-afc3-010c4ace4d19")
 			(units
 				(unit
 					(name "A")
@@ -2856,7 +2856,7 @@
 			)
 			(property
 				(name "Sheetname")
-				(value "ESC-Reconstructed")
+				(value "Root")
 			)
 			(property
 				(name "Sheetfile")
@@ -2931,7 +2931,7 @@
 			)
 			(property
 				(name "Sheetname")
-				(value "ESC-Reconstructed")
+				(value "Root")
 			)
 			(property
 				(name "Sheetfile")
@@ -2949,7 +2949,7 @@
 				(names "/")
 				(tstamps "/")
 			)
-			(tstamps "46adf38e-bd31-4257-9941-8643ca7f1eef")
+			(tstamps "cd6645b4-fd00-4c88-bb58-23cf38e5f83d")
 			(units
 				(unit
 					(name "A")
@@ -3003,7 +3003,7 @@
 			)
 			(property
 				(name "Sheetname")
-				(value "ESC-Reconstructed")
+				(value "Root")
 			)
 			(property
 				(name "Sheetfile")
@@ -3021,7 +3021,7 @@
 				(names "/")
 				(tstamps "/")
 			)
-			(tstamps "2bb1dfba-66a7-4b53-a1db-dff9e83794b7")
+			(tstamps "eac889ca-3a47-438c-a391-69c195426642")
 			(units
 				(unit
 					(name "A")
@@ -3075,7 +3075,7 @@
 			)
 			(property
 				(name "Sheetname")
-				(value "ESC-Reconstructed")
+				(value "Root")
 			)
 			(property
 				(name "Sheetfile")
@@ -3093,7 +3093,7 @@
 				(names "/")
 				(tstamps "/")
 			)
-			(tstamps "6c37ed16-08d7-4ef0-a2cc-cf8c5cc06207")
+			(tstamps "01c9a9ad-3d89-4aee-8e3f-7c1a1d39b79f" "01c9a9ad-3d89-4aee-8e3f-7c1a1d39b79e")
 			(units
 				(unit
 					(name "A")
@@ -3147,7 +3147,7 @@
 			)
 			(property
 				(name "Sheetname")
-				(value "ESC-Reconstructed")
+				(value "Root")
 			)
 			(property
 				(name "Sheetfile")
@@ -3214,7 +3214,7 @@
 			)
 			(property
 				(name "Sheetname")
-				(value "ESC-Reconstructed")
+				(value "Root")
 			)
 			(property
 				(name "Sheetfile")
@@ -3260,7 +3260,7 @@
 			)
 			(property
 				(name "Sheetname")
-				(value "ESC-Reconstructed")
+				(value "Root")
 			)
 			(property
 				(name "Sheetfile")
@@ -3314,7 +3314,7 @@
 			)
 			(property
 				(name "Sheetname")
-				(value "ESC-Reconstructed")
+				(value "Root")
 			)
 			(property
 				(name "Sheetfile")
@@ -3332,7 +3332,7 @@
 				(names "/")
 				(tstamps "/")
 			)
-			(tstamps "cfda88c1-04cb-44cf-a272-83c3bb68cc06")
+			(tstamps "d8304434-4892-45a4-93c1-d456f4b49b19")
 			(units
 				(unit
 					(name "A")
@@ -3377,7 +3377,7 @@
 			)
 			(property
 				(name "Sheetname")
-				(value "ESC-Reconstructed")
+				(value "Root")
 			)
 			(property
 				(name "Sheetfile")
@@ -3434,7 +3434,7 @@
 			)
 			(property
 				(name "Sheetname")
-				(value "ESC-Reconstructed")
+				(value "Root")
 			)
 			(property
 				(name "Sheetfile")
@@ -3494,7 +3494,7 @@
 			)
 			(property
 				(name "Sheetname")
-				(value "ESC-Reconstructed")
+				(value "Root")
 			)
 			(property
 				(name "Sheetfile")
@@ -3548,7 +3548,7 @@
 			)
 			(property
 				(name "Sheetname")
-				(value "ESC-Reconstructed")
+				(value "Root")
 			)
 			(property
 				(name "Sheetfile")
@@ -3569,7 +3569,7 @@
 				(names "/")
 				(tstamps "/")
 			)
-			(tstamps "4328e00a-dee7-460b-82f0-5d2a5edfcb45")
+			(tstamps "4328e00a-dee7-460b-82f0-5d2a5edfcb46" "4328e00a-dee7-460b-82f0-5d2a5edfcb45")
 			(units
 				(unit
 					(name "A")
@@ -3632,7 +3632,7 @@
 			)
 			(property
 				(name "Sheetname")
-				(value "ESC-Reconstructed")
+				(value "Root")
 			)
 			(property
 				(name "Sheetfile")
@@ -3650,7 +3650,7 @@
 				(names "/")
 				(tstamps "/")
 			)
-			(tstamps "195261d9-fd3b-4700-87c3-11fe5c467346")
+			(tstamps "195261d9-fd3b-4700-87c3-11fe5c467347" "195261d9-fd3b-4700-87c3-11fe5c467346")
 			(units
 				(unit
 					(name "A")
@@ -3704,7 +3704,7 @@
 			)
 			(property
 				(name "Sheetname")
-				(value "ESC-Reconstructed")
+				(value "Root")
 			)
 			(property
 				(name "Sheetfile")
@@ -3714,7 +3714,7 @@
 				(names "/")
 				(tstamps "/")
 			)
-			(tstamps "58302186-269d-4fbb-ba09-ea76b7697dee")
+			(tstamps "58302186-269d-4fbb-ba09-ea76b7697def" "58302186-269d-4fbb-ba09-ea76b7697dee")
 			(units
 				(unit
 					(name "A")
@@ -3786,7 +3786,7 @@
 			)
 			(property
 				(name "Sheetname")
-				(value "ESC-Reconstructed")
+				(value "Root")
 			)
 			(property
 				(name "Sheetfile")
@@ -3868,7 +3868,7 @@
 			)
 			(property
 				(name "Sheetname")
-				(value "ESC-Reconstructed")
+				(value "Root")
 			)
 			(property
 				(name "Sheetfile")
@@ -3950,7 +3950,7 @@
 			)
 			(property
 				(name "Sheetname")
-				(value "ESC-Reconstructed")
+				(value "Root")
 			)
 			(property
 				(name "Sheetfile")
@@ -3960,7 +3960,7 @@
 				(names "/")
 				(tstamps "/")
 			)
-			(tstamps "46a69238-16b4-43c2-8f20-f6f46d43f22c")
+			(tstamps "46a69238-16b4-43c2-8f20-f6f46d43f22d" "46a69238-16b4-43c2-8f20-f6f46d43f22c")
 			(units
 				(unit
 					(name "A")
@@ -4032,7 +4032,7 @@
 			)
 			(property
 				(name "Sheetname")
-				(value "ESC-Reconstructed")
+				(value "Root")
 			)
 			(property
 				(name "Sheetfile")
@@ -4042,7 +4042,7 @@
 				(names "/")
 				(tstamps "/")
 			)
-			(tstamps "80a2cc9f-b9c0-4797-995e-f29a11479c7a")
+			(tstamps "80a2cc9f-b9c0-4797-995e-f29a11479c7b" "80a2cc9f-b9c0-4797-995e-f29a11479c7a")
 			(units
 				(unit
 					(name "A")
@@ -4114,7 +4114,7 @@
 			)
 			(property
 				(name "Sheetname")
-				(value "ESC-Reconstructed")
+				(value "Root")
 			)
 			(property
 				(name "Sheetfile")
@@ -4124,7 +4124,7 @@
 				(names "/")
 				(tstamps "/")
 			)
-			(tstamps "38417a3c-77d9-432b-8330-444195025dd0")
+			(tstamps "38417a3c-77d9-432b-8330-444195025dd1" "38417a3c-77d9-432b-8330-444195025dd0")
 			(units
 				(unit
 					(name "A")
@@ -4178,7 +4178,7 @@
 			)
 			(property
 				(name "Sheetname")
-				(value "ESC-Reconstructed")
+				(value "Root")
 			)
 			(property
 				(name "Sheetfile")
@@ -4196,7 +4196,7 @@
 				(names "/")
 				(tstamps "/")
 			)
-			(tstamps "013cbee5-5825-4df5-be98-28e0ef6e0135")
+			(tstamps "da80da34-b017-43b3-af2e-c96084acc08c")
 			(units
 				(unit
 					(name "A")
@@ -4232,7 +4232,7 @@
 			)
 			(property
 				(name "Sheetname")
-				(value "ESC-Reconstructed")
+				(value "Root")
 			)
 			(property
 				(name "Sheetfile")
@@ -4286,7 +4286,7 @@
 			)
 			(property
 				(name "Sheetname")
-				(value "ESC-Reconstructed")
+				(value "Root")
 			)
 			(property
 				(name "Sheetfile")
@@ -4304,7 +4304,7 @@
 				(names "/")
 				(tstamps "/")
 			)
-			(tstamps "5afcc4ac-4d19-445e-9d11-10452a3869b1")
+			(tstamps "5afcc4ac-4d19-445e-9d11-10452a3869b2" "5afcc4ac-4d19-445e-9d11-10452a3869b1")
 			(units
 				(unit
 					(name "A")
@@ -4340,7 +4340,7 @@
 			)
 			(property
 				(name "Sheetname")
-				(value "ESC-Reconstructed")
+				(value "Root")
 			)
 			(property
 				(name "Sheetfile")
@@ -4358,7 +4358,7 @@
 				(names "/")
 				(tstamps "/")
 			)
-			(tstamps "97417460-a5ba-44b9-92ab-b3a0210460df")
+			(tstamps "ea9b4ad5-1204-4241-a4af-dd713e87b038")
 			(units
 				(unit
 					(name "A")
@@ -4394,7 +4394,7 @@
 			)
 			(property
 				(name "Sheetname")
-				(value "ESC-Reconstructed")
+				(value "Root")
 			)
 			(property
 				(name "Sheetfile")
@@ -4412,7 +4412,64 @@
 				(names "/")
 				(tstamps "/")
 			)
-			(tstamps "bf9a9e91-d0e9-43f2-b891-48de6f390793")
+			(tstamps "7ab96c79-d41e-4721-9c9d-bf3dab09077f" "7ab96c79-d41e-4721-9c9d-bf3dab09077e")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "R19")
+			(value "0R")
+			(description "Resistor")
+			(fields
+				(field
+					(name "Footprint")
+				)
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "Resistor")
+			)
+			(libsource
+				(lib "Device")
+				(part "R")
+				(description "Resistor")
+			)
+			(property
+				(name "Sheetname")
+				(value "Root")
+			)
+			(property
+				(name "Sheetfile")
+				(value "ESC-Reconstructed.kicad_sch")
+			)
+			(property
+				(name "dnp")
+			)
+			(property
+				(name "ki_keywords")
+				(value "R res resistor")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "R_*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "44444444-4444-4444-8444-444444444444")
 			(units
 				(unit
 					(name "A")
@@ -4448,7 +4505,7 @@
 			)
 			(property
 				(name "Sheetname")
-				(value "ESC-Reconstructed")
+				(value "Root")
 			)
 			(property
 				(name "Sheetfile")
@@ -4502,7 +4559,7 @@
 			)
 			(property
 				(name "Sheetname")
-				(value "ESC-Reconstructed")
+				(value "Root")
 			)
 			(property
 				(name "Sheetfile")
@@ -4520,7 +4577,7 @@
 				(names "/")
 				(tstamps "/")
 			)
-			(tstamps "14b6ce40-39e9-4008-864b-459aee53a7ab")
+			(tstamps "14b6ce40-39e9-4008-864b-459aee53a7ac" "14b6ce40-39e9-4008-864b-459aee53a7ab")
 			(units
 				(unit
 					(name "A")
@@ -4556,7 +4613,7 @@
 			)
 			(property
 				(name "Sheetname")
-				(value "ESC-Reconstructed")
+				(value "Root")
 			)
 			(property
 				(name "Sheetfile")
@@ -4574,7 +4631,7 @@
 				(names "/")
 				(tstamps "/")
 			)
-			(tstamps "67ac33c4-bd42-4fce-9339-62281c673640")
+			(tstamps "67ac33c4-bd42-4fce-9339-62281c673641" "67ac33c4-bd42-4fce-9339-62281c673640")
 			(units
 				(unit
 					(name "A")
@@ -4610,7 +4667,7 @@
 			)
 			(property
 				(name "Sheetname")
-				(value "ESC-Reconstructed")
+				(value "Root")
 			)
 			(property
 				(name "Sheetfile")
@@ -4664,7 +4721,7 @@
 			)
 			(property
 				(name "Sheetname")
-				(value "ESC-Reconstructed")
+				(value "Root")
 			)
 			(property
 				(name "Sheetfile")
@@ -4682,7 +4739,7 @@
 				(names "/")
 				(tstamps "/")
 			)
-			(tstamps "489c89a6-2f5d-4d35-925c-ccabd0bde4dd")
+			(tstamps "489c89a6-2f5d-4d35-925c-ccabd0bde4de" "489c89a6-2f5d-4d35-925c-ccabd0bde4dd")
 			(units
 				(unit
 					(name "A")
@@ -4718,7 +4775,7 @@
 			)
 			(property
 				(name "Sheetname")
-				(value "ESC-Reconstructed")
+				(value "Root")
 			)
 			(property
 				(name "Sheetfile")
@@ -4736,7 +4793,7 @@
 				(names "/")
 				(tstamps "/")
 			)
-			(tstamps "84ef9366-2d5e-4b1e-8688-95f04f867d1a")
+			(tstamps "84ef9366-2d5e-4b1e-8688-95f04f867d1b" "84ef9366-2d5e-4b1e-8688-95f04f867d1a")
 			(units
 				(unit
 					(name "A")
@@ -4772,7 +4829,7 @@
 			)
 			(property
 				(name "Sheetname")
-				(value "ESC-Reconstructed")
+				(value "Root")
 			)
 			(property
 				(name "Sheetfile")
@@ -4790,7 +4847,7 @@
 				(names "/")
 				(tstamps "/")
 			)
-			(tstamps "1a14f340-f5ef-47c8-aeb9-55dea738bf8e")
+			(tstamps "1a14f340-f5ef-47c8-aeb9-55dea738bf8f" "1a14f340-f5ef-47c8-aeb9-55dea738bf8e")
 			(units
 				(unit
 					(name "A")
@@ -4826,7 +4883,7 @@
 			)
 			(property
 				(name "Sheetname")
-				(value "ESC-Reconstructed")
+				(value "Root")
 			)
 			(property
 				(name "Sheetfile")
@@ -4844,7 +4901,7 @@
 				(names "/")
 				(tstamps "/")
 			)
-			(tstamps "16b690cb-151b-406d-bf56-8714ba742895")
+			(tstamps "16b690cb-151b-406d-bf56-8714ba742896" "16b690cb-151b-406d-bf56-8714ba742895")
 			(units
 				(unit
 					(name "A")
@@ -4880,7 +4937,7 @@
 			)
 			(property
 				(name "Sheetname")
-				(value "ESC-Reconstructed")
+				(value "Root")
 			)
 			(property
 				(name "Sheetfile")
@@ -4898,7 +4955,7 @@
 				(names "/")
 				(tstamps "/")
 			)
-			(tstamps "56c07cfa-3f37-41a2-98dc-9ef397b8e29b")
+			(tstamps "56c07cfa-3f37-41a2-98dc-9ef397b8e29c" "56c07cfa-3f37-41a2-98dc-9ef397b8e29b")
 			(units
 				(unit
 					(name "A")
@@ -4934,7 +4991,7 @@
 			)
 			(property
 				(name "Sheetname")
-				(value "ESC-Reconstructed")
+				(value "Root")
 			)
 			(property
 				(name "Sheetfile")
@@ -4988,7 +5045,7 @@
 			)
 			(property
 				(name "Sheetname")
-				(value "ESC-Reconstructed")
+				(value "Root")
 			)
 			(property
 				(name "Sheetfile")
@@ -5042,7 +5099,7 @@
 			)
 			(property
 				(name "Sheetname")
-				(value "ESC-Reconstructed")
+				(value "Root")
 			)
 			(property
 				(name "Sheetfile")
@@ -5060,7 +5117,7 @@
 				(names "/")
 				(tstamps "/")
 			)
-			(tstamps "2ab2df23-ca26-4bf9-8e49-bf4a20b7b71d")
+			(tstamps "2ab2df23-ca26-4bf9-8e49-bf4a20b7b71e" "2ab2df23-ca26-4bf9-8e49-bf4a20b7b71d")
 			(units
 				(unit
 					(name "A")
@@ -5096,7 +5153,7 @@
 			)
 			(property
 				(name "Sheetname")
-				(value "ESC-Reconstructed")
+				(value "Root")
 			)
 			(property
 				(name "Sheetfile")
@@ -5150,7 +5207,7 @@
 			)
 			(property
 				(name "Sheetname")
-				(value "ESC-Reconstructed")
+				(value "Root")
 			)
 			(property
 				(name "Sheetfile")
@@ -5168,7 +5225,7 @@
 				(names "/")
 				(tstamps "/")
 			)
-			(tstamps "4fc08a7a-cfce-41dd-a6b2-a1d603cd24bb")
+			(tstamps "4fc08a7a-cfce-41dd-a6b2-a1d603cd24bc" "4fc08a7a-cfce-41dd-a6b2-a1d603cd24bb")
 			(units
 				(unit
 					(name "A")
@@ -5204,7 +5261,7 @@
 			)
 			(property
 				(name "Sheetname")
-				(value "ESC-Reconstructed")
+				(value "Root")
 			)
 			(property
 				(name "Sheetfile")
@@ -5222,7 +5279,7 @@
 				(names "/")
 				(tstamps "/")
 			)
-			(tstamps "44d1251c-e36e-489e-b84d-66e48e211dd5")
+			(tstamps "44d1251c-e36e-489e-b84d-66e48e211dd6" "44d1251c-e36e-489e-b84d-66e48e211dd5")
 			(units
 				(unit
 					(name "A")
@@ -5258,7 +5315,7 @@
 			)
 			(property
 				(name "Sheetname")
-				(value "ESC-Reconstructed")
+				(value "Root")
 			)
 			(property
 				(name "Sheetfile")
@@ -5312,7 +5369,7 @@
 			)
 			(property
 				(name "Sheetname")
-				(value "ESC-Reconstructed")
+				(value "Root")
 			)
 			(property
 				(name "Sheetfile")
@@ -5330,7 +5387,7 @@
 				(names "/")
 				(tstamps "/")
 			)
-			(tstamps "20b93ec4-2b26-43b8-ab76-30b3341d21a4")
+			(tstamps "20b93ec4-2b26-43b8-ab76-30b3341d21a5" "20b93ec4-2b26-43b8-ab76-30b3341d21a4")
 			(units
 				(unit
 					(name "A")
@@ -5366,7 +5423,7 @@
 			)
 			(property
 				(name "Sheetname")
-				(value "ESC-Reconstructed")
+				(value "Root")
 			)
 			(property
 				(name "Sheetfile")
@@ -5384,7 +5441,7 @@
 				(names "/")
 				(tstamps "/")
 			)
-			(tstamps "0c1b95f8-1d89-43bf-887d-89000fecf2b1")
+			(tstamps "0c1b95f8-1d89-43bf-887d-89000fecf2b2" "0c1b95f8-1d89-43bf-887d-89000fecf2b1")
 			(units
 				(unit
 					(name "A")
@@ -5420,7 +5477,7 @@
 			)
 			(property
 				(name "Sheetname")
-				(value "ESC-Reconstructed")
+				(value "Root")
 			)
 			(property
 				(name "Sheetfile")
@@ -5438,7 +5495,7 @@
 				(names "/")
 				(tstamps "/")
 			)
-			(tstamps "5ddc4951-7c97-4820-b603-42949216d279")
+			(tstamps "5ddc4951-7c97-4820-b603-42949216d27a" "5ddc4951-7c97-4820-b603-42949216d279")
 			(units
 				(unit
 					(name "A")
@@ -5474,7 +5531,7 @@
 			)
 			(property
 				(name "Sheetname")
-				(value "ESC-Reconstructed")
+				(value "Root")
 			)
 			(property
 				(name "Sheetfile")
@@ -5492,7 +5549,7 @@
 				(names "/")
 				(tstamps "/")
 			)
-			(tstamps "1bf665ac-e596-412b-87fe-1dd0513e69cb")
+			(tstamps "1bf665ac-e596-412b-87fe-1dd0513e69cc" "1bf665ac-e596-412b-87fe-1dd0513e69cb")
 			(units
 				(unit
 					(name "A")
@@ -5528,7 +5585,7 @@
 			)
 			(property
 				(name "Sheetname")
-				(value "ESC-Reconstructed")
+				(value "Root")
 			)
 			(property
 				(name "Sheetfile")
@@ -5582,7 +5639,7 @@
 			)
 			(property
 				(name "Sheetname")
-				(value "ESC-Reconstructed")
+				(value "Root")
 			)
 			(property
 				(name "Sheetfile")
@@ -5600,7 +5657,7 @@
 				(names "/")
 				(tstamps "/")
 			)
-			(tstamps "42bf754f-2e59-4744-9135-5f4e670865be")
+			(tstamps "42bf754f-2e59-4744-9135-5f4e670865bf" "42bf754f-2e59-4744-9135-5f4e670865be")
 			(units
 				(unit
 					(name "A")
@@ -5636,7 +5693,7 @@
 			)
 			(property
 				(name "Sheetname")
-				(value "ESC-Reconstructed")
+				(value "Root")
 			)
 			(property
 				(name "Sheetfile")
@@ -5654,7 +5711,7 @@
 				(names "/")
 				(tstamps "/")
 			)
-			(tstamps "1eae3215-4eb6-475c-af00-df1aaa18f202")
+			(tstamps "1eae3215-4eb6-475c-af00-df1aaa18f203" "1eae3215-4eb6-475c-af00-df1aaa18f202")
 			(units
 				(unit
 					(name "A")
@@ -5690,7 +5747,7 @@
 			)
 			(property
 				(name "Sheetname")
-				(value "ESC-Reconstructed")
+				(value "Root")
 			)
 			(property
 				(name "Sheetfile")
@@ -5708,7 +5765,7 @@
 				(names "/")
 				(tstamps "/")
 			)
-			(tstamps "0dddc4ff-ed59-4ac4-a898-084ff2d2ef66")
+			(tstamps "0dddc4ff-ed59-4ac4-a898-084ff2d2ef67" "0dddc4ff-ed59-4ac4-a898-084ff2d2ef66")
 			(units
 				(unit
 					(name "A")
@@ -5744,7 +5801,7 @@
 			)
 			(property
 				(name "Sheetname")
-				(value "ESC-Reconstructed")
+				(value "Root")
 			)
 			(property
 				(name "Sheetfile")
@@ -5762,7 +5819,7 @@
 				(names "/")
 				(tstamps "/")
 			)
-			(tstamps "7fbcd5fc-a214-4f6d-8424-678ff332b354")
+			(tstamps "7fbcd5fc-a214-4f6d-8424-678ff332b355" "7fbcd5fc-a214-4f6d-8424-678ff332b354")
 			(units
 				(unit
 					(name "A")
@@ -5798,7 +5855,7 @@
 			)
 			(property
 				(name "Sheetname")
-				(value "ESC-Reconstructed")
+				(value "Root")
 			)
 			(property
 				(name "Sheetfile")
@@ -5816,7 +5873,7 @@
 				(names "/")
 				(tstamps "/")
 			)
-			(tstamps "5c5b6998-c2e6-4fa9-8d10-bf6adfb4e956")
+			(tstamps "5c5b6998-c2e6-4fa9-8d10-bf6adfb4e957" "5c5b6998-c2e6-4fa9-8d10-bf6adfb4e956")
 			(units
 				(unit
 					(name "A")
@@ -5852,7 +5909,7 @@
 			)
 			(property
 				(name "Sheetname")
-				(value "ESC-Reconstructed")
+				(value "Root")
 			)
 			(property
 				(name "Sheetfile")
@@ -5906,7 +5963,7 @@
 			)
 			(property
 				(name "Sheetname")
-				(value "ESC-Reconstructed")
+				(value "Root")
 			)
 			(property
 				(name "Sheetfile")
@@ -5924,7 +5981,7 @@
 				(names "/")
 				(tstamps "/")
 			)
-			(tstamps "54a94c67-31f2-42eb-871d-b49ad5adc854")
+			(tstamps "54a94c67-31f2-42eb-871d-b49ad5adc855" "54a94c67-31f2-42eb-871d-b49ad5adc854")
 			(units
 				(unit
 					(name "A")
@@ -5960,7 +6017,7 @@
 			)
 			(property
 				(name "Sheetname")
-				(value "ESC-Reconstructed")
+				(value "Root")
 			)
 			(property
 				(name "Sheetfile")
@@ -6014,7 +6071,7 @@
 			)
 			(property
 				(name "Sheetname")
-				(value "ESC-Reconstructed")
+				(value "Root")
 			)
 			(property
 				(name "Sheetfile")
@@ -6068,7 +6125,7 @@
 			)
 			(property
 				(name "Sheetname")
-				(value "ESC-Reconstructed")
+				(value "Root")
 			)
 			(property
 				(name "Sheetfile")
@@ -6086,7 +6143,7 @@
 				(names "/")
 				(tstamps "/")
 			)
-			(tstamps "3d1aa507-eb65-43f2-a514-3e6c10c13a23")
+			(tstamps "3d1aa507-eb65-43f2-a514-3e6c10c13a24" "3d1aa507-eb65-43f2-a514-3e6c10c13a23")
 			(units
 				(unit
 					(name "A")
@@ -6122,7 +6179,7 @@
 			)
 			(property
 				(name "Sheetname")
-				(value "ESC-Reconstructed")
+				(value "Root")
 			)
 			(property
 				(name "Sheetfile")
@@ -6140,7 +6197,7 @@
 				(names "/")
 				(tstamps "/")
 			)
-			(tstamps "4dcfd16a-6836-45cb-b1c9-0379c09f73f1")
+			(tstamps "4dcfd16a-6836-45cb-b1c9-0379c09f73f2" "4dcfd16a-6836-45cb-b1c9-0379c09f73f1")
 			(units
 				(unit
 					(name "A")
@@ -6176,7 +6233,7 @@
 			)
 			(property
 				(name "Sheetname")
-				(value "ESC-Reconstructed")
+				(value "Root")
 			)
 			(property
 				(name "Sheetfile")
@@ -6194,7 +6251,7 @@
 				(names "/")
 				(tstamps "/")
 			)
-			(tstamps "49ff55fa-4a21-4f3f-8066-dcafa131d2ec")
+			(tstamps "49ff55fa-4a21-4f3f-8066-dcafa131d2ed" "49ff55fa-4a21-4f3f-8066-dcafa131d2ec")
 			(units
 				(unit
 					(name "A")
@@ -6230,7 +6287,7 @@
 			)
 			(property
 				(name "Sheetname")
-				(value "ESC-Reconstructed")
+				(value "Root")
 			)
 			(property
 				(name "Sheetfile")
@@ -6284,7 +6341,7 @@
 			)
 			(property
 				(name "Sheetname")
-				(value "ESC-Reconstructed")
+				(value "Root")
 			)
 			(property
 				(name "Sheetfile")
@@ -6302,7 +6359,7 @@
 				(names "/")
 				(tstamps "/")
 			)
-			(tstamps "53f2b1c0-09c4-40bd-88b0-c673d4cc6891")
+			(tstamps "53f2b1c0-09c4-40bd-88b0-c673d4cc6892" "53f2b1c0-09c4-40bd-88b0-c673d4cc6891")
 			(units
 				(unit
 					(name "A")
@@ -6338,7 +6395,7 @@
 			)
 			(property
 				(name "Sheetname")
-				(value "ESC-Reconstructed")
+				(value "Root")
 			)
 			(property
 				(name "Sheetfile")
@@ -6356,7 +6413,7 @@
 				(names "/")
 				(tstamps "/")
 			)
-			(tstamps "6f4158cf-a4fe-473f-9387-959ca3e494f5")
+			(tstamps "6f4158cf-a4fe-473f-9387-959ca3e494f6" "6f4158cf-a4fe-473f-9387-959ca3e494f5")
 			(units
 				(unit
 					(name "A")
@@ -6392,7 +6449,7 @@
 			)
 			(property
 				(name "Sheetname")
-				(value "ESC-Reconstructed")
+				(value "Root")
 			)
 			(property
 				(name "Sheetfile")
@@ -6410,7 +6467,7 @@
 				(names "/")
 				(tstamps "/")
 			)
-			(tstamps "62cd35ac-26be-435e-bd25-72d368eaf2cc")
+			(tstamps "62cd35ac-26be-435e-bd25-72d368eaf2cd" "62cd35ac-26be-435e-bd25-72d368eaf2cc")
 			(units
 				(unit
 					(name "A")
@@ -6446,7 +6503,7 @@
 			)
 			(property
 				(name "Sheetname")
-				(value "ESC-Reconstructed")
+				(value "Root")
 			)
 			(property
 				(name "Sheetfile")
@@ -6500,7 +6557,7 @@
 			)
 			(property
 				(name "Sheetname")
-				(value "ESC-Reconstructed")
+				(value "Root")
 			)
 			(property
 				(name "Sheetfile")
@@ -6518,7 +6575,7 @@
 				(names "/")
 				(tstamps "/")
 			)
-			(tstamps "270c0201-2926-4327-b474-6a89aa13a885")
+			(tstamps "270c0201-2926-4327-b474-6a89aa13a886" "270c0201-2926-4327-b474-6a89aa13a885")
 			(units
 				(unit
 					(name "A")
@@ -6554,7 +6611,7 @@
 			)
 			(property
 				(name "Sheetname")
-				(value "ESC-Reconstructed")
+				(value "Root")
 			)
 			(property
 				(name "Sheetfile")
@@ -6572,7 +6629,7 @@
 				(names "/")
 				(tstamps "/")
 			)
-			(tstamps "82c3c548-e88f-4437-a090-5d0eba9f1674")
+			(tstamps "82c3c548-e88f-4437-a090-5d0eba9f1675" "82c3c548-e88f-4437-a090-5d0eba9f1674")
 			(units
 				(unit
 					(name "A")
@@ -6608,7 +6665,7 @@
 			)
 			(property
 				(name "Sheetname")
-				(value "ESC-Reconstructed")
+				(value "Root")
 			)
 			(property
 				(name "Sheetfile")
@@ -6626,7 +6683,7 @@
 				(names "/")
 				(tstamps "/")
 			)
-			(tstamps "09bf8b13-cdc0-4171-9779-aecce09b668c")
+			(tstamps "09bf8b13-cdc0-4171-9779-aecce09b668d" "09bf8b13-cdc0-4171-9779-aecce09b668c")
 			(units
 				(unit
 					(name "A")
@@ -6662,7 +6719,7 @@
 			)
 			(property
 				(name "Sheetname")
-				(value "ESC-Reconstructed")
+				(value "Root")
 			)
 			(property
 				(name "Sheetfile")
@@ -6680,7 +6737,7 @@
 				(names "/")
 				(tstamps "/")
 			)
-			(tstamps "8446ee77-fb3b-4153-b7a1-bca383bc172e")
+			(tstamps "8446ee77-fb3b-4153-b7a1-bca383bc172f" "8446ee77-fb3b-4153-b7a1-bca383bc172e")
 			(units
 				(unit
 					(name "A")
@@ -6716,7 +6773,7 @@
 			)
 			(property
 				(name "Sheetname")
-				(value "ESC-Reconstructed")
+				(value "Root")
 			)
 			(property
 				(name "Sheetfile")
@@ -6770,7 +6827,7 @@
 			)
 			(property
 				(name "Sheetname")
-				(value "ESC-Reconstructed")
+				(value "Root")
 			)
 			(property
 				(name "Sheetfile")
@@ -6788,7 +6845,7 @@
 				(names "/")
 				(tstamps "/")
 			)
-			(tstamps "1c02a66a-83c7-4ebe-9d9b-4143b3b9fa8d")
+			(tstamps "1c02a66a-83c7-4ebe-9d9b-4143b3b9fa8e" "1c02a66a-83c7-4ebe-9d9b-4143b3b9fa8d")
 			(units
 				(unit
 					(name "A")
@@ -6824,7 +6881,7 @@
 			)
 			(property
 				(name "Sheetname")
-				(value "ESC-Reconstructed")
+				(value "Root")
 			)
 			(property
 				(name "Sheetfile")
@@ -6878,7 +6935,7 @@
 			)
 			(property
 				(name "Sheetname")
-				(value "ESC-Reconstructed")
+				(value "Root")
 			)
 			(property
 				(name "Sheetfile")
@@ -6932,7 +6989,7 @@
 			)
 			(property
 				(name "Sheetname")
-				(value "ESC-Reconstructed")
+				(value "Root")
 			)
 			(property
 				(name "Sheetfile")
@@ -6986,7 +7043,7 @@
 			)
 			(property
 				(name "Sheetname")
-				(value "ESC-Reconstructed")
+				(value "Root")
 			)
 			(property
 				(name "Sheetfile")
@@ -7040,7 +7097,7 @@
 			)
 			(property
 				(name "Sheetname")
-				(value "ESC-Reconstructed")
+				(value "Root")
 			)
 			(property
 				(name "Sheetfile")
@@ -7058,7 +7115,7 @@
 				(names "/")
 				(tstamps "/")
 			)
-			(tstamps "3f8613dd-81e2-46a1-a764-4a9195530a05")
+			(tstamps "3f8613dd-81e2-46a1-a764-4a9195530a06" "3f8613dd-81e2-46a1-a764-4a9195530a05")
 			(units
 				(unit
 					(name "A")
@@ -7094,7 +7151,7 @@
 			)
 			(property
 				(name "Sheetname")
-				(value "ESC-Reconstructed")
+				(value "Root")
 			)
 			(property
 				(name "Sheetfile")
@@ -7112,7 +7169,7 @@
 				(names "/")
 				(tstamps "/")
 			)
-			(tstamps "6563f629-9071-4678-b0d6-1c52b3b35309")
+			(tstamps "6563f629-9071-4678-b0d6-1c52b3b3530a" "6563f629-9071-4678-b0d6-1c52b3b35309")
 			(units
 				(unit
 					(name "A")
@@ -7148,7 +7205,7 @@
 			)
 			(property
 				(name "Sheetname")
-				(value "ESC-Reconstructed")
+				(value "Root")
 			)
 			(property
 				(name "Sheetfile")
@@ -7202,7 +7259,7 @@
 			)
 			(property
 				(name "Sheetname")
-				(value "ESC-Reconstructed")
+				(value "Root")
 			)
 			(property
 				(name "Sheetfile")
@@ -7256,7 +7313,7 @@
 			)
 			(property
 				(name "Sheetname")
-				(value "ESC-Reconstructed")
+				(value "Root")
 			)
 			(property
 				(name "Sheetfile")
@@ -7280,7 +7337,7 @@
 				(names "/")
 				(tstamps "/")
 			)
-			(tstamps "1ce02127-7f2c-45a6-b577-9731a95980d5")
+			(tstamps "1ce02127-7f2c-45a6-b577-9731a95980d6" "1ce02127-7f2c-45a6-b577-9731a95980d5")
 			(units
 				(unit
 					(name "A")
@@ -7313,7 +7370,7 @@
 			)
 			(property
 				(name "Sheetname")
-				(value "ESC-Reconstructed")
+				(value "Root")
 			)
 			(property
 				(name "Sheetfile")
@@ -7337,7 +7394,7 @@
 				(names "/")
 				(tstamps "/")
 			)
-			(tstamps "7c63be54-7965-4b55-bdc1-0d6f66fe9933")
+			(tstamps "7c63be54-7965-4b55-bdc1-0d6f66fe9934" "7c63be54-7965-4b55-bdc1-0d6f66fe9933")
 			(units
 				(unit
 					(name "A")
@@ -7370,7 +7427,7 @@
 			)
 			(property
 				(name "Sheetname")
-				(value "ESC-Reconstructed")
+				(value "Root")
 			)
 			(property
 				(name "Sheetfile")
@@ -7427,7 +7484,7 @@
 			)
 			(property
 				(name "Sheetname")
-				(value "ESC-Reconstructed")
+				(value "Root")
 			)
 			(property
 				(name "Sheetfile")
@@ -7481,7 +7538,7 @@
 			)
 			(property
 				(name "Sheetname")
-				(value "ESC-Reconstructed")
+				(value "Root")
 			)
 			(property
 				(name "Sheetfile")
@@ -7505,7 +7562,7 @@
 				(names "/")
 				(tstamps "/")
 			)
-			(tstamps "575dec98-fc35-4c18-9f78-f7c48c631733")
+			(tstamps "575dec98-fc35-4c18-9f78-f7c48c631734" "575dec98-fc35-4c18-9f78-f7c48c631733")
 			(units
 				(unit
 					(name "A")
@@ -7534,11 +7591,11 @@
 			(libsource
 				(lib "dsPIC33CDVC256MP506")
 				(part "DSPIC33CDVC256MP506-E_M9")
-				(description "")
+				(description "Resistor")
 			)
 			(property
 				(name "Sheetname")
-				(value "ESC-Reconstructed")
+				(value "Root")
 			)
 			(property
 				(name "Sheetfile")
@@ -8313,7 +8370,7 @@
 		(libpart
 			(lib "dsPIC33CDVC256MP506")
 			(part "DSPIC33CDVC256MP506-E_M9")
-			(docs "DSPIC33CDVC256MP506-E/M9")
+			(description "Resistor")
 			(footprints
 				(fp "VGQFN64_M9_MCH")
 				(fp "VGQFN64_M9_MCH-M")
@@ -8321,16 +8378,17 @@
 			)
 			(fields
 				(field
-					(name "Reference") "U")
+					(name "Reference") "U9")
 				(field
-					(name "Value") "DSPIC33CDVC256MP506-E/M9")
+					(name "Value") "dsPIC33CDVC256MP506-E/M9")
 				(field
-					(name "Footprint") "VGQFN64_M9_MCH")
-				(field
-					(name "Datasheet") "DSPIC33CDVC256MP506-E/M9")
-				(field
-					(name "Description")
+					(name "Footprint")
 				)
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "Resistor")
 			)
 			(pins
 				(pin
@@ -8351,17 +8409,17 @@
 				(pin
 					(num "4")
 					(name "VBOOT")
-					(type "power_in")
+					(type "power_out")
 				)
 				(pin
 					(num "5")
 					(name "HVSS")
-					(type "power_out")
+					(type "power_in")
 				)
 				(pin
 					(num "6")
 					(name "VREG")
-					(type "power_in")
+					(type "power_out")
 				)
 				(pin
 					(num "7")
@@ -8371,12 +8429,12 @@
 				(pin
 					(num "8")
 					(name "CAP2")
-					(type "power_in")
+					(type "bidirectional")
 				)
 				(pin
 					(num "9")
 					(name "CAP1")
-					(type "power_in")
+					(type "bidirectional")
 				)
 				(pin
 					(num "10")
@@ -8431,7 +8489,7 @@
 				(pin
 					(num "20")
 					(name "AVSS")
-					(type "power_out")
+					(type "power_in")
 				)
 				(pin
 					(num "21")
@@ -8461,7 +8519,7 @@
 				(pin
 					(num "26")
 					(name "VSS")
-					(type "power_out")
+					(type "power_in")
 				)
 				(pin
 					(num "27")
@@ -8531,7 +8589,7 @@
 				(pin
 					(num "40")
 					(name "VSS")
-					(type "power_out")
+					(type "power_in")
 				)
 				(pin
 					(num "41")
@@ -8656,7 +8714,7 @@
 				(pin
 					(num "65")
 					(name "VSS")
-					(type "power_out")
+					(type "power_in")
 				)
 				(pin
 					(num "66")
@@ -8674,35 +8732,19 @@
 	(libraries
 		(library
 			(logical "Connector")
-			(uri "/usr/share/kicad/symbols/Connector.kicad_sym")
+			(uri "${KICAD10_SYMBOL_DIR}/Connector.kicad_sym")
 		)
 		(library
 			(logical "Connector_Generic")
-			(uri "/usr/share/kicad/symbols/Connector_Generic.kicad_sym")
+			(uri "${KICAD10_SYMBOL_DIR}/Connector_Generic.kicad_sym")
 		)
 		(library
 			(logical "Device")
-			(uri "/usr/share/kicad/symbols/Device.kicad_sym")
+			(uri "${KICAD10_SYMBOL_DIR}/Device.kicad_sym")
 		)
 		(library
 			(logical "Diode")
-			(uri "/usr/share/kicad/symbols/Diode.kicad_sym")
-		)
-		(library
-			(logical "PESD2CANFD27V-UX")
-			(uri "${KIPRJMOD}/Libraries/Symbols/PESD2CANFD27V-UX.kicad_sym")
-		)
-		(library
-			(logical "PMEG6020ELRX")
-			(uri "${KIPRJMOD}/Libraries/Symbols/PMEG6020ELRX.kicad_sym")
-		)
-		(library
-			(logical "SIJA72ADP-T1-GE3")
-			(uri "${KIPRJMOD}/Libraries/Symbols/SIJA72ADP-T1-GE3.kicad_sym")
-		)
-		(library
-			(logical "dsPIC33CDVC256MP506")
-			(uri "${KIPRJMOD}/Libraries/Symbols/2026-11-23_18-24-12.kicad_sym")
+			(uri "${KICAD10_SYMBOL_DIR}/Diode.kicad_sym")
 		)
 	)
 	(nets
@@ -8717,7 +8759,7 @@
 				(pintype "passive")
 			)
 			(node
-				(ref "R54")
+				(ref "R19")
 				(pin "2")
 				(pintype "passive")
 			)
@@ -8727,37 +8769,12 @@
 			(name "/+5V")
 			(class "Default")
 			(node
-				(ref "C121")
-				(pin "1")
-				(pintype "passive")
-			)
-			(node
 				(ref "C123")
 				(pin "1")
 				(pintype "passive")
 			)
 			(node
 				(ref "C124")
-				(pin "1")
-				(pintype "passive")
-			)
-			(node
-				(ref "C2")
-				(pin "1")
-				(pintype "passive")
-			)
-			(node
-				(ref "C69")
-				(pin "1")
-				(pintype "passive")
-			)
-			(node
-				(ref "C70")
-				(pin "1")
-				(pintype "passive")
-			)
-			(node
-				(ref "C71")
 				(pin "1")
 				(pintype "passive")
 			)
@@ -8779,19 +8796,8 @@
 			(name "/AD_PWM_IN1")
 			(class "Default")
 			(node
-				(ref "J2")
+				(ref "R11")
 				(pin "1")
-				(pinfunction "Pin_1_1")
-				(pintype "passive")
-			)
-			(node
-				(ref "R1")
-				(pin "1")
-				(pintype "passive")
-			)
-			(node
-				(ref "R1")
-				(pin "2")
 				(pintype "passive")
 			)
 			(node
@@ -8806,19 +8812,8 @@
 			(name "/AD_PWM_IN2")
 			(class "Default")
 			(node
-				(ref "J2")
-				(pin "4")
-				(pinfunction "Pin_4_4")
-				(pintype "passive")
-			)
-			(node
-				(ref "R11")
+				(ref "R12")
 				(pin "1")
-				(pintype "passive")
-			)
-			(node
-				(ref "R11")
-				(pin "2")
 				(pintype "passive")
 			)
 			(node
@@ -8866,6 +8861,16 @@
 			(name "/CANH")
 			(class "Default")
 			(node
+				(ref "C121")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "C69")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
 				(ref "D22")
 				(pin "1")
 				(pinfunction "K1_1")
@@ -8878,17 +8883,12 @@
 				(pintype "passive")
 			)
 			(node
-				(ref "R103")
+				(ref "R100")
 				(pin "2")
 				(pintype "passive")
 			)
 			(node
-				(ref "R99")
-				(pin "1")
-				(pintype "passive")
-			)
-			(node
-				(ref "R99")
+				(ref "R103")
 				(pin "2")
 				(pintype "passive")
 			)
@@ -8904,6 +8904,16 @@
 			(name "/CANL")
 			(class "Default")
 			(node
+				(ref "C121")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "C71")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
 				(ref "D22")
 				(pin "2")
 				(pinfunction "K2_2")
@@ -8916,18 +8926,13 @@
 				(pintype "passive")
 			)
 			(node
-				(ref "R100")
-				(pin "1")
-				(pintype "passive")
-			)
-			(node
-				(ref "R100")
-				(pin "2")
-				(pintype "passive")
-			)
-			(node
 				(ref "R103")
 				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "R99")
+				(pin "2")
 				(pintype "passive")
 			)
 			(node
@@ -8942,6 +8947,11 @@
 			(name "/CAN_RXD")
 			(class "Default")
 			(node
+				(ref "C2")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
 				(ref "U9")
 				(pin "43")
 				(pinfunction "CAN_RXD_43")
@@ -8950,6 +8960,26 @@
 		)
 		(net
 			(code "11")
+			(name "/CAN_TERM")
+			(class "Default")
+			(node
+				(ref "C70")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "R100")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "R99")
+				(pin "1")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "12")
 			(name "/CAP1")
 			(class "Default")
 			(node
@@ -8961,11 +8991,11 @@
 				(ref "U9")
 				(pin "9")
 				(pinfunction "CAP1_9")
-				(pintype "power_in")
+				(pintype "bidirectional")
 			)
 		)
 		(net
-			(code "12")
+			(code "13")
 			(name "/CAP2")
 			(class "Default")
 			(node
@@ -8977,12 +9007,1568 @@
 				(ref "U9")
 				(pin "8")
 				(pinfunction "CAP2_8")
+				(pintype "bidirectional")
+			)
+		)
+		(net
+			(code "14")
+			(name "/HSA")
+			(class "Default")
+			(node
+				(ref "R161")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "U9")
+				(pin "57")
+				(pinfunction "HSA_57")
+				(pintype "output")
+			)
+		)
+		(net
+			(code "15")
+			(name "/HSB")
+			(class "Default")
+			(node
+				(ref "R160")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "U9")
+				(pin "60")
+				(pinfunction "HSB_60")
+				(pintype "output")
+			)
+		)
+		(net
+			(code "16")
+			(name "/HSC")
+			(class "Default")
+			(node
+				(ref "R171")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "U9")
+				(pin "63")
+				(pinfunction "HSC_63")
+				(pintype "output")
+			)
+		)
+		(net
+			(code "17")
+			(name "/HS_GATE_A")
+			(class "Default")
+			(node
+				(ref "C106")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "Q1")
+				(pin "4")
+				(pinfunction "G_4")
+				(pintype "passive")
+			)
+			(node
+				(ref "R154")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "R161")
+				(pin "2")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "18")
+			(name "/HS_GATE_B")
+			(class "Default")
+			(node
+				(ref "C105")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "Q3")
+				(pin "4")
+				(pinfunction "G_4")
+				(pintype "passive")
+			)
+			(node
+				(ref "R156")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "R160")
+				(pin "2")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "19")
+			(name "/HS_GATE_C")
+			(class "Default")
+			(node
+				(ref "C107")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "Q5")
+				(pin "4")
+				(pinfunction "G_4")
+				(pintype "passive")
+			)
+			(node
+				(ref "R153")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "R171")
+				(pin "2")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "20")
+			(name "/HVDD")
+			(class "Default")
+			(node
+				(ref "C50")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "R9")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "U9")
+				(pin "7")
+				(pinfunction "HVDD_7")
 				(pintype "power_in")
 			)
 		)
 		(net
-			(code "13")
-			(name "/GND")
+			(code "21")
+			(name "/HVSS")
+			(class "Default")
+			(node
+				(ref "U9")
+				(pin "5")
+				(pinfunction "HVSS_5")
+				(pintype "power_in")
+			)
+			(node
+				(ref "U9")
+				(pin "66")
+				(pinfunction "HVSS_66")
+				(pintype "power_out")
+			)
+		)
+		(net
+			(code "22")
+			(name "/IA")
+			(class "Default")
+			(node
+				(ref "R69")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "U9")
+				(pin "33")
+				(pinfunction "OA2OUT/AN1/AN7/ANA0/CMP1D/CMP2D/CMP3D/RP34/SCL3/INT0/RB2_33")
+				(pintype "bidirectional")
+			)
+		)
+		(net
+			(code "23")
+			(name "/IB")
+			(class "Default")
+			(node
+				(ref "R85")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "U9")
+				(pin "18")
+				(pinfunction "OA3OUT/AN4/CMP3B/IBIAS3/RA4_18")
+				(pintype "bidirectional")
+			)
+		)
+		(net
+			(code "24")
+			(name "/IBUS")
+			(class "Default")
+			(node
+				(ref "R52")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "U9")
+				(pin "14")
+				(pinfunction "OA1OUT/AN0/CMP1A/IBIAS0/RA0_14")
+				(pintype "bidirectional")
+			)
+		)
+		(net
+			(code "25")
+			(name "/IBUS_FILT")
+			(class "Default")
+			(node
+				(ref "C1")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "U9")
+				(pin "17")
+				(pinfunction "DACOUT1/AN3/CMP1C/RA3_17")
+				(pintype "bidirectional")
+			)
+		)
+		(net
+			(code "26")
+			(name "/LED")
+			(class "Default")
+			(node
+				(ref "LD1")
+				(pin "2")
+				(pinfunction "A_2")
+				(pintype "passive")
+			)
+			(node
+				(ref "R187")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "TP17")
+				(pin "1")
+				(pinfunction "1_1")
+				(pintype "passive")
+			)
+			(node
+				(ref "U9")
+				(pin "29")
+				(pinfunction "OSCO/CLKO/AN6/RP33/PMA1/PMALH/PSA1/RB1_29")
+				(pintype "bidirectional")
+			)
+		)
+		(net
+			(code "27")
+			(name "/LSA")
+			(class "Default")
+			(node
+				(ref "R168")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "U9")
+				(pin "1")
+				(pinfunction "LSA_1")
+				(pintype "output")
+			)
+		)
+		(net
+			(code "28")
+			(name "/LSB")
+			(class "Default")
+			(node
+				(ref "R167")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "U9")
+				(pin "2")
+				(pinfunction "LSB_2")
+				(pintype "output")
+			)
+		)
+		(net
+			(code "29")
+			(name "/LSC")
+			(class "Default")
+			(node
+				(ref "R173")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "U9")
+				(pin "3")
+				(pinfunction "LSC_3")
+				(pintype "output")
+			)
+		)
+		(net
+			(code "30")
+			(name "/LS_GATE_A")
+			(class "Default")
+			(node
+				(ref "C110")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "Q2")
+				(pin "4")
+				(pinfunction "G_4")
+				(pintype "passive")
+			)
+			(node
+				(ref "R158")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "R168")
+				(pin "2")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "31")
+			(name "/LS_GATE_B")
+			(class "Default")
+			(node
+				(ref "C108")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "Q4")
+				(pin "4")
+				(pinfunction "G_4")
+				(pintype "passive")
+			)
+			(node
+				(ref "R157")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "R167")
+				(pin "2")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "32")
+			(name "/LS_GATE_C")
+			(class "Default")
+			(node
+				(ref "C109")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "Q6")
+				(pin "4")
+				(pinfunction "G_4")
+				(pintype "passive")
+			)
+			(node
+				(ref "R159")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "R173")
+				(pin "2")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "33")
+			(name "/MCLR")
+			(class "Default")
+			(node
+				(ref "J6")
+				(pin "1")
+				(pinfunction "Pin_1_1")
+				(pintype "passive")
+			)
+			(node
+				(ref "R183")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "U9")
+				(pin "12")
+				(pinfunction "*MCLR_12")
+				(pintype "input")
+			)
+		)
+		(net
+			(code "34")
+			(name "/MCLR_RC")
+			(class "Default")
+			(node
+				(ref "C118")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "R181")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "R183")
+				(pin "2")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "35")
+			(name "/Net-(R58-Pad2)")
+			(class "Default")
+			(node
+				(ref "C46")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "R58")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "R59")
+				(pin "1")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "36")
+			(name "/Net-(R74-Pad2)")
+			(class "Default")
+			(node
+				(ref "C55")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "R74")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "R75")
+				(pin "1")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "37")
+			(name "/OA1IN+")
+			(class "Default")
+			(node
+				(ref "R59")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "R60")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "U9")
+				(pin "16")
+				(pinfunction "OA1IN+/AN9/PMA6/RA2_16")
+				(pintype "bidirectional")
+			)
+		)
+		(net
+			(code "38")
+			(name "/OA1IN-")
+			(class "Default")
+			(node
+				(ref "R2")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "R22")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "R52")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "U9")
+				(pin "15")
+				(pinfunction "OA1IN-/ANA1/RA1_15")
+				(pintype "bidirectional")
+			)
+		)
+		(net
+			(code "39")
+			(name "/OA2IN+")
+			(class "Default")
+			(node
+				(ref "R75")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "R76")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "U9")
+				(pin "35")
+				(pinfunction "PGC2/OA2IN+/RP36/RB4_35")
+				(pintype "bidirectional")
+			)
+		)
+		(net
+			(code "40")
+			(name "/OA2IN-")
+			(class "Default")
+			(node
+				(ref "R68")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "R69")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "R91")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "Rsh2")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "U9")
+				(pin "34")
+				(pinfunction "PGD2/OA2IN-/AN8/RP35/RB3_34")
+				(pintype "bidirectional")
+			)
+		)
+		(net
+			(code "41")
+			(name "/OA3IN+")
+			(class "Default")
+			(node
+				(ref "C65")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "R92")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "R93")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "U9")
+				(pin "23")
+				(pinfunction "OA3IN+/AN14/CMP2B/ISRC1/RP50/PMD13/PMA13/RC2_23")
+				(pintype "bidirectional")
+			)
+		)
+		(net
+			(code "42")
+			(name "/OA3IN-")
+			(class "Default")
+			(node
+				(ref "R84")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "R85")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "U9")
+				(pin "22")
+				(pinfunction "OA3IN-/AN13/CMP1B/ISRC0/RP49/PMA7/RC1_22")
+				(pintype "bidirectional")
+			)
+		)
+		(net
+			(code "43")
+			(name "/PGC")
+			(class "Default")
+			(node
+				(ref "J6")
+				(pin "5")
+				(pinfunction "Pin_5_5")
+				(pintype "passive")
+			)
+			(node
+				(ref "U9")
+				(pin "44")
+				(pinfunction "PGC3/RP38/SCL2/RB6_44")
+				(pintype "bidirectional")
+			)
+		)
+		(net
+			(code "44")
+			(name "/PGD")
+			(class "Default")
+			(node
+				(ref "J6")
+				(pin "4")
+				(pinfunction "Pin_4_4")
+				(pintype "passive")
+			)
+			(node
+				(ref "U9")
+				(pin "42")
+				(pinfunction "PGD3/RP37/SDA2/PMA14/PMCS1/PSCS/RB5_42")
+				(pintype "bidirectional")
+			)
+		)
+		(net
+			(code "45")
+			(name "/PHASE_A")
+			(class "Default")
+			(node
+				(ref "C106")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "C112")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "D9")
+				(pin "3")
+				(pintype "passive")
+			)
+			(node
+				(ref "Q1")
+				(pin "1")
+				(pinfunction "S_1_1")
+				(pintype "passive")
+			)
+			(node
+				(ref "Q1")
+				(pin "2")
+				(pinfunction "S_2_2")
+				(pintype "passive")
+			)
+			(node
+				(ref "Q1")
+				(pin "3")
+				(pinfunction "S_3_3")
+				(pintype "passive")
+			)
+			(node
+				(ref "Q2")
+				(pin "5")
+				(pinfunction "D_1_5")
+				(pintype "passive")
+			)
+			(node
+				(ref "Q2")
+				(pin "6")
+				(pinfunction "D_2_6")
+				(pintype "passive")
+			)
+			(node
+				(ref "Q2")
+				(pin "7")
+				(pinfunction "D_3_7")
+				(pintype "passive")
+			)
+			(node
+				(ref "Q2")
+				(pin "8")
+				(pinfunction "D_4_8")
+				(pintype "passive")
+			)
+			(node
+				(ref "R110")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "R154")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "U9")
+				(pin "56")
+				(pinfunction "PHA_56")
+				(pintype "bidirectional")
+			)
+		)
+		(net
+			(code "46")
+			(name "/PHASE_B")
+			(class "Default")
+			(node
+				(ref "C105")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "C113")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "D10")
+				(pin "3")
+				(pintype "passive")
+			)
+			(node
+				(ref "Q3")
+				(pin "1")
+				(pinfunction "S_1_1")
+				(pintype "passive")
+			)
+			(node
+				(ref "Q3")
+				(pin "2")
+				(pinfunction "S_2_2")
+				(pintype "passive")
+			)
+			(node
+				(ref "Q3")
+				(pin "3")
+				(pinfunction "S_3_3")
+				(pintype "passive")
+			)
+			(node
+				(ref "Q4")
+				(pin "5")
+				(pinfunction "D_1_5")
+				(pintype "passive")
+			)
+			(node
+				(ref "Q4")
+				(pin "6")
+				(pinfunction "D_2_6")
+				(pintype "passive")
+			)
+			(node
+				(ref "Q4")
+				(pin "7")
+				(pinfunction "D_3_7")
+				(pintype "passive")
+			)
+			(node
+				(ref "Q4")
+				(pin "8")
+				(pinfunction "D_4_8")
+				(pintype "passive")
+			)
+			(node
+				(ref "R112")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "R156")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "U9")
+				(pin "59")
+				(pinfunction "PHB_59")
+				(pintype "bidirectional")
+			)
+		)
+		(net
+			(code "47")
+			(name "/PHASE_C")
+			(class "Default")
+			(node
+				(ref "C107")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "C111")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "D11")
+				(pin "3")
+				(pintype "passive")
+			)
+			(node
+				(ref "Q5")
+				(pin "1")
+				(pinfunction "S_1_1")
+				(pintype "passive")
+			)
+			(node
+				(ref "Q5")
+				(pin "2")
+				(pinfunction "S_2_2")
+				(pintype "passive")
+			)
+			(node
+				(ref "Q5")
+				(pin "3")
+				(pinfunction "S_3_3")
+				(pintype "passive")
+			)
+			(node
+				(ref "Q6")
+				(pin "5")
+				(pinfunction "D_1_5")
+				(pintype "passive")
+			)
+			(node
+				(ref "Q6")
+				(pin "6")
+				(pinfunction "D_2_6")
+				(pintype "passive")
+			)
+			(node
+				(ref "Q6")
+				(pin "7")
+				(pinfunction "D_3_7")
+				(pintype "passive")
+			)
+			(node
+				(ref "Q6")
+				(pin "8")
+				(pinfunction "D_4_8")
+				(pintype "passive")
+			)
+			(node
+				(ref "R111")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "R153")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "U9")
+				(pin "62")
+				(pinfunction "PHC_62")
+				(pintype "bidirectional")
+			)
+		)
+		(net
+			(code "48")
+			(name "/RSVD1")
+			(class "Default")
+			(node
+				(ref "U9")
+				(pin "39")
+				(pinfunction "RP72/SDO2/PCI19/RD8_39")
+				(pintype "bidirectional")
+			)
+		)
+		(net
+			(code "49")
+			(name "/RSVD2")
+			(class "Default")
+			(node
+				(ref "U9")
+				(pin "38")
+				(pinfunction "RP73/PCI20/RD9_38")
+				(pintype "bidirectional")
+			)
+		)
+		(net
+			(code "50")
+			(name "/SHUNT_IA_N")
+			(class "Default")
+			(node
+				(ref "R67")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "Rsh1")
+				(pin "2")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "51")
+			(name "/SHUNT_IA_P")
+			(class "Default")
+			(node
+				(ref "R74")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "Rsh1")
+				(pin "1")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "52")
+			(name "/SHUNT_IBUS_N")
+			(class "Default")
+			(node
+				(ref "R21")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "Rsh3")
+				(pin "2")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "53")
+			(name "/SHUNT_IBUS_P")
+			(class "Default")
+			(node
+				(ref "R58")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "Rsh3")
+				(pin "1")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "54")
+			(name "/SHUNT_IB_N")
+			(class "Default")
+			(node
+				(ref "R83")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "Rsh2")
+				(pin "2")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "55")
+			(name "/TEMP")
+			(class "Default")
+			(node
+				(ref "U9")
+				(pin "24")
+				(pinfunction "AN17/ANN1/IBIAS1/RP54/PMD12/PMA12/RC6_24")
+				(pintype "bidirectional")
+			)
+		)
+		(net
+			(code "56")
+			(name "/UART_PWM")
+			(class "Default")
+			(node
+				(ref "R1")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "U9")
+				(pin "21")
+				(pinfunction "RP76/RD12_21")
+				(pintype "bidirectional")
+			)
+		)
+		(net
+			(code "57")
+			(name "/VA")
+			(class "Default")
+			(node
+				(ref "C75")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "R110")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "R114")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "R119")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "U9")
+				(pin "47")
+				(pinfunction "PGC1/AN11/RP41/SDA1/RB9_47")
+				(pintype "bidirectional")
+			)
+		)
+		(net
+			(code "58")
+			(name "/VB")
+			(class "Default")
+			(node
+				(ref "C76")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "R112")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "R118")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "R121")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "U9")
+				(pin "46")
+				(pinfunction "PGD1/AN10/RP40/SCL1/RB8_46")
+				(pintype "bidirectional")
+			)
+		)
+		(net
+			(code "59")
+			(name "/VBA")
+			(class "Default")
+			(node
+				(ref "C112")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "D15")
+				(pin "1")
+				(pinfunction "K_1")
+				(pintype "passive")
+			)
+			(node
+				(ref "U9")
+				(pin "58")
+				(pinfunction "VBA_58")
+				(pintype "power_in")
+			)
+		)
+		(net
+			(code "60")
+			(name "/VBB")
+			(class "Default")
+			(node
+				(ref "C113")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "D16")
+				(pin "1")
+				(pinfunction "K_1")
+				(pintype "passive")
+			)
+			(node
+				(ref "U9")
+				(pin "61")
+				(pinfunction "VBB_61")
+				(pintype "power_in")
+			)
+		)
+		(net
+			(code "61")
+			(name "/VBC")
+			(class "Default")
+			(node
+				(ref "C111")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "D17")
+				(pin "1")
+				(pinfunction "K_1")
+				(pintype "passive")
+			)
+			(node
+				(ref "U9")
+				(pin "64")
+				(pinfunction "VBC_64")
+				(pintype "power_in")
+			)
+		)
+		(net
+			(code "62")
+			(name "/VBOOT")
+			(class "Default")
+			(node
+				(ref "C48")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "D15")
+				(pin "2")
+				(pinfunction "A_2")
+				(pintype "passive")
+			)
+			(node
+				(ref "D16")
+				(pin "2")
+				(pinfunction "A_2")
+				(pintype "passive")
+			)
+			(node
+				(ref "D17")
+				(pin "2")
+				(pinfunction "A_2")
+				(pintype "passive")
+			)
+			(node
+				(ref "D24")
+				(pin "1")
+				(pinfunction "K_1")
+				(pintype "passive")
+			)
+			(node
+				(ref "U9")
+				(pin "4")
+				(pinfunction "VBOOT_4")
+				(pintype "power_out")
+			)
+		)
+		(net
+			(code "63")
+			(name "/VC")
+			(class "Default")
+			(node
+				(ref "C78")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "R111")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "R115")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "R120")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "U9")
+				(pin "45")
+				(pinfunction "AN2/CMP3A/RP39/SDA3/RB7_45")
+				(pintype "bidirectional")
+			)
+		)
+		(net
+			(code "64")
+			(name "/VDC")
+			(class "Default")
+			(node
+				(ref "C100")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "C102")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "C103")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "C15")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "C3")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "J1")
+				(pin "1")
+				(pinfunction "Pin_1_1")
+				(pintype "passive")
+			)
+			(node
+				(ref "Q1")
+				(pin "5")
+				(pinfunction "D_1_5")
+				(pintype "passive")
+			)
+			(node
+				(ref "Q1")
+				(pin "6")
+				(pinfunction "D_2_6")
+				(pintype "passive")
+			)
+			(node
+				(ref "Q1")
+				(pin "7")
+				(pinfunction "D_3_7")
+				(pintype "passive")
+			)
+			(node
+				(ref "Q1")
+				(pin "8")
+				(pinfunction "D_4_8")
+				(pintype "passive")
+			)
+			(node
+				(ref "Q3")
+				(pin "5")
+				(pinfunction "D_1_5")
+				(pintype "passive")
+			)
+			(node
+				(ref "Q3")
+				(pin "6")
+				(pinfunction "D_2_6")
+				(pintype "passive")
+			)
+			(node
+				(ref "Q3")
+				(pin "7")
+				(pinfunction "D_3_7")
+				(pintype "passive")
+			)
+			(node
+				(ref "Q3")
+				(pin "8")
+				(pinfunction "D_4_8")
+				(pintype "passive")
+			)
+			(node
+				(ref "Q5")
+				(pin "5")
+				(pinfunction "D_1_5")
+				(pintype "passive")
+			)
+			(node
+				(ref "Q5")
+				(pin "6")
+				(pinfunction "D_2_6")
+				(pintype "passive")
+			)
+			(node
+				(ref "Q5")
+				(pin "7")
+				(pinfunction "D_3_7")
+				(pintype "passive")
+			)
+			(node
+				(ref "Q5")
+				(pin "8")
+				(pinfunction "D_4_8")
+				(pintype "passive")
+			)
+			(node
+				(ref "R128")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "R9")
+				(pin "2")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "65")
+			(name "/VDD")
+			(class "Default")
+			(node
+				(ref "C39")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "C53")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "C54")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "C56")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "C57")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "C58")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "C60")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "C61")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "C62")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "C63")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "D10")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "D11")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "D12")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "D9")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "J2")
+				(pin "2")
+				(pinfunction "Pin_2_2")
+				(pintype "passive")
+			)
+			(node
+				(ref "J6")
+				(pin "2")
+				(pinfunction "Pin_2_2")
+				(pintype "passive")
+			)
+			(node
+				(ref "R181")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "R2")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "R54")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "R60")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "R76")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "R93")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "U9")
+				(pin "19")
+				(pinfunction "AVDD_19")
+				(pintype "power_in")
+			)
+			(node
+				(ref "U9")
+				(pin "25")
+				(pinfunction "VDD_25")
+				(pintype "power_in")
+			)
+			(node
+				(ref "U9")
+				(pin "41")
+				(pinfunction "VDD_41")
+				(pintype "power_in")
+			)
+			(node
+				(ref "U9")
+				(pin "52")
+				(pinfunction "VDD_52")
+				(pintype "power_in")
+			)
+		)
+		(net
+			(code "66")
+			(name "/VREG")
+			(class "Default")
+			(node
+				(ref "C49")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "R19")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "R54")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "U9")
+				(pin "6")
+				(pinfunction "VREG_6")
+				(pintype "power_out")
+			)
+		)
+		(net
+			(code "67")
+			(name "/V_BUS")
+			(class "Default")
+			(node
+				(ref "C85")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "D12")
+				(pin "3")
+				(pintype "passive")
+			)
+			(node
+				(ref "R128")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "R133")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "R137")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "U9")
+				(pin "13")
+				(pinfunction "AN12/ANN0/RP48/RC0_13")
+				(pintype "bidirectional")
+			)
+		)
+		(net
+			(code "68")
+			(name "/dsPIC_DEBUG_RX")
+			(class "Default")
+			(node
+				(ref "J3")
+				(pin "2")
+				(pinfunction "Pin_2_2")
+				(pintype "passive")
+			)
+			(node
+				(ref "U9")
+				(pin "32")
+				(pinfunction "AN16/ISRC2/RP55/PMD8/PMA8/RC7_32")
+				(pintype "bidirectional")
+			)
+		)
+		(net
+			(code "69")
+			(name "/dsPIC_DEBUG_TX")
+			(class "Default")
+			(node
+				(ref "J3")
+				(pin "1")
+				(pinfunction "Pin_1_1")
+				(pintype "passive")
+			)
+			(node
+				(ref "U9")
+				(pin "31")
+				(pinfunction "AN18/CMP3C/ISRC3/RP74/PMD9/PMA9/RD10_31")
+				(pintype "bidirectional")
+			)
+		)
+		(net
+			(code "70")
+			(name "GND")
 			(class "Default")
 			(node
 				(ref "C1")
@@ -9025,11 +10611,6 @@
 				(pintype "passive")
 			)
 			(node
-				(ref "C121")
-				(pin "2")
-				(pintype "passive")
-			)
-			(node
 				(ref "C123")
 				(pin "2")
 				(pintype "passive")
@@ -9065,11 +10646,6 @@
 				(pintype "passive")
 			)
 			(node
-				(ref "C46")
-				(pin "2")
-				(pintype "passive")
-			)
-			(node
 				(ref "C48")
 				(pin "2")
 				(pintype "passive")
@@ -9096,11 +10672,6 @@
 			)
 			(node
 				(ref "C54")
-				(pin "2")
-				(pintype "passive")
-			)
-			(node
-				(ref "C55")
 				(pin "2")
 				(pintype "passive")
 			)
@@ -9141,11 +10712,6 @@
 			)
 			(node
 				(ref "C63")
-				(pin "2")
-				(pintype "passive")
-			)
-			(node
-				(ref "C65")
 				(pin "2")
 				(pintype "passive")
 			)
@@ -9376,19 +10942,19 @@
 				(ref "U9")
 				(pin "20")
 				(pinfunction "AVSS_20")
-				(pintype "power_out")
+				(pintype "power_in")
 			)
 			(node
 				(ref "U9")
 				(pin "26")
 				(pinfunction "VSS_26")
-				(pintype "power_out")
+				(pintype "power_in")
 			)
 			(node
 				(ref "U9")
 				(pin "40")
 				(pinfunction "VSS_40")
-				(pintype "power_out")
+				(pintype "power_in")
 			)
 			(node
 				(ref "U9")
@@ -9400,1538 +10966,11 @@
 				(ref "U9")
 				(pin "65")
 				(pinfunction "VSS_65")
-				(pintype "power_out")
-			)
-		)
-		(net
-			(code "14")
-			(name "/HSA")
-			(class "Default")
-			(node
-				(ref "R161")
-				(pin "1")
-				(pintype "passive")
-			)
-			(node
-				(ref "U9")
-				(pin "57")
-				(pinfunction "HSA_57")
-				(pintype "output")
-			)
-		)
-		(net
-			(code "15")
-			(name "/HSB")
-			(class "Default")
-			(node
-				(ref "R160")
-				(pin "1")
-				(pintype "passive")
-			)
-			(node
-				(ref "U9")
-				(pin "60")
-				(pinfunction "HSB_60")
-				(pintype "output")
-			)
-		)
-		(net
-			(code "16")
-			(name "/HSC")
-			(class "Default")
-			(node
-				(ref "R171")
-				(pin "1")
-				(pintype "passive")
-			)
-			(node
-				(ref "U9")
-				(pin "63")
-				(pinfunction "HSC_63")
-				(pintype "output")
-			)
-		)
-		(net
-			(code "17")
-			(name "/HS_GATE_A")
-			(class "Default")
-			(node
-				(ref "C106")
-				(pin "1")
-				(pintype "passive")
-			)
-			(node
-				(ref "Q1")
-				(pin "4")
-				(pinfunction "G_4")
-				(pintype "passive")
-			)
-			(node
-				(ref "R154")
-				(pin "1")
-				(pintype "passive")
-			)
-			(node
-				(ref "R161")
-				(pin "2")
-				(pintype "passive")
-			)
-		)
-		(net
-			(code "18")
-			(name "/HS_GATE_B")
-			(class "Default")
-			(node
-				(ref "C105")
-				(pin "1")
-				(pintype "passive")
-			)
-			(node
-				(ref "Q3")
-				(pin "4")
-				(pinfunction "G_4")
-				(pintype "passive")
-			)
-			(node
-				(ref "R156")
-				(pin "1")
-				(pintype "passive")
-			)
-			(node
-				(ref "R160")
-				(pin "2")
-				(pintype "passive")
-			)
-		)
-		(net
-			(code "19")
-			(name "/HS_GATE_C")
-			(class "Default")
-			(node
-				(ref "C107")
-				(pin "1")
-				(pintype "passive")
-			)
-			(node
-				(ref "Q5")
-				(pin "4")
-				(pinfunction "G_4")
-				(pintype "passive")
-			)
-			(node
-				(ref "R153")
-				(pin "1")
-				(pintype "passive")
-			)
-			(node
-				(ref "R171")
-				(pin "2")
-				(pintype "passive")
-			)
-		)
-		(net
-			(code "20")
-			(name "/HVDD")
-			(class "Default")
-			(node
-				(ref "C50")
-				(pin "1")
-				(pintype "passive")
-			)
-			(node
-				(ref "R9")
-				(pin "1")
-				(pintype "passive")
-			)
-			(node
-				(ref "U9")
-				(pin "7")
-				(pinfunction "HVDD_7")
 				(pintype "power_in")
 			)
 		)
 		(net
-			(code "21")
-			(name "/HVSS")
-			(class "Default")
-			(node
-				(ref "U9")
-				(pin "5")
-				(pinfunction "HVSS_5")
-				(pintype "power_out")
-			)
-			(node
-				(ref "U9")
-				(pin "66")
-				(pinfunction "HVSS_66")
-				(pintype "power_out")
-			)
-		)
-		(net
-			(code "22")
-			(name "/IA")
-			(class "Default")
-			(node
-				(ref "C1")
-				(pin "1")
-				(pintype "passive")
-			)
-			(node
-				(ref "R69")
-				(pin "2")
-				(pintype "passive")
-			)
-			(node
-				(ref "U9")
-				(pin "33")
-				(pinfunction "OA2OUT/AN1/AN7/ANA0/CMP1D/CMP2D/CMP3D/RP34/SCL3/INT0/RB2_33")
-				(pintype "bidirectional")
-			)
-		)
-		(net
-			(code "23")
-			(name "/IB")
-			(class "Default")
-			(node
-				(ref "R85")
-				(pin "2")
-				(pintype "passive")
-			)
-			(node
-				(ref "U9")
-				(pin "18")
-				(pinfunction "OA3OUT/AN4/CMP3B/IBIAS3/RA4_18")
-				(pintype "bidirectional")
-			)
-		)
-		(net
-			(code "24")
-			(name "/IBUS")
-			(class "Default")
-			(node
-				(ref "R52")
-				(pin "2")
-				(pintype "passive")
-			)
-			(node
-				(ref "U9")
-				(pin "14")
-				(pinfunction "OA1OUT/AN0/CMP1A/IBIAS0/RA0_14")
-				(pintype "bidirectional")
-			)
-		)
-		(net
-			(code "25")
-			(name "/IBUS_FILT")
-			(class "Default")
-			(node
-				(ref "U9")
-				(pin "17")
-				(pinfunction "DACOUT1/AN3/CMP1C/RA3_17")
-				(pintype "bidirectional")
-			)
-		)
-		(net
-			(code "26")
-			(name "/LED")
-			(class "Default")
-			(node
-				(ref "LD1")
-				(pin "2")
-				(pinfunction "A_2")
-				(pintype "passive")
-			)
-			(node
-				(ref "R187")
-				(pin "2")
-				(pintype "passive")
-			)
-			(node
-				(ref "TP17")
-				(pin "1")
-				(pinfunction "1_1")
-				(pintype "passive")
-			)
-			(node
-				(ref "U9")
-				(pin "29")
-				(pinfunction "OSCO/CLKO/AN6/RP33/PMA1/PMALH/PSA1/RB1_29")
-				(pintype "bidirectional")
-			)
-		)
-		(net
-			(code "27")
-			(name "/LSA")
-			(class "Default")
-			(node
-				(ref "R168")
-				(pin "1")
-				(pintype "passive")
-			)
-			(node
-				(ref "U9")
-				(pin "1")
-				(pinfunction "LSA_1")
-				(pintype "output")
-			)
-		)
-		(net
-			(code "28")
-			(name "/LSB")
-			(class "Default")
-			(node
-				(ref "R167")
-				(pin "1")
-				(pintype "passive")
-			)
-			(node
-				(ref "U9")
-				(pin "2")
-				(pinfunction "LSB_2")
-				(pintype "output")
-			)
-		)
-		(net
-			(code "29")
-			(name "/LSC")
-			(class "Default")
-			(node
-				(ref "R173")
-				(pin "1")
-				(pintype "passive")
-			)
-			(node
-				(ref "U9")
-				(pin "3")
-				(pinfunction "LSC_3")
-				(pintype "output")
-			)
-		)
-		(net
-			(code "30")
-			(name "/LS_GATE_A")
-			(class "Default")
-			(node
-				(ref "C110")
-				(pin "1")
-				(pintype "passive")
-			)
-			(node
-				(ref "Q2")
-				(pin "4")
-				(pinfunction "G_4")
-				(pintype "passive")
-			)
-			(node
-				(ref "R158")
-				(pin "1")
-				(pintype "passive")
-			)
-			(node
-				(ref "R168")
-				(pin "2")
-				(pintype "passive")
-			)
-		)
-		(net
-			(code "31")
-			(name "/LS_GATE_B")
-			(class "Default")
-			(node
-				(ref "C108")
-				(pin "1")
-				(pintype "passive")
-			)
-			(node
-				(ref "Q4")
-				(pin "4")
-				(pinfunction "G_4")
-				(pintype "passive")
-			)
-			(node
-				(ref "R157")
-				(pin "1")
-				(pintype "passive")
-			)
-			(node
-				(ref "R167")
-				(pin "2")
-				(pintype "passive")
-			)
-		)
-		(net
-			(code "32")
-			(name "/LS_GATE_C")
-			(class "Default")
-			(node
-				(ref "C109")
-				(pin "1")
-				(pintype "passive")
-			)
-			(node
-				(ref "Q6")
-				(pin "4")
-				(pinfunction "G_4")
-				(pintype "passive")
-			)
-			(node
-				(ref "R159")
-				(pin "1")
-				(pintype "passive")
-			)
-			(node
-				(ref "R173")
-				(pin "2")
-				(pintype "passive")
-			)
-		)
-		(net
-			(code "33")
-			(name "/MCLR")
-			(class "Default")
-			(node
-				(ref "C118")
-				(pin "1")
-				(pintype "passive")
-			)
-			(node
-				(ref "J6")
-				(pin "1")
-				(pinfunction "Pin_1_1")
-				(pintype "passive")
-			)
-			(node
-				(ref "R181")
-				(pin "2")
-				(pintype "passive")
-			)
-			(node
-				(ref "R183")
-				(pin "1")
-				(pintype "passive")
-			)
-			(node
-				(ref "R183")
-				(pin "2")
-				(pintype "passive")
-			)
-			(node
-				(ref "U9")
-				(pin "12")
-				(pinfunction "*MCLR_12")
-				(pintype "input")
-			)
-		)
-		(net
-			(code "34")
-			(name "/OA1IN+")
-			(class "Default")
-			(node
-				(ref "R59")
-				(pin "2")
-				(pintype "passive")
-			)
-			(node
-				(ref "R60")
-				(pin "1")
-				(pintype "passive")
-			)
-			(node
-				(ref "U9")
-				(pin "16")
-				(pinfunction "OA1IN+/AN9/PMA6/RA2_16")
-				(pintype "bidirectional")
-			)
-		)
-		(net
-			(code "35")
-			(name "/OA1IN-")
-			(class "Default")
-			(node
-				(ref "R2")
-				(pin "1")
-				(pintype "passive")
-			)
-			(node
-				(ref "R22")
-				(pin "2")
-				(pintype "passive")
-			)
-			(node
-				(ref "R52")
-				(pin "1")
-				(pintype "passive")
-			)
-			(node
-				(ref "U9")
-				(pin "15")
-				(pinfunction "OA1IN-/ANA1/RA1_15")
-				(pintype "bidirectional")
-			)
-		)
-		(net
-			(code "36")
-			(name "/OA2IN+")
-			(class "Default")
-			(node
-				(ref "R75")
-				(pin "2")
-				(pintype "passive")
-			)
-			(node
-				(ref "R76")
-				(pin "1")
-				(pintype "passive")
-			)
-			(node
-				(ref "U9")
-				(pin "35")
-				(pinfunction "PGC2/OA2IN+/RP36/RB4_35")
-				(pintype "bidirectional")
-			)
-		)
-		(net
-			(code "37")
-			(name "/OA2IN-")
-			(class "Default")
-			(node
-				(ref "R68")
-				(pin "2")
-				(pintype "passive")
-			)
-			(node
-				(ref "R69")
-				(pin "1")
-				(pintype "passive")
-			)
-			(node
-				(ref "U9")
-				(pin "34")
-				(pinfunction "PGD2/OA2IN-/AN8/RP35/RB3_34")
-				(pintype "bidirectional")
-			)
-		)
-		(net
-			(code "38")
-			(name "/OA3IN+")
-			(class "Default")
-			(node
-				(ref "R92")
-				(pin "2")
-				(pintype "passive")
-			)
-			(node
-				(ref "R93")
-				(pin "1")
-				(pintype "passive")
-			)
-			(node
-				(ref "U9")
-				(pin "23")
-				(pinfunction "OA3IN+/AN14/CMP2B/ISRC1/RP50/PMD13/PMA13/RC2_23")
-				(pintype "bidirectional")
-			)
-		)
-		(net
-			(code "39")
-			(name "/OA3IN-")
-			(class "Default")
-			(node
-				(ref "R84")
-				(pin "2")
-				(pintype "passive")
-			)
-			(node
-				(ref "R85")
-				(pin "1")
-				(pintype "passive")
-			)
-			(node
-				(ref "U9")
-				(pin "22")
-				(pinfunction "OA3IN-/AN13/CMP1B/ISRC0/RP49/PMA7/RC1_22")
-				(pintype "bidirectional")
-			)
-		)
-		(net
-			(code "40")
-			(name "/PGC")
-			(class "Default")
-			(node
-				(ref "J6")
-				(pin "5")
-				(pinfunction "Pin_5_5")
-				(pintype "passive")
-			)
-			(node
-				(ref "U9")
-				(pin "44")
-				(pinfunction "PGC3/RP38/SCL2/RB6_44")
-				(pintype "bidirectional")
-			)
-		)
-		(net
-			(code "41")
-			(name "/PGD")
-			(class "Default")
-			(node
-				(ref "J6")
-				(pin "4")
-				(pinfunction "Pin_4_4")
-				(pintype "passive")
-			)
-			(node
-				(ref "U9")
-				(pin "42")
-				(pinfunction "PGD3/RP37/SDA2/PMA14/PMCS1/PSCS/RB5_42")
-				(pintype "bidirectional")
-			)
-		)
-		(net
-			(code "42")
-			(name "/PHASE_A")
-			(class "Default")
-			(node
-				(ref "C106")
-				(pin "2")
-				(pintype "passive")
-			)
-			(node
-				(ref "C111")
-				(pin "2")
-				(pintype "passive")
-			)
-			(node
-				(ref "D9")
-				(pin "3")
-				(pintype "passive")
-			)
-			(node
-				(ref "Q1")
-				(pin "1")
-				(pinfunction "S_1_1")
-				(pintype "passive")
-			)
-			(node
-				(ref "Q1")
-				(pin "2")
-				(pinfunction "S_2_2")
-				(pintype "passive")
-			)
-			(node
-				(ref "Q1")
-				(pin "3")
-				(pinfunction "S_3_3")
-				(pintype "passive")
-			)
-			(node
-				(ref "Q2")
-				(pin "5")
-				(pinfunction "D_1_5")
-				(pintype "passive")
-			)
-			(node
-				(ref "Q2")
-				(pin "6")
-				(pinfunction "D_2_6")
-				(pintype "passive")
-			)
-			(node
-				(ref "Q2")
-				(pin "7")
-				(pinfunction "D_3_7")
-				(pintype "passive")
-			)
-			(node
-				(ref "Q2")
-				(pin "8")
-				(pinfunction "D_4_8")
-				(pintype "passive")
-			)
-			(node
-				(ref "R110")
-				(pin "2")
-				(pintype "passive")
-			)
-			(node
-				(ref "R154")
-				(pin "2")
-				(pintype "passive")
-			)
-			(node
-				(ref "U9")
-				(pin "56")
-				(pinfunction "PHA_56")
-				(pintype "bidirectional")
-			)
-		)
-		(net
-			(code "43")
-			(name "/PHASE_B")
-			(class "Default")
-			(node
-				(ref "C100")
-				(pin "1")
-				(pintype "passive")
-			)
-			(node
-				(ref "C102")
-				(pin "1")
-				(pintype "passive")
-			)
-			(node
-				(ref "C105")
-				(pin "2")
-				(pintype "passive")
-			)
-			(node
-				(ref "C112")
-				(pin "2")
-				(pintype "passive")
-			)
-			(node
-				(ref "D10")
-				(pin "3")
-				(pintype "passive")
-			)
-			(node
-				(ref "Q3")
-				(pin "1")
-				(pinfunction "S_1_1")
-				(pintype "passive")
-			)
-			(node
-				(ref "Q3")
-				(pin "2")
-				(pinfunction "S_2_2")
-				(pintype "passive")
-			)
-			(node
-				(ref "Q3")
-				(pin "3")
-				(pinfunction "S_3_3")
-				(pintype "passive")
-			)
-			(node
-				(ref "Q4")
-				(pin "5")
-				(pinfunction "D_1_5")
-				(pintype "passive")
-			)
-			(node
-				(ref "Q4")
-				(pin "6")
-				(pinfunction "D_2_6")
-				(pintype "passive")
-			)
-			(node
-				(ref "Q4")
-				(pin "7")
-				(pinfunction "D_3_7")
-				(pintype "passive")
-			)
-			(node
-				(ref "Q4")
-				(pin "8")
-				(pinfunction "D_4_8")
-				(pintype "passive")
-			)
-			(node
-				(ref "R112")
-				(pin "2")
-				(pintype "passive")
-			)
-			(node
-				(ref "R156")
-				(pin "2")
-				(pintype "passive")
-			)
-			(node
-				(ref "U9")
-				(pin "59")
-				(pinfunction "PHB_59")
-				(pintype "bidirectional")
-			)
-		)
-		(net
-			(code "44")
-			(name "/PHASE_C")
-			(class "Default")
-			(node
-				(ref "C103")
-				(pin "1")
-				(pintype "passive")
-			)
-			(node
-				(ref "C107")
-				(pin "2")
-				(pintype "passive")
-			)
-			(node
-				(ref "C113")
-				(pin "2")
-				(pintype "passive")
-			)
-			(node
-				(ref "D11")
-				(pin "3")
-				(pintype "passive")
-			)
-			(node
-				(ref "Q5")
-				(pin "1")
-				(pinfunction "S_1_1")
-				(pintype "passive")
-			)
-			(node
-				(ref "Q5")
-				(pin "2")
-				(pinfunction "S_2_2")
-				(pintype "passive")
-			)
-			(node
-				(ref "Q5")
-				(pin "3")
-				(pinfunction "S_3_3")
-				(pintype "passive")
-			)
-			(node
-				(ref "Q6")
-				(pin "5")
-				(pinfunction "D_1_5")
-				(pintype "passive")
-			)
-			(node
-				(ref "Q6")
-				(pin "6")
-				(pinfunction "D_2_6")
-				(pintype "passive")
-			)
-			(node
-				(ref "Q6")
-				(pin "7")
-				(pinfunction "D_3_7")
-				(pintype "passive")
-			)
-			(node
-				(ref "Q6")
-				(pin "8")
-				(pinfunction "D_4_8")
-				(pintype "passive")
-			)
-			(node
-				(ref "R111")
-				(pin "2")
-				(pintype "passive")
-			)
-			(node
-				(ref "R153")
-				(pin "2")
-				(pintype "passive")
-			)
-			(node
-				(ref "U9")
-				(pin "62")
-				(pinfunction "PHC_62")
-				(pintype "bidirectional")
-			)
-		)
-		(net
-			(code "45")
-			(name "/RSVD1")
-			(class "Default")
-			(node
-				(ref "U9")
-				(pin "39")
-				(pinfunction "RP72/SDO2/PCI19/RD8_39")
-				(pintype "bidirectional")
-			)
-		)
-		(net
-			(code "46")
-			(name "/RSVD2")
-			(class "Default")
-			(node
-				(ref "U9")
-				(pin "38")
-				(pinfunction "RP73/PCI20/RD9_38")
-				(pintype "bidirectional")
-			)
-		)
-		(net
-			(code "47")
-			(name "/SHUNT_IA_N")
-			(class "Default")
-			(node
-				(ref "R67")
-				(pin "1")
-				(pintype "passive")
-			)
-			(node
-				(ref "Rsh1")
-				(pin "2")
-				(pintype "passive")
-			)
-		)
-		(net
-			(code "48")
-			(name "/SHUNT_IA_P")
-			(class "Default")
-			(node
-				(ref "R74")
-				(pin "1")
-				(pintype "passive")
-			)
-			(node
-				(ref "Rsh1")
-				(pin "1")
-				(pintype "passive")
-			)
-		)
-		(net
-			(code "49")
-			(name "/SHUNT_IBUS_N")
-			(class "Default")
-			(node
-				(ref "R21")
-				(pin "1")
-				(pintype "passive")
-			)
-			(node
-				(ref "Rsh3")
-				(pin "2")
-				(pintype "passive")
-			)
-		)
-		(net
-			(code "50")
-			(name "/SHUNT_IBUS_P")
-			(class "Default")
-			(node
-				(ref "R58")
-				(pin "1")
-				(pintype "passive")
-			)
-			(node
-				(ref "Rsh3")
-				(pin "1")
-				(pintype "passive")
-			)
-		)
-		(net
-			(code "51")
-			(name "/SHUNT_IB_N")
-			(class "Default")
-			(node
-				(ref "R83")
-				(pin "1")
-				(pintype "passive")
-			)
-			(node
-				(ref "Rsh2")
-				(pin "2")
-				(pintype "passive")
-			)
-		)
-		(net
-			(code "52")
-			(name "/SHUNT_IB_P")
-			(class "Default")
-			(node
-				(ref "R91")
-				(pin "1")
-				(pintype "passive")
-			)
-			(node
-				(ref "Rsh2")
-				(pin "1")
-				(pintype "passive")
-			)
-		)
-		(net
-			(code "53")
-			(name "/TEMP")
-			(class "Default")
-			(node
-				(ref "U9")
-				(pin "24")
-				(pinfunction "AN17/ANN1/IBIAS1/RP54/PMD12/PMA12/RC6_24")
-				(pintype "bidirectional")
-			)
-		)
-		(net
-			(code "54")
-			(name "/UART_PWM")
-			(class "Default")
-			(node
-				(ref "J2")
-				(pin "5")
-				(pinfunction "Pin_5_5")
-				(pintype "passive")
-			)
-			(node
-				(ref "R12")
-				(pin "1")
-				(pintype "passive")
-			)
-			(node
-				(ref "R12")
-				(pin "2")
-				(pintype "passive")
-			)
-			(node
-				(ref "U9")
-				(pin "21")
-				(pinfunction "RP76/RD12_21")
-				(pintype "bidirectional")
-			)
-		)
-		(net
-			(code "55")
-			(name "/VA")
-			(class "Default")
-			(node
-				(ref "C75")
-				(pin "1")
-				(pintype "passive")
-			)
-			(node
-				(ref "R110")
-				(pin "1")
-				(pintype "passive")
-			)
-			(node
-				(ref "R114")
-				(pin "2")
-				(pintype "passive")
-			)
-			(node
-				(ref "R119")
-				(pin "2")
-				(pintype "passive")
-			)
-			(node
-				(ref "U9")
-				(pin "47")
-				(pinfunction "PGC1/AN11/RP41/SDA1/RB9_47")
-				(pintype "bidirectional")
-			)
-		)
-		(net
-			(code "56")
-			(name "/VB")
-			(class "Default")
-			(node
-				(ref "C76")
-				(pin "1")
-				(pintype "passive")
-			)
-			(node
-				(ref "R112")
-				(pin "1")
-				(pintype "passive")
-			)
-			(node
-				(ref "R118")
-				(pin "2")
-				(pintype "passive")
-			)
-			(node
-				(ref "R121")
-				(pin "2")
-				(pintype "passive")
-			)
-			(node
-				(ref "U9")
-				(pin "46")
-				(pinfunction "PGD1/AN10/RP40/SCL1/RB8_46")
-				(pintype "bidirectional")
-			)
-		)
-		(net
-			(code "57")
-			(name "/VBA")
-			(class "Default")
-			(node
-				(ref "D15")
-				(pin "2")
-				(pinfunction "A_2")
-				(pintype "passive")
-			)
-			(node
-				(ref "U9")
-				(pin "58")
-				(pinfunction "VBA_58")
-				(pintype "power_in")
-			)
-		)
-		(net
-			(code "58")
-			(name "/VBB")
-			(class "Default")
-			(node
-				(ref "D16")
-				(pin "2")
-				(pinfunction "A_2")
-				(pintype "passive")
-			)
-			(node
-				(ref "U9")
-				(pin "61")
-				(pinfunction "VBB_61")
-				(pintype "power_in")
-			)
-		)
-		(net
-			(code "59")
-			(name "/VBC")
-			(class "Default")
-			(node
-				(ref "D17")
-				(pin "2")
-				(pinfunction "A_2")
-				(pintype "passive")
-			)
-			(node
-				(ref "U9")
-				(pin "64")
-				(pinfunction "VBC_64")
-				(pintype "power_in")
-			)
-		)
-		(net
-			(code "60")
-			(name "/VBOOT")
-			(class "Default")
-			(node
-				(ref "C111")
-				(pin "1")
-				(pintype "passive")
-			)
-			(node
-				(ref "C112")
-				(pin "1")
-				(pintype "passive")
-			)
-			(node
-				(ref "C113")
-				(pin "1")
-				(pintype "passive")
-			)
-			(node
-				(ref "C48")
-				(pin "1")
-				(pintype "passive")
-			)
-			(node
-				(ref "D15")
-				(pin "1")
-				(pinfunction "K_1")
-				(pintype "passive")
-			)
-			(node
-				(ref "D16")
-				(pin "1")
-				(pinfunction "K_1")
-				(pintype "passive")
-			)
-			(node
-				(ref "D17")
-				(pin "1")
-				(pinfunction "K_1")
-				(pintype "passive")
-			)
-			(node
-				(ref "D24")
-				(pin "1")
-				(pinfunction "K_1")
-				(pintype "passive")
-			)
-			(node
-				(ref "U9")
-				(pin "4")
-				(pinfunction "VBOOT_4")
-				(pintype "power_in")
-			)
-		)
-		(net
-			(code "61")
-			(name "/VC")
-			(class "Default")
-			(node
-				(ref "C78")
-				(pin "1")
-				(pintype "passive")
-			)
-			(node
-				(ref "R111")
-				(pin "1")
-				(pintype "passive")
-			)
-			(node
-				(ref "R115")
-				(pin "2")
-				(pintype "passive")
-			)
-			(node
-				(ref "R120")
-				(pin "2")
-				(pintype "passive")
-			)
-			(node
-				(ref "U9")
-				(pin "45")
-				(pinfunction "AN2/CMP3A/RP39/SDA3/RB7_45")
-				(pintype "bidirectional")
-			)
-		)
-		(net
-			(code "62")
-			(name "/VDC")
-			(class "Default")
-			(node
-				(ref "C15")
-				(pin "1")
-				(pintype "passive")
-			)
-			(node
-				(ref "C3")
-				(pin "1")
-				(pintype "passive")
-			)
-			(node
-				(ref "J1")
-				(pin "1")
-				(pinfunction "Pin_1_1")
-				(pintype "passive")
-			)
-			(node
-				(ref "Q1")
-				(pin "5")
-				(pinfunction "D_1_5")
-				(pintype "passive")
-			)
-			(node
-				(ref "Q1")
-				(pin "6")
-				(pinfunction "D_2_6")
-				(pintype "passive")
-			)
-			(node
-				(ref "Q1")
-				(pin "7")
-				(pinfunction "D_3_7")
-				(pintype "passive")
-			)
-			(node
-				(ref "Q1")
-				(pin "8")
-				(pinfunction "D_4_8")
-				(pintype "passive")
-			)
-			(node
-				(ref "Q3")
-				(pin "5")
-				(pinfunction "D_1_5")
-				(pintype "passive")
-			)
-			(node
-				(ref "Q3")
-				(pin "6")
-				(pinfunction "D_2_6")
-				(pintype "passive")
-			)
-			(node
-				(ref "Q3")
-				(pin "7")
-				(pinfunction "D_3_7")
-				(pintype "passive")
-			)
-			(node
-				(ref "Q3")
-				(pin "8")
-				(pinfunction "D_4_8")
-				(pintype "passive")
-			)
-			(node
-				(ref "Q5")
-				(pin "5")
-				(pinfunction "D_1_5")
-				(pintype "passive")
-			)
-			(node
-				(ref "Q5")
-				(pin "6")
-				(pinfunction "D_2_6")
-				(pintype "passive")
-			)
-			(node
-				(ref "Q5")
-				(pin "7")
-				(pinfunction "D_3_7")
-				(pintype "passive")
-			)
-			(node
-				(ref "Q5")
-				(pin "8")
-				(pinfunction "D_4_8")
-				(pintype "passive")
-			)
-			(node
-				(ref "R128")
-				(pin "2")
-				(pintype "passive")
-			)
-			(node
-				(ref "R9")
-				(pin "2")
-				(pintype "passive")
-			)
-		)
-		(net
-			(code "63")
-			(name "/VDD")
-			(class "Default")
-			(node
-				(ref "C39")
-				(pin "1")
-				(pintype "passive")
-			)
-			(node
-				(ref "C4")
-				(pin "1")
-				(pintype "passive")
-			)
-			(node
-				(ref "C5")
-				(pin "1")
-				(pintype "passive")
-			)
-			(node
-				(ref "C53")
-				(pin "1")
-				(pintype "passive")
-			)
-			(node
-				(ref "C54")
-				(pin "1")
-				(pintype "passive")
-			)
-			(node
-				(ref "C56")
-				(pin "1")
-				(pintype "passive")
-			)
-			(node
-				(ref "C57")
-				(pin "1")
-				(pintype "passive")
-			)
-			(node
-				(ref "C58")
-				(pin "1")
-				(pintype "passive")
-			)
-			(node
-				(ref "C6")
-				(pin "1")
-				(pintype "passive")
-			)
-			(node
-				(ref "C60")
-				(pin "1")
-				(pintype "passive")
-			)
-			(node
-				(ref "C61")
-				(pin "1")
-				(pintype "passive")
-			)
-			(node
-				(ref "C62")
-				(pin "1")
-				(pintype "passive")
-			)
-			(node
-				(ref "C63")
-				(pin "1")
-				(pintype "passive")
-			)
-			(node
-				(ref "D10")
-				(pin "2")
-				(pintype "passive")
-			)
-			(node
-				(ref "D11")
-				(pin "2")
-				(pintype "passive")
-			)
-			(node
-				(ref "D12")
-				(pin "2")
-				(pintype "passive")
-			)
-			(node
-				(ref "D9")
-				(pin "2")
-				(pintype "passive")
-			)
-			(node
-				(ref "J2")
-				(pin "2")
-				(pinfunction "Pin_2_2")
-				(pintype "passive")
-			)
-			(node
-				(ref "J6")
-				(pin "2")
-				(pinfunction "Pin_2_2")
-				(pintype "passive")
-			)
-			(node
-				(ref "R181")
-				(pin "1")
-				(pintype "passive")
-			)
-			(node
-				(ref "R2")
-				(pin "2")
-				(pintype "passive")
-			)
-			(node
-				(ref "R60")
-				(pin "2")
-				(pintype "passive")
-			)
-			(node
-				(ref "R76")
-				(pin "2")
-				(pintype "passive")
-			)
-			(node
-				(ref "R93")
-				(pin "2")
-				(pintype "passive")
-			)
-			(node
-				(ref "U9")
-				(pin "19")
-				(pinfunction "AVDD_19")
-				(pintype "power_in")
-			)
-			(node
-				(ref "U9")
-				(pin "25")
-				(pinfunction "VDD_25")
-				(pintype "power_in")
-			)
-			(node
-				(ref "U9")
-				(pin "41")
-				(pinfunction "VDD_41")
-				(pintype "power_in")
-			)
-			(node
-				(ref "U9")
-				(pin "52")
-				(pinfunction "VDD_52")
-				(pintype "power_in")
-			)
-		)
-		(net
-			(code "64")
-			(name "/VREG")
-			(class "Default")
-			(node
-				(ref "C49")
-				(pin "1")
-				(pintype "passive")
-			)
-			(node
-				(ref "R54")
-				(pin "1")
-				(pintype "passive")
-			)
-			(node
-				(ref "U9")
-				(pin "6")
-				(pinfunction "VREG_6")
-				(pintype "power_in")
-			)
-		)
-		(net
-			(code "65")
-			(name "/V_BUS")
-			(class "Default")
-			(node
-				(ref "C85")
-				(pin "1")
-				(pintype "passive")
-			)
-			(node
-				(ref "D12")
-				(pin "3")
-				(pintype "passive")
-			)
-			(node
-				(ref "R128")
-				(pin "1")
-				(pintype "passive")
-			)
-			(node
-				(ref "R133")
-				(pin "2")
-				(pintype "passive")
-			)
-			(node
-				(ref "R137")
-				(pin "2")
-				(pintype "passive")
-			)
-			(node
-				(ref "U9")
-				(pin "13")
-				(pinfunction "AN12/ANN0/RP48/RC0_13")
-				(pintype "bidirectional")
-			)
-		)
-		(net
-			(code "66")
-			(name "/dsPIC_DEBUG_RX")
-			(class "Default")
-			(node
-				(ref "J3")
-				(pin "2")
-				(pinfunction "Pin_2_2")
-				(pintype "passive")
-			)
-			(node
-				(ref "U9")
-				(pin "32")
-				(pinfunction "AN16/ISRC2/RP55/PMD8/PMA8/RC7_32")
-				(pintype "bidirectional")
-			)
-		)
-		(net
-			(code "67")
-			(name "/dsPIC_DEBUG_TX")
-			(class "Default")
-			(node
-				(ref "J3")
-				(pin "1")
-				(pinfunction "Pin_1_1")
-				(pintype "passive")
-			)
-			(node
-				(ref "U9")
-				(pin "31")
-				(pinfunction "AN18/CMP3C/ISRC3/RP74/PMD9/PMA9/RD10_31")
-				(pintype "bidirectional")
-			)
-		)
-		(net
-			(code "68")
+			(code "71")
 			(name "Net-(C46-Pad1)")
 			(class "Default")
 			(node
@@ -10951,7 +10990,7 @@
 			)
 		)
 		(net
-			(code "69")
+			(code "72")
 			(name "Net-(C55-Pad1)")
 			(class "Default")
 			(node
@@ -10971,7 +11010,7 @@
 			)
 		)
 		(net
-			(code "70")
+			(code "73")
 			(name "Net-(C65-Pad1)")
 			(class "Default")
 			(node
@@ -10991,37 +11030,70 @@
 			)
 		)
 		(net
-			(code "71")
-			(name "Net-(R58-Pad2)")
+			(code "74")
+			(name "Net-(J2-Pin_1)")
 			(class "Default")
 			(node
-				(ref "R58")
-				(pin "2")
+				(ref "C4")
+				(pin "1")
 				(pintype "passive")
 			)
 			(node
-				(ref "R59")
+				(ref "J2")
 				(pin "1")
+				(pinfunction "Pin_1_1")
+				(pintype "passive")
+			)
+			(node
+				(ref "R11")
+				(pin "2")
 				(pintype "passive")
 			)
 		)
 		(net
-			(code "72")
-			(name "Net-(R74-Pad2)")
+			(code "75")
+			(name "Net-(J2-Pin_4)")
 			(class "Default")
 			(node
-				(ref "R74")
-				(pin "2")
+				(ref "C5")
+				(pin "1")
 				(pintype "passive")
 			)
 			(node
-				(ref "R75")
-				(pin "1")
+				(ref "J2")
+				(pin "4")
+				(pinfunction "Pin_4_4")
+				(pintype "passive")
+			)
+			(node
+				(ref "R12")
+				(pin "2")
 				(pintype "passive")
 			)
 		)
 		(net
-			(code "73")
+			(code "76")
+			(name "Net-(J2-Pin_5)")
+			(class "Default")
+			(node
+				(ref "C6")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "J2")
+				(pin "5")
+				(pinfunction "Pin_5_5")
+				(pintype "passive")
+			)
+			(node
+				(ref "R1")
+				(pin "2")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "77")
 			(name "Net-(R91-Pad2)")
 			(class "Default")
 			(node
@@ -11036,7 +11108,7 @@
 			)
 		)
 		(net
-			(code "74")
+			(code "78")
 			(name "unconnected-(TP12-Pad1)")
 			(class "Default")
 			(node
@@ -11047,7 +11119,7 @@
 			)
 		)
 		(net
-			(code "75")
+			(code "79")
 			(name "unconnected-(TP13-Pad1)")
 			(class "Default")
 			(node
@@ -11058,7 +11130,7 @@
 			)
 		)
 		(net
-			(code "76")
+			(code "80")
 			(name "unconnected-(TP14-Pad1)")
 			(class "Default")
 			(node
@@ -11069,7 +11141,7 @@
 			)
 		)
 		(net
-			(code "77")
+			(code "81")
 			(name "unconnected-(TP19-Pad1)")
 			(class "Default")
 			(node
@@ -11080,7 +11152,7 @@
 			)
 		)
 		(net
-			(code "78")
+			(code "82")
 			(name "unconnected-(U9-N{slash}C-Pad10)")
 			(class "Default")
 			(node
@@ -11091,7 +11163,7 @@
 			)
 		)
 		(net
-			(code "79")
+			(code "83")
 			(name "unconnected-(U9-N{slash}C-Pad11)")
 			(class "Default")
 			(node
@@ -11102,7 +11174,7 @@
 			)
 		)
 		(net
-			(code "80")
+			(code "84")
 			(name "unconnected-(U9-N{slash}C-Pad53)")
 			(class "Default")
 			(node
@@ -11113,7 +11185,7 @@
 			)
 		)
 		(net
-			(code "81")
+			(code "85")
 			(name "unconnected-(U9-N{slash}C-Pad54)")
 			(class "Default")
 			(node
@@ -11124,7 +11196,7 @@
 			)
 		)
 		(net
-			(code "82")
+			(code "86")
 			(name "unconnected-(U9-N{slash}C-Pad67)")
 			(class "Default")
 			(node
@@ -11135,7 +11207,7 @@
 			)
 		)
 		(net
-			(code "83")
+			(code "87")
 			(name "unconnected-(U9-WAKE-Pad55)")
 			(class "Default")
 			(node

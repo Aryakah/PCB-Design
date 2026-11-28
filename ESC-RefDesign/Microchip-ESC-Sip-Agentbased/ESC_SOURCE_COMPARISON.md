@@ -35,3 +35,7 @@ Source authority: `Drone-ESC.pdf`, schematic pages 14–17.
 ## PCB comparison
 
 `Microchip-ESC-Sip-Agentbased.kicad_pcb` contains one legacy footprint, reference `U1`, and does not represent the reconstructed 132-reference target. `ESC_PCB_DRC_REVIEW.csv` records all seven board DRC violations plus the one schematic-parity extra-footprint warning. No automatic PCB population or routing was performed.
+
+## Independent 2026-11-28 source-first pass
+
+The previous sign-off was not relied upon. Pages 14–17 were rendered at 300 dpi and re-traced. High-confidence discrepancies corrected from the PDF were R181/R183/C118, C1/C46/C55/C65, C100/C102/C103, R54/R19, and the CAN filter/termination components C69/C71/C121/R99/R100/C70/C2. The generated source and KiCad pin databases contain 376 rows and the exact connected-pin comparison reports no differences. ERC remains secondary and reports 49 retained semantic/annotation findings.
