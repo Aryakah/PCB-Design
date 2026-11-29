@@ -1,0 +1,9 @@
+EESchema-DOCLIB  Version 2.0
+#
+$CMP PESD2CANFD27V-UX
+D PESD2CANFD27V-U - ESD protection for In-vehicle networks
+K
+F https://assets.nexperia.com/documents/data-sheet/PESD2CANFD27V-U.pdf
+$ENDCMP
+#
+#End Doc Library

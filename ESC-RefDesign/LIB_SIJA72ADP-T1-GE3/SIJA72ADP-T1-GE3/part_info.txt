@@ -1,0 +1,9 @@
+Manufacturer=Vishay
+PartNumber=SIJA72ADP-T1-GE3
+PartCategory=MOSFET (N-Channel)
+PackageCategory=Other
+PinCount=8
+Version=1.2
+Released=2021-07-16 12:38:13
+Downloaded=2026-11-24 13:16:56
+3D=N

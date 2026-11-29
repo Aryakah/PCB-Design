@@ -1,0 +1,13 @@
+(unit MM)
+
+(package "PESD2CANFD27V-UX"
+    (type UNDEF)
+    (uver 2)
+    (cuser "SamacSys")
+    (uuser "SamacSys")
+    (utime 2020-12-11-05:10:14)
+    (mountForm default
+        (footprintRef "SOT65P210X110-3N")
+        (spec "System")
+    )
+)

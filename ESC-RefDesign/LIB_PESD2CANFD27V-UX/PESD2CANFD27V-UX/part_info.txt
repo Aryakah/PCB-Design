@@ -1,0 +1,9 @@
+Manufacturer=Nexperia
+PartNumber=PESD2CANFD27V-UX
+PartCategory=Diode
+PackageCategory=SOT23 (3-Pin)
+PinCount=3
+Version=2.1
+Released=2020-12-11 05:10:14
+Downloaded=2026-11-24 13:14:17
+3D=Y

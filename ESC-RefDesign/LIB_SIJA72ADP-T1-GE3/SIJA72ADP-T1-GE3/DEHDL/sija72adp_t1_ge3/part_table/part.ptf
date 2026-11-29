@@ -1,0 +1,11 @@
+FILE_TYPE = MULTI_PHYS_TABLE;
+
+PART 'SIJA72ADP_T1_GE3'
+CLASS = DISCRETE
+{========================================================================================}
+:"MANUFACTURER_NAME", "MANUFACTURER_PART_NUMBER"= "PART_NUMBER", "JEDEC_TYPE", "PACK_TYPE", "MOUSER_PART_NUMBER", "MOUSER_PRICE/STOCK", "ARROW_PART_NUMBER", "ARROW_PRICE/STOCK", "DESCRIPTION", "DATASHEET", "HEIGHT";
+{========================================================================================}
+ "Vishay", "SIJA72ADP-T1-GE3" (!) = "", "SIJA72ADPT1GE3", "Other", "78-SIJA72ADP-T1-GE3", "https://www.mouser.co.uk/ProductDetail/Vishay-Semiconductors/SIJA72ADP-T1-GE3?qs=lc2O%252BfHJPVbkD9hVwXivpw%3D%3D", "SIJA72ADP-T1-GE3", "https://www.arrow.com/en/products/sija72adp-t1-ge3/vishay", "VISHAY - SIJA72ADP-T1-GE3 - Power MOSFET, N Channel, 40 V, 96 A, 0.00285 ohm, PowerPAK SO, Surface Mount", "https://componentsearchengine.com/Datasheets/2/SIJA72ADP-T1-GE3.pdf", "1.267 mm"
+END_PART
+
+END.
