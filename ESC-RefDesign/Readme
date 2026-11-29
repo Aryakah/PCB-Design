@@ -1,0 +1,49 @@
+# Microchip Drone ESC – KiCad Reconstruction
+
+## About the Project
+
+This project is an independent KiCad reconstruction of Microchip's **dsPIC33CDVC256MP506 Drone ESC reference design**.
+
+The aim is to recreate the original schematic in a format that can be opened, edited, and further developed in KiCad. The work is based on Microchip's published reference design and documentation.
+
+## Current Progress
+
+The four schematic sheets have been reconstructed. This includes integrating the required component symbols, custom libraries, and available footprints and 3D models.
+
+So far, the work has included:
+
+- Recreating the four original schematic sheets.
+- Integrating and organizing component symbols and libraries.
+- Reconstructing the integrated dsPIC33CDVC256MP506 SiP (U9).
+- Adding component footprints and available 3D models.
+- Reviewing and correcting electrical connections.
+- Running KiCad ERC checks and generating netlists.
+- Comparing the reconstructed schematic with the original Microchip design.
+
+## What Still Needs Work
+
+The main focus now is verifying the electrical connections. Each component pin and its corresponding net is being checked against the original reference design.
+
+Although ERC checks and visual comparisons are useful, they cannot guarantee that every connection has been reconstructed correctly. This verification is therefore being done separately, pin by pin.
+
+## Repository Contents
+
+The repository includes the KiCad project and schematic files, custom symbol and footprint libraries, available 3D models, reference documentation, and connectivity verification reports.
+
+## Tools Used
+
+- KiCad
+- Git
+- OpenCode for AI-assisted development and workflow automation
+
+## Original Reference
+
+The reconstruction is based on Microchip's original project:
+
+[Microchip dsPIC33CDVC256MP506 Drone ESC](https://github.com/microchip-pic-avr-solutions/dspic33cdvc256mp506-esc-drone)
+
+## Disclaimer
+
+This is an independent reconstruction and is not an official Microchip release. It is not affiliated with or endorsed by Microchip.
+
+The schematic is still under development and has not yet completed full electrical verification. It should be treated as a work in progress and must not be used for PCB manufacturing or hardware production without independent verification.
