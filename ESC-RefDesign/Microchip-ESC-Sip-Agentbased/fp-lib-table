@@ -2,4 +2,5 @@
 	(version 7)
 	(lib (name "dsPIC33CDVC256MP506-Footprint") (type "KiCad") (uri "${KIPRJMOD}/Libraries/Footprints/dsPIC33CDVC256MP506_footprints.pretty") (options "") (descr ""))
 	(lib (name "External_Components") (type "KiCad") (uri "${KIPRJMOD}/Libraries/Footprints/External_Components.pretty") (options "") (descr "Downloaded verified semiconductor footprints"))
+	(lib (name "Library") (type "KiCad") (uri "/home/molla/Desktop/Main/Kicad/PCB-Design/ESC-RefDesign/Libraries/Library.pretty") (options "") (descr ""))
 )
