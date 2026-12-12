@@ -91,11 +91,11 @@
           ""
         ],
         [
-          "clearance|56184200|53737802|2a4fb32d-acda-4df6-a373-a71d8bec641c|0d152d09-515f-4b3c-a9a4-ed3c215d9339",
+          "clearance|56184200|45762200|435b4cb3-a5d2-46b1-93d9-a7e57b3235f4|8f63d404-86ca-44b4-8f63-6278205aea36",
           ""
         ],
         [
-          "clearance|56294601|45872601|8f63d404-86ca-44b4-8f63-6278205aea36|435b4cb3-a5d2-46b1-93d9-a7e57b3235f4",
+          "clearance|56184200|53737802|2a4fb32d-acda-4df6-a373-a71d8bec641c|0d152d09-515f-4b3c-a9a4-ed3c215d9339",
           ""
         ]
       ],
@@ -116,7 +116,7 @@
         "duplicate_footprints": "warning",
         "extra_footprint": "warning",
         "footprint": "error",
-        "footprint_filters_mismatch": "ignore",
+        "footprint_filters_mismatch": "warning",
         "footprint_symbol_field_mismatch": "warning",
         "footprint_symbol_mismatch": "warning",
         "footprint_type_mismatch": "ignore",
@@ -160,7 +160,7 @@
         "track_segment_length": "error",
         "track_width": "error",
         "tracks_crossing": "error",
-        "tuning_profile_track_geometries": "ignore",
+        "tuning_profile_track_geometries": "warning",
         "unconnected_items": "error",
         "unresolved_variable": "error",
         "via_dangling": "warning",
@@ -584,7 +584,7 @@
     "last_paths": {
       "idf": "",
       "netlist": "",
-      "plot": "",
+      "plot": "/home/molla/Desktop/Gerb/",
       "specctra_dsn": "",
       "step": "",
       "vrml": ""
