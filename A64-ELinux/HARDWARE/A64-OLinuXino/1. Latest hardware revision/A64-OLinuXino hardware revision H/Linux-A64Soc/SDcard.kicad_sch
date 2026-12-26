@@ -17657,7 +17657,7 @@
 		(in_bom yes)
 		(on_board yes)
 		(in_pos_files yes)
-		(dnp no)
+		(dnp yes)
 		(uuid "3881523e-5087-4ce0-b4e0-5fea53558ec3")
 		(property "Reference" "R55"
 			(at 118.745 91.44 0)

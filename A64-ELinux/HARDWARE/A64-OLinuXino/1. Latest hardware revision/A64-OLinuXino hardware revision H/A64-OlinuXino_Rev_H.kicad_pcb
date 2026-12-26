@@ -140,7 +140,6 @@
 		)
 		(capping no)
 		(filling no)
-		(zone_defaults)
 		(aux_axis_origin 100 100)
 		(pcbplotparams
 			(layerselection 0x00000000_00000000_55555555_5755f5ff)
@@ -5417,7 +5416,7 @@
 		(property "Reference" "C124"
 			(at 0 2.2225 90)
 			(layer "F.SilkS")
-			(uuid "2d4d797d-a29b-48a0-9293-2b41758b0a70")
+			(uuid "6637cc99-84c5-456a-a277-bc94186c62b6")
 			(effects
 				(font
 					(size 0.635 0.635)
@@ -5428,7 +5427,7 @@
 		(property "Value" "10uF\\6.3V/20%"
 			(at 0.127 1.778 270)
 			(layer "F.Fab")
-			(uuid "3e239d70-95e7-4256-8181-a859cf3e32a7")
+			(uuid "84cce71a-e587-4c48-a372-7dd0afe72d70")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5440,7 +5439,7 @@
 			(at 0 0 270)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "534b8331-3454-498a-99bd-48f4ecd27d67")
+			(uuid "48f644ce-b26d-40c0-a407-7494b5d470e1")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5451,7 +5450,7 @@
 			(at 0 0 270)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "0c3d3c72-49c2-43e8-9203-c8098ce5f80a")
+			(uuid "37f48616-9b27-4eca-b50d-934bcfce94a7")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -93331,7 +93330,7 @@
 			)
 		)
 		(property "Value" "NA(5025)"
-			(at 0.254 -2.54 270)
+			(at 0.254 -2.54 90)
 			(layer "B.Fab")
 			(uuid "21b3afaf-8fc3-49db-94ca-5f75716b9e05")
 			(effects
@@ -93343,7 +93342,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 0 0 270)
+			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "ad351480-028c-4221-961b-8de077b9066d")
@@ -93354,7 +93353,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 0 0 270)
+			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "e176d666-058e-47d4-8063-8967683981cf")

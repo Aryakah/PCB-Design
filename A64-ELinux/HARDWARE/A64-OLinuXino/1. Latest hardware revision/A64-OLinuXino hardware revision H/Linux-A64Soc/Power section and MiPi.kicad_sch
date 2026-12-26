@@ -12427,196 +12427,6 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "A64-OlinuXino_Rev_H:FSMD035"
-			(pin_numbers
-				(hide yes)
-			)
-			(pin_names
-				(offset 1.016)
-				(hide yes)
-			)
-			(exclude_from_sim no)
-			(in_bom yes)
-			(on_board yes)
-			(in_pos_files yes)
-			(duplicate_pin_numbers_are_jumpers no)
-			(property "Reference" "FUSE"
-				(at -3.81 1.397 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify left bottom)
-				)
-			)
-			(property "Value" "FSMD035"
-				(at -3.81 -2.794 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify left bottom)
-				)
-			)
-			(property "Footprint" ""
-				(at 0.762 3.81 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 0.508 0.508)
-					)
-				)
-			)
-			(property "Datasheet" ""
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.524 1.524)
-					)
-				)
-			)
-			(property "Description" ""
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_locked" ""
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_fp_filters" "*1206* *R5025* *1/4W_FUSE* *RFUSE1/8*"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(symbol "FSMD035_1_0"
-				(polyline
-					(pts
-						(xy -3.81 0.762) (xy -3.81 -0.762)
-					)
-					(stroke
-						(width 0.254)
-						(type solid)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy -3.81 -0.762) (xy 3.81 -0.762)
-					)
-					(stroke
-						(width 0.254)
-						(type solid)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy -2.54 0) (xy 2.54 0)
-					)
-					(stroke
-						(width 0)
-						(type solid)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 3.81 0.762) (xy -3.81 0.762)
-					)
-					(stroke
-						(width 0.254)
-						(type solid)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 3.81 -0.762) (xy 3.81 0.762)
-					)
-					(stroke
-						(width 0.254)
-						(type solid)
-					)
-					(fill
-						(type none)
-					)
-				)
-			)
-			(symbol "FSMD035_1_1"
-				(pin passive line
-					(at -5.08 0 0)
-					(length 2.54)
-					(name "1"
-						(effects
-							(font
-								(size 1.016 1.016)
-							)
-						)
-					)
-					(number "1"
-						(effects
-							(font
-								(size 1.016 1.016)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 5.08 0 180)
-					(length 2.54)
-					(name "2"
-						(effects
-							(font
-								(size 1.016 1.016)
-							)
-						)
-					)
-					(number "2"
-						(effects
-							(font
-								(size 1.016 1.016)
-							)
-						)
-					)
-				)
-			)
-			(embedded_fonts no)
-		)
 		(symbol "A64-OlinuXino_Rev_H:GND"
 			(power global)
 			(pin_names
@@ -18073,12 +17883,6 @@
 		(uuid "9719f4a7-a435-4165-993a-a405c5b0b284")
 	)
 	(junction
-		(at 48.26 21.59)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "971a93aa-7964-4783-a098-729b1e2a379f")
-	)
-	(junction
 		(at 358.14 66.04)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -18623,12 +18427,6 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "ec904986-9e5d-4f8e-bcc6-6ad9b32400ca")
-	)
-	(junction
-		(at 33.02 21.59)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "ed5bfb43-d04b-43ba-acd5-dbb28d1da0bb")
 	)
 	(junction
 		(at 358.14 129.54)
@@ -21531,16 +21329,6 @@
 	)
 	(wire
 		(pts
-			(xy 48.26 21.59) (xy 50.8 21.59)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "3bdadb19-256f-4eec-b5a4-a368e6777aad")
-	)
-	(wire
-		(pts
 			(xy 347.98 50.8) (xy 358.14 50.8)
 		)
 		(stroke
@@ -21678,16 +21466,6 @@
 			(type default)
 		)
 		(uuid "3f752e52-6387-4b34-a18b-6be4f88c27a1")
-	)
-	(wire
-		(pts
-			(xy 33.02 16.51) (xy 33.02 21.59)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "3fa62b02-89ad-4db4-b713-53815a107c91")
 	)
 	(wire
 		(pts
@@ -21958,16 +21736,6 @@
 			(type default)
 		)
 		(uuid "45bea7e7-7c7a-4e76-8ea8-5a613ee75011")
-	)
-	(wire
-		(pts
-			(xy 33.02 21.59) (xy 35.56 21.59)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "45ddb667-92ff-43ed-b63b-91720e046e3d")
 	)
 	(wire
 		(pts
@@ -23001,16 +22769,6 @@
 	)
 	(wire
 		(pts
-			(xy 45.72 21.59) (xy 48.26 21.59)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "6392f9ff-e4d6-4008-b75c-9ff13fd01577")
-	)
-	(wire
-		(pts
 			(xy 304.8 129.54) (xy 312.42 129.54)
 		)
 		(stroke
@@ -23468,16 +23226,6 @@
 			(type default)
 		)
 		(uuid "72375356-f8cd-4aca-858b-03f9ec9bfba3")
-	)
-	(wire
-		(pts
-			(xy 48.26 16.51) (xy 48.26 21.59)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "72a44866-b3b5-4200-baa8-4209d8f99e98")
 	)
 	(wire
 		(pts
@@ -24401,7 +24149,7 @@
 	)
 	(wire
 		(pts
-			(xy 27.94 21.59) (xy 33.02 21.59)
+			(xy 27.94 21.59) (xy 50.8 21.59)
 		)
 		(stroke
 			(width 0)
@@ -26858,16 +26606,6 @@
 			(type default)
 		)
 		(uuid "cf3d4c53-4c28-418d-9890-026a23297a81")
-	)
-	(wire
-		(pts
-			(xy 33.02 16.51) (xy 48.26 16.51)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "cfe4a9e1-556e-4bf5-a307-62bf805fe2e3")
 	)
 	(wire
 		(pts
@@ -32846,7 +32584,7 @@
 		(in_bom yes)
 		(on_board yes)
 		(in_pos_files yes)
-		(dnp no)
+		(dnp yes)
 		(uuid "1a84f20d-1f33-453b-99ae-2701f3b43bbd")
 		(property "Reference" "R97"
 			(at 41.91 246.38 0)
@@ -34598,7 +34336,7 @@
 		(in_bom yes)
 		(on_board yes)
 		(in_pos_files yes)
-		(dnp no)
+		(dnp yes)
 		(uuid "3d514716-e19d-4f13-92c0-187451efc70b")
 		(property "Reference" "R96"
 			(at 41.91 243.84 0)
@@ -47519,7 +47257,7 @@
 		(in_bom yes)
 		(on_board yes)
 		(in_pos_files yes)
-		(dnp no)
+		(dnp yes)
 		(uuid "a1f5567a-fbdc-4b8c-be5e-7e703d8545da")
 		(property "Reference" "C193"
 			(at 56.515 263.525 0)
@@ -48054,7 +47792,7 @@
 		(in_bom yes)
 		(on_board yes)
 		(in_pos_files yes)
-		(dnp no)
+		(dnp yes)
 		(uuid "a8520ff0-2fef-4db8-a13d-6464075103e9")
 		(property "Reference" "R28"
 			(at 19.05 153.67 0)
@@ -48766,7 +48504,7 @@
 		(in_bom yes)
 		(on_board yes)
 		(in_pos_files yes)
-		(dnp no)
+		(dnp yes)
 		(uuid "b413e747-55e9-413c-abf4-64e7735b158d")
 		(property "Reference" "R98"
 			(at 41.91 248.92 0)
@@ -53166,85 +52904,6 @@
 			(project "Linux-A64Soc"
 				(path "/827790fe-58d8-48c7-98e5-7a7dc91f49eb/3d72863a-50d9-480e-9890-7e62fa7b13f0"
 					(reference "R90")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "A64-OlinuXino_Rev_H:FSMD035")
-		(at 40.64 21.59 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "f7b94279-f315-4ebd-aa4c-17c1320da92d")
-		(property "Reference" "FUSE2"
-			(at 36.83 20.193 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-			)
-		)
-		(property "Value" "NA(5025)"
-			(at 36.83 24.384 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-			)
-		)
-		(property "Footprint" "OLIMEX_Devices-FP:FUSE-5025"
-			(at 41.402 17.78 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 0.508 0.508)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 40.64 21.59 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.524 1.524)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 40.64 21.59 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "846d9ca0-1e26-4973-a6ad-a2337fffab50")
-		)
-		(pin "2"
-			(uuid "9d3b1c6d-e4be-476d-bd24-4c450a39348e")
-		)
-		(instances
-			(project "Linux-A64Soc"
-				(path "/827790fe-58d8-48c7-98e5-7a7dc91f49eb/3d72863a-50d9-480e-9890-7e62fa7b13f0"
-					(reference "FUSE2")
 					(unit 1)
 				)
 			)
