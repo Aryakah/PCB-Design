@@ -1,0 +1,4 @@
+(sym_lib_table
+	(version 7)
+	(lib (name "LinuxA64") (type "Legacy") (uri "/home/molla/Desktop/Main/Kicad/PCB-Design/A64-ELinux/HARDWARE/A64-OLinuXino/1. Latest hardware revision/A64-OLinuXino hardware revision H/A64-OlinuXino_Rev_H.lib") (options "") (descr ""))
+)
