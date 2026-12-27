@@ -65,8 +65,8 @@
           "min_thickness": 0.127,
           "pad_connection": 1,
           "remove_islands": 0,
-          "thermal_relief_gap": 0.3,
-          "thermal_relief_spoke_width": 0.3
+          "thermal_relief_gap": 0.15,
+          "thermal_relief_spoke_width": 0.15
         }
       },
       "diff_pair_dimensions": [
@@ -2572,11 +2572,11 @@
           "show": false
         }
       ],
-      "filter_string": "c173",
+      "filter_string": "d5",
       "group_symbols": true,
       "include_excluded_from_bom": true,
       "name": "",
-      "sort_asc": false,
+      "sort_asc": true,
       "sort_field": "Reference"
     },
     "bus_aliases": {},
@@ -2628,7 +2628,7 @@
         "uuid": "827790fe-58d8-48c7-98e5-7a7dc91f49eb"
       }
     ],
-    "used_designators": "1.25_EXT1,VR1,UBOOT1-2,#PWR1-41,#PWR43-58,#PWR60-306,1.1V_SYS1-2,HPHONEOUTR/LINEOUTR1,MICRO_SD1,3.3V1-2,LINEINL/MICIN2,TVS1-2,MIPI\\-DSI1-2,HEADPHONES/LINEOUT1,D1-5,DDR\\-VCC1-2,ANT1-2,MIC/LINEIN1,GPIO_LED1-2,LIPO_BAT1,RESET1-2,GND1-2,FET1-4,PWRON1-2,WP_Enable1,5V_E1,C1-40,C42-94,C105-107,C109-110,C115-264,HDMI1,HPHONEOUTL/LINEOUTL1,VCC\\-PL1-2,L1-10,L14-24,R1-33,R35,R37-68,R70-144,+3.3VD1-2,DBG_UART1-2,1.1V_CPUS1-2,3.3V/VCC\\-PE:2.8V1-2,HSIC_E1-2,LCD_CON1,3.0V_RTC1-2,GNDA1,+5V_USBOTG1-2,PWR_PC1,VCC\\-PC1,HSIC1-2,USB\\-OTG1,+1.8V1-2,GPIO1-2,PWRLED1-2,IPS1-2,Mounting_hole1-3,FUSE2-3,+3.0VA1-2,USB1,PWR1-2,CHGLED1,PHYRST1,U1-16,#FLG40,#FLG48,#FLG154-157,#FLG203-212,#FLG225,#FLG242-245,#FLG256,LINEINR/MICIN1,LAN1,UEXT1-2,+3.3VWiFiIO1-2,1.1V_CPUX1-2,Q2-5,RM1,RM7-9,RM12,RM15,T1,3.3V_MIPI1-2",
+    "used_designators": "GPIO1-2,+1.8V1-2,USB\\-OTG1,HSIC1-2,VCC\\-PC1,PWR_PC1,DBG_UART1-2,+3.3VD1-2,ANT1-2,#FLG40,#FLG48,#FLG154-157,#FLG203-212,#FLG225,#FLG242-245,#FLG256,LINEINR/MICIN1,U1-16,FET1-4,PWRON1-2,GND1-2,LINEINL/MICIN2,3.3V_MIPI1-2,T1,1.25_EXT1,VR1,PWR1-2,USB1,R1-33,R35,R37-68,R70-144,L1-10,L14-24,LAN1,RM1,RM7-9,RM12,RM15,Q2-5,+3.0VA1-2,FUSE2-3,Mounting_hole1-3,1.1V_CPUX1-2,HDMI1,C1-40,C42-94,C105-107,C109-110,C115-264,WP_Enable1,5V_E1,PWRLED1-2,IPS1-2,HPHONEOUTL/LINEOUTL1,PHYRST1,CHGLED1,3.0V_RTC1-2,GNDA1,HEADPHONES/LINEOUT1,VCC\\-PL1-2,UBOOT1-2,MIC/LINEIN1,GPIO_LED1-2,LIPO_BAT1,RESET1-2,MICRO_SD1,MIPI\\-DSI1-2,TVS1-2,#PWR1-41,#PWR43-58,#PWR60-306,1.1V_SYS1-2,HPHONEOUTR/LINEOUTR1,DDR\\-VCC1-2,D1-5,3.3V1-2,1.1V_CPUS1-2,3.3V/VCC\\-PE:2.8V1-2,HSIC_E1-2,UEXT1-2,+3.3VWiFiIO1-2,LCD_CON1,+5V_USBOTG1-2",
     "variants": []
   },
   "sheets": [

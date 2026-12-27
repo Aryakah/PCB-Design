@@ -38279,7 +38279,7 @@
 		(in_bom yes)
 		(on_board yes)
 		(in_pos_files yes)
-		(dnp no)
+		(dnp yes)
 		(uuid "4d6477c4-8ba9-4e7f-8e9c-9762c5d07ddf")
 		(property "Reference" "R131"
 			(at 346.71 231.14 0)
@@ -40125,7 +40125,7 @@
 		(in_bom yes)
 		(on_board yes)
 		(in_pos_files yes)
-		(dnp no)
+		(dnp yes)
 		(uuid "63893dcc-aa63-4b82-8b6f-1ceea7d6cfe0")
 		(property "Reference" "R132"
 			(at 346.71 236.22 0)
