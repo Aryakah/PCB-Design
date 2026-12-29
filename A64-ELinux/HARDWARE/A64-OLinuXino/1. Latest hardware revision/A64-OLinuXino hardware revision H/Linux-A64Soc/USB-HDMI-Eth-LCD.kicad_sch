@@ -20147,6 +20147,16 @@
 		)
 		(uuid "43c92410-fe6b-40f4-bac8-fab0efd8e374")
 	)
+	(text "6800 from data sheet so 6800/13000 for 0.5A\n"
+		(exclude_from_sim no)
+		(at 204.978 21.844 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+		(uuid "70c52981-5258-4a10-850e-9501479f5909")
+	)
 	(text "Rset"
 		(exclude_from_sim no)
 		(at 211.582 83.82 90)
@@ -27325,7 +27335,7 @@
 		)
 		(uuid "2d2408dd-942e-4624-aad9-0a0d18dc7821")
 	)
-	(label "USB1-DM"
+	(label "USB1-DN"
 		(at 106.68 54.61 180)
 		(effects
 			(font
@@ -28185,7 +28195,7 @@
 		)
 		(uuid "f1a9780d-557a-4d97-ab78-0774ec118491")
 	)
-	(label "USB1-DM"
+	(label "USB1-DN"
 		(at 256.54 74.93 0)
 		(effects
 			(font
@@ -29641,9 +29651,9 @@
 		(body_style 1)
 		(exclude_from_sim no)
 		(in_bom yes)
-		(on_board yes)
+		(on_board no)
 		(in_pos_files yes)
-		(dnp no)
+		(dnp yes)
 		(uuid "099ebbbc-7bd5-4dc4-8d1e-e2bb10aa47f5")
 		(property "Reference" "R70"
 			(at 393.065 270.51 90)
@@ -38969,9 +38979,9 @@
 		(body_style 1)
 		(exclude_from_sim no)
 		(in_bom yes)
-		(on_board yes)
+		(on_board no)
 		(in_pos_files yes)
-		(dnp no)
+		(dnp yes)
 		(uuid "8b8b7349-2c57-4a09-bd1f-4c528dfed67b")
 		(property "Reference" "LCD_CON1"
 			(at 443.865 229.87 0)
@@ -41037,9 +41047,9 @@
 		(body_style 1)
 		(exclude_from_sim no)
 		(in_bom yes)
-		(on_board yes)
+		(on_board no)
 		(in_pos_files yes)
-		(dnp no)
+		(dnp yes)
 		(uuid "a934f548-8ec9-4cf9-a3f9-9c305f8d2af6")
 		(property "Reference" "R71"
 			(at 498.475 270.51 90)
