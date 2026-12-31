@@ -39734,9 +39734,9 @@
 		(body_style 1)
 		(exclude_from_sim no)
 		(in_bom yes)
-		(on_board yes)
+		(on_board no)
 		(in_pos_files yes)
-		(dnp no)
+		(dnp yes)
 		(uuid "613e9192-1662-4751-ba5c-75740e567e23")
 		(property "Reference" "R102"
 			(at 182.88 260.985 0)
@@ -53069,9 +53069,9 @@
 		(body_style 1)
 		(exclude_from_sim no)
 		(in_bom yes)
-		(on_board yes)
+		(on_board no)
 		(in_pos_files yes)
-		(dnp no)
+		(dnp yes)
 		(uuid "fd72733d-eaf0-453d-9d24-10f5e4f7f5a4")
 		(property "Reference" "R101"
 			(at 182.88 255.905 0)
